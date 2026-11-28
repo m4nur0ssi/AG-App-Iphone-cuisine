@@ -2,11 +2,231 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 28/11/2026 11:25:06
- * Total: 889 recettes
+ * Dernière mise à jour: 28/11/2026 13:10:51
+ * Total: 892 recettes
  */
-export const exportSyncId = "1795865106284";
+export const exportSyncId = "1795871451155";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8335",
+        "title": "Jaune d'œuf croustillant, polenta crémeuse et champignons",
+        "description": "Un plat réconfortant et élégant, idéal pour l&rsquo;automne, composé de jaunes d&rsquo;œufs croustillants, de polenta crémeuse et de champignons.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7709923092755238176\" data-video-id=\"7709923092755238176\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7709923092755238176\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             4 jaunes d'œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥖\n             Chapelure"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             80 g de polenta"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             20 cL d&rsquo;eau ou de bouillon de volaille"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             40 cL de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             30 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             40 g de parmesan (optionnel)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Champignons bruns"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile neutre pour friture"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             Une noix de beurre pour les champignons"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Thym"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             Ail"
+            }
+        ],
+        "steps": [
+            "Placez les œufs au congélateur pendant 15 minutes.",
+            "Séparez les blancs des jaunes. Enrobez les jaunes d&rsquo;œufs de chapelure et placez-les au réfrigérateur pendant 10 minutes.",
+            "Pendant ce temps, faites chauffer l&rsquo;eau (ou le bouillon de volaille) et le lait avec une pincée de sel. Versez la polenta en pluie fine en fouettant régulièrement. Retirez du feu et laissez gonfler environ 7 minutes. Quand la polenta épaissit, incorporez le beurre et le parmesan (si utilisé) pour un résultat bien crémeux.",
+            "Faites revenir les champignons coupés dans une noix de beurre. Assaisonnez de sel, de poivre, d&rsquo;une gousse d&rsquo;ail hachée et de thym.",
+            "Faites frire les jaunes d&rsquo;œufs enrobés dans de l&rsquo;huile neutre bien chaude pendant 30 secondes maximum, juste le temps d&rsquo;obtenir une légère coloration et un cœur coulant optimal.",
+            "Dressez le plat en déposant la polenta au fond de l&rsquo;assiette, puis les champignons et enfin le jaune d&rsquo;œuf croustillant."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Pas cher",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8333",
+        "title": "Gravlax de saumon à la betterave",
+        "description": "Une entrée fraîche, originale et élégante pour les fêtes, ce gravlax de saumon à la betterave est une alternative bluffante au saumon fumé, préparé par salaison à froid.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7712154547485003047\" data-video-id=\"7712154547485003047\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7712154547485003047\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🐟\n             1 filet de saumon d&rsquo;environ 1 kg, avec peau"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             450 g de betterave crue"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             70 g de gros sel de Guérande"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             80 g de sucre en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 à 2 étoiles de badiane"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             2 g de poivre noir"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Le zeste d&rsquo;un citron"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             1 beau bouquet d&rsquo;aneth"
+            }
+        ],
+        "steps": [
+            "Épluchez et râpez finement la betterave crue. Dans un saladier, mélangez le gros sel, le sucre, le poivre et la badiane préalablement concassée au mortier. Ajoutez la betterave râpée, le zeste de citron et l&rsquo;aneth haché. Mélangez soigneusement.",
+            "Déposez la moitié de cette préparation au fond d&rsquo;un plat ou dans un sac sous-vide. Placez le filet de saumon sans la peau par-dessus, puis recouvrez-le entièrement avec le reste de la marinade.",
+            "Filmez le plat ou soudez la poche sous-vide et réservez au réfrigérateur entre 0 et 4 °C pendant 36 à 48 heures.",
+            "Sortez le saumon de la marinade, retirez les résidus de betterave et de sel sous un filet d&rsquo;eau froide, puis séchez-le soigneusement avec du papier absorbant.",
+            "Découpez de fines tranches en biais à l&rsquo;aide d&rsquo;un couteau bien aiguisé. Dressez-les en forme de rose, par exemple, avec quelques brins d&rsquo;aneth, des baies roses et une petite crème citronnée.",
+            "Consignes de sécurité alimentaire : Le gravlax est une préparation de poisson cru. Pour une consommation domestique, une congélation antiparasitaire est recommandée : congelez le poisson pendant 7 jours à -18 °C ou moins, avant ou après la préparation. Maintenez la chaîne du froid entre 0 et 4 °C à toutes les étapes. Après décongélation au réfrigérateur, consommez rapidement, idéalement sous 48 heures."
+        ],
+        "tags": [
+            "Noël",
+            "Poissons et crustacés"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8331",
+        "title": "Rillettes de Saumon Anti-Gaspi",
+        "description": "Ne jetez plus vos parures de saumon ! Utilisez-les pour préparer une délicieuse rillette maison, parfaite pour un apéritif économique et festif.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7712533048109059361\" data-video-id=\"7712533048109059361\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7712533048109059361\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🐟\n             Parures de saumon"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             Crème fraîche épaisse"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Skyr"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             Échalote ciselée"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Ciboulette ciselée"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Aneth ciselé"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Zeste de citron jaune bio non traité"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Piment d&rsquo;Espelette"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Paprika fumé"
+            }
+        ],
+        "steps": [
+            "Faites revenir une partie de l&rsquo;échalote ciselée dans une poêle.",
+            "Ajoutez les parures de saumon, puis assaisonnez avec du sel, du piment d&rsquo;Espelette et du paprika fumé.",
+            "Mélangez et stoppez la cuisson dès que le saumon est cuit. Laissez refroidir totalement.",
+            "Une fois le saumon refroidi, ajoutez la crème fraîche épaisse et le skyr.",
+            "Incorporez le reste de l&rsquo;échalote ciselée, l&rsquo;aneth, la ciboulette ciselée et le zeste de citron bio non traité.",
+            "Mélangez bien tous les ingrédients.",
+            "Servez la rillette avec un bon pain toasté."
+        ],
+        "tags": [
+            "épicé",
+            "France",
+            "Noël",
+            "Pas cher",
+            "Poissons et crustacés"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8313",
         "title": "Poulet Teriyaki",
