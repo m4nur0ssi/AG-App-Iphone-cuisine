@@ -2,11 +2,97 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 30/11/2026 12:43:35
+ * Dernière mise à jour: 01/12/2026 20:29:20
  * Total: 892 recettes
  */
-export const exportSyncId = "1796042615664";
+export const exportSyncId = "1796156960446";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8335",
+        "title": "Jaune d'œuf croustillant, polenta crémeuse et champignons",
+        "description": "Un plat réconfortant et élégant, idéal pour l&rsquo;automne, composé de jaunes d&rsquo;œufs croustillants, de polenta crémeuse et de champignons.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8335.webp&v=1796159481000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7709923092755238176\" data-video-id=\"7709923092755238176\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7709923092755238176\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             4 jaunes d'œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥖\n             Chapelure"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             80 g de polenta"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             20 cL d&rsquo;eau ou de bouillon de volaille"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             40 cL de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             30 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             40 g de parmesan (optionnel)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Champignons bruns"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile neutre pour friture"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             Une noix de beurre pour les champignons"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Thym"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             Ail"
+            }
+        ],
+        "steps": [
+            "Placez les œufs au congélateur pendant 15 minutes.",
+            "Séparez les blancs des jaunes. Enrobez les jaunes d&rsquo;œufs de chapelure et placez-les au réfrigérateur pendant 10 minutes.",
+            "Pendant ce temps, faites chauffer l&rsquo;eau (ou le bouillon de volaille) et le lait avec une pincée de sel. Versez la polenta en pluie fine en fouettant régulièrement. Retirez du feu et laissez gonfler environ 7 minutes. Quand la polenta épaissit, incorporez le beurre et le parmesan (si utilisé) pour un résultat bien crémeux.",
+            "Faites revenir les champignons coupés dans une noix de beurre. Assaisonnez de sel, de poivre, d&rsquo;une gousse d&rsquo;ail hachée et de thym.",
+            "Faites frire les jaunes d&rsquo;œufs enrobés dans de l&rsquo;huile neutre bien chaude pendant 30 secondes maximum, juste le temps d&rsquo;obtenir une légère coloration et un cœur coulant optimal.",
+            "Dressez le plat en déposant la polenta au fond de l&rsquo;assiette, puis les champignons et enfin le jaune d&rsquo;œuf croustillant."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Pas cher",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8331",
         "title": "Rillettes de Saumon Anti-Gaspi",
@@ -136,92 +222,6 @@ export const mockRecipes: Recipe[] = [
         "tags": [
             "Noël",
             "Poissons et crustacés"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8335",
-        "title": "Jaune d'œuf croustillant, polenta crémeuse et champignons",
-        "description": "Un plat réconfortant et élégant, idéal pour l&rsquo;automne, composé de jaunes d&rsquo;œufs croustillants, de polenta crémeuse et de champignons.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7709923092755238176\" data-video-id=\"7709923092755238176\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7709923092755238176\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥚\n             4 jaunes d'œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🥖\n             Chapelure"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             80 g de polenta"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             20 cL d&rsquo;eau ou de bouillon de volaille"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             40 cL de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             30 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             40 g de parmesan (optionnel)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Champignons bruns"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             Huile neutre pour friture"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             Une noix de beurre pour les champignons"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Thym"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             Ail"
-            }
-        ],
-        "steps": [
-            "Placez les œufs au congélateur pendant 15 minutes.",
-            "Séparez les blancs des jaunes. Enrobez les jaunes d&rsquo;œufs de chapelure et placez-les au réfrigérateur pendant 10 minutes.",
-            "Pendant ce temps, faites chauffer l&rsquo;eau (ou le bouillon de volaille) et le lait avec une pincée de sel. Versez la polenta en pluie fine en fouettant régulièrement. Retirez du feu et laissez gonfler environ 7 minutes. Quand la polenta épaissit, incorporez le beurre et le parmesan (si utilisé) pour un résultat bien crémeux.",
-            "Faites revenir les champignons coupés dans une noix de beurre. Assaisonnez de sel, de poivre, d&rsquo;une gousse d&rsquo;ail hachée et de thym.",
-            "Faites frire les jaunes d&rsquo;œufs enrobés dans de l&rsquo;huile neutre bien chaude pendant 30 secondes maximum, juste le temps d&rsquo;obtenir une légère coloration et un cœur coulant optimal.",
-            "Dressez le plat en déposant la polenta au fond de l&rsquo;assiette, puis les champignons et enfin le jaune d&rsquo;œuf croustillant."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "Pas cher",
-            "Végé"
         ],
         "isFeatured": false,
         "isFavorite": false,
