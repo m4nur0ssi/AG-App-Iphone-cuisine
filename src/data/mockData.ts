@@ -2,11 +2,143 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 01/12/2026 20:29:20
- * Total: 892 recettes
+ * Dernière mise à jour: 02/12/2026 21:52:05
+ * Total: 894 recettes
  */
-export const exportSyncId = "1796156960446";
+export const exportSyncId = "1796248325704";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8342",
+        "title": "Gâteau Castella au chocolat",
+        "description": "Un délicieux gâteau Castella au chocolat ultra moelleux, préparé avec une méthode de cuisson au bain-marie.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7606353708162551061\" data-video-id=\"7606353708162551061\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7606353708162551061\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             6 jaunes d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             100 g de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             60 g d&rsquo;huile"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             70 g de farine faible en protéines (farine à gâteau)"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             20 g de cacao en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             6 blancs d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             80 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             6 g de jus de citron"
+            }
+        ],
+        "steps": [
+            "Tamisez la farine et le cacao en poudre dans un bol mélangeur.",
+            "Faites chauffer l&rsquo;huile au micro-ondes pendant environ 50 à 60 secondes (environ 65-70 °C).",
+            "Ajoutez l&rsquo;huile chaude à la farine et mélangez pour obtenir une pâte homogène.",
+            "Ajoutez le lait et les jaunes d&rsquo;œufs, puis mélangez bien.",
+            "Montez les blancs d&rsquo;œufs en neige avec le jus de citron à grande vitesse.",
+            "Ajoutez un tiers du sucre lorsque de grosses bulles apparaissent.",
+            "Continuez à battre et ajoutez un deuxième tiers de sucre lorsque la meringue forme des bulles plus fines.",
+            "Ajoutez le dernier tiers de sucre lorsque la meringue commence à marquer des lignes lors du fouettage.",
+            "Battez la meringue jusqu&rsquo;à l&rsquo;obtention de pics fermes à moyens.",
+            "Incorporez délicatement un tiers de la meringue à la pâte de jaunes d&rsquo;œufs.",
+            "Reversez le tout dans le reste de la meringue et mélangez délicatement en soulevant la masse.",
+            "Versez la pâte dans un moule carré de 18 cm sur 18 cm.",
+            "Faites cuire à 150 °C pendant 1 heure 15 à 30 minutes en utilisant la méthode du bain-marie.",
+            "Retirez le gâteau du four et démoulez-le immédiatement."
+        ],
+        "tags": [
+            "Asie",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8340",
+        "title": "Castella Cake Ultra Fluffy",
+        "description": "Un gâteau éponge japonais extrêmement moelleux et aérien, léger comme un nuage, facile à réaliser grâce à une cuisson douce au bain-marie.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7692070359574613280\" data-video-id=\"7692070359574613280\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7692070359574613280\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             140 ml de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             100 ml d&rsquo;huile de tournesol"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             140 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             8 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             140 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Jus de citron"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             Extrait de vanille"
+            }
+        ],
+        "steps": [
+            "Séparez les jaunes et les blancs des œufs.",
+            "Dans un récipient, ajoutez le lait et l&rsquo;huile de tournesol aux jaunes d&rsquo;œufs, puis mélangez bien le tout.",
+            "Incorporez la farine tamisée et mélangez, puis ajoutez un peu d&rsquo;extrait de vanille.",
+            "Montez les blancs en neige avec une pincée de sel et un peu de jus de citron, en ajoutant le sucre tout doucement jusqu&rsquo;à ce qu&rsquo;ils soient bien fermes.",
+            "Incorporez délicatement les jaunes d&rsquo;œufs préparés aux blancs en neige à l&rsquo;aide d&rsquo;une maryse pour ne pas faire retomber la préparation.",
+            "Versez le tout dans un moule tapissé de papier cuisson, puis enveloppez l&rsquo;extérieur du moule avec du papier aluminium.",
+            "Placez le moule dans une plaque remplie d&rsquo;eau pour une cuisson au bain-marie à 160 °C pendant 1 heure.",
+            "Démoulez délicatement après cuisson."
+        ],
+        "tags": [
+            "Asie",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8335",
         "title": "Jaune d'œuf croustillant, polenta crémeuse et champignons",
