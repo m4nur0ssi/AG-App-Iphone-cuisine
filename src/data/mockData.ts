@@ -2,11 +2,191 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 02/12/2026 21:52:05
- * Total: 894 recettes
+ * Dernière mise à jour: 02/12/2026 22:51:23
+ * Total: 896 recettes
  */
-export const exportSyncId = "1796248325704";
+export const exportSyncId = "1796251883126";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8346",
+        "title": "Gaufres à la banane",
+        "description": "De délicieuses gaufres croustillantes à l&rsquo;extérieur et ultra fondantes à l&rsquo;intérieur grâce à des morceaux de banane enrobés d&rsquo;une pâte à pancake, idéales à servir avec de la Nutella.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714367584283512097\" data-video-id=\"7714367584283512097\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714367584283512097\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             100 g de farine 00"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             4 g (1 cuillère à café) de levure chimique"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             15 g (1 cuillère à soupe) de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             85 g de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             10 g (1 cuillère à soupe) d&rsquo;huile"
+            },
+            {
+                "quantity": "",
+                "name": "🍌\n             3 bananes"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Nutella"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             Granola de noisettes ou noisettes concassées"
+            }
+        ],
+        "steps": [
+            "Tamiser et mélanger les ingrédients secs dans un récipient.",
+            "Ajouter les ingrédients liquides et mélanger jusqu&rsquo;à obtenir une pâte lisse.",
+            "Éplucher les bananes et les couper en quatre (en deux dans le sens de la longueur, puis en travers).",
+            "Tremper les morceaux de banane dans la pâte, les attraper un par un à l&rsquo;aide de deux fourchettes et les laisser s&rsquo;égoutter.",
+            "Les cuire dans un gaufrier ou une plaque chaude, un ou deux à la fois, pendant environ 2 minutes.",
+            "Servir avec de la Nutella et de la granula de noisettes."
+        ],
+        "tags": [
+            "Desserts",
+            "Italie",
+            "Pas cher",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8344",
+        "title": "Gâteau Nuage au Chocolat",
+        "description": "Un gâteau spectaculaire composé d&rsquo;un pain de génoise au chocolat moelleux, d&rsquo;un délicieux remplissage au brigadeiro et d&rsquo;une crème nuage ultra-légère et aérienne.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7713200525088460065\" data-video-id=\"7713200525088460065\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7713200525088460065\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             300 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             400 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             100 g de cacao amaro (cacao amer)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             8 g de levure chimique pour desserts"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             6 g de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             2 gros œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             110 g d&rsquo;huile végétale"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             240 g de café chaud"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             9 g d&rsquo;extrait de vanille"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             240 g de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             395 g de lait condensé (pour le brigadeiro)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             200 g de crème (pour le brigadeiro)"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             60 g de cacao à 50%"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             100 g de chocolat au lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             395 g de lait condensé froid (pour la crème nuage)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             200 g de crème fraîche froide"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             150 g de lait en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             100 g de lait condensé (pour l&rsquo;imbibition)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             200 ml de lait (pour l&rsquo;imbibition)"
+            }
+        ],
+        "steps": [
+            "Mélanger la farine, le sucre, le cacao, la levure chimique et le sel dans un bol.",
+            "Dans un autre bol, mélanger les œufs, l&rsquo;huile, la vanille, le lait et le café chaud.",
+            "Verser les ingrédients liquides dans les ingrédients secs et mélanger jusqu&rsquo;à l&rsquo;obtention d&rsquo;une pâte homogène.",
+            "Verser dans un moule et cuire au four préchauffé jusqu&rsquo;à cuisson complète.",
+            "Laisser refroidir complètement avant de couper.",
+            "Mettre le lait condensé, la crème et le cacao dans une casserole pour le brigadeiro.",
+            "Cuire à feu moyen en remuant continuellement.",
+            "Quand le mélange commence à bouillir, continuer à remuer pendant environ 7 à 9 minutes.",
+            "Retirer du feu.",
+            "Ajouter immédiatement 100 g de chocolat au lait et mélanger jusqu&rsquo;à fonte complète, puis laisser refroidir complètement.",
+            "Pour la crème nuage, placer la crème froide, le lait condensé et le lait en poudre dans un bol.",
+            "Monter le tout avec des fouets électriques pendant au moins 15 à 20 minutes, jusqu&rsquo;à l&rsquo;obtention d&rsquo;une crème très gonflée, compacte et stable.",
+            "Conserver au réfrigérateur jusqu&rsquo;au moment de l&rsquo;utilisation.",
+            "Préparer le sirop d&rsquo;imbibition en mélangeant le lait condensé et le lait, puis imbiber le gâteau avant de le garnir."
+        ],
+        "tags": [
+            "Italie",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8342",
         "title": "Gâteau Castella au chocolat",
