@@ -2,73 +2,188 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 03/12/2026 01:25:19
- * Total: 896 recettes
+ * Dernière mise à jour: 03/12/2026 19:50:04
+ * Total: 899 recettes
  */
-export const exportSyncId = "1796261119653";
+export const exportSyncId = "1796327404943";
 export const mockRecipes: Recipe[] = [
     {
-        "id": "8346",
-        "title": "Gaufres à la banane",
-        "description": "De délicieuses gaufres croustillantes à l&rsquo;extérieur et ultra fondantes à l&rsquo;intérieur grâce à des morceaux de banane enrobés d&rsquo;une pâte à pancake, idéales à servir avec de la Nutella.",
+        "id": "8356",
+        "title": "Ganache au chocolat à 3 ingrédients",
+        "description": "Une ganache au chocolat parfaitement onctueuse, soyeuse et facile à réaliser avec seulement trois ingrédients, idéale pour napper ou garnir gâteaux, cupcakes, brownies et beignets.",
         "image": "/images/recipe-placeholder.jpg",
         "category": "desserts",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714367584283512097\" data-video-id=\"7714367584283512097\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714367584283512097\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7693832322612776200\" data-video-id=\"7693832322612776200\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7693832322612776200\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🌾\n             100 g de farine 00"
+                "name": "🥛\n             200 g de chocolat (au lait ou noir), coupé en petits morceaux"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             4 g (1 cuillère à café) de levure chimique"
+                "name": "🥛\n             250 g de crème entière (crème liquide à 35% de MG)"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             15 g (1 cuillère à soupe) de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             85 g de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             10 g (1 cuillère à soupe) d&rsquo;huile"
-            },
-            {
-                "quantity": "",
-                "name": "🍌\n             3 bananes"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Nutella"
-            },
-            {
-                "quantity": "",
-                "name": "🥜\n             Granola de noisettes ou noisettes concassées"
+                "name": "🧈\n             42 g de beurre (3 cuillères à soupe)"
             }
         ],
         "steps": [
-            "Tamiser et mélanger les ingrédients secs dans un récipient.",
-            "Ajouter les ingrédients liquides et mélanger jusqu&rsquo;à obtenir une pâte lisse.",
-            "Éplucher les bananes et les couper en quatre (en deux dans le sens de la longueur, puis en travers).",
-            "Tremper les morceaux de banane dans la pâte, les attraper un par un à l&rsquo;aide de deux fourchettes et les laisser s&rsquo;égoutter.",
-            "Les cuire dans un gaufrier ou une plaque chaude, un ou deux à la fois, pendant environ 2 minutes.",
-            "Servir avec de la Nutella et de la granula de noisettes."
+            "Méthode au micro-ondes : Coupez le chocolat en petits morceaux et placez-le dans un bol résistant à la chaleur.",
+            "Faites chauffer la crème entière au micro-ondes jusqu&rsquo;à ce qu&rsquo;elle soit chaude et fumeuse, sans la faire bouillir.",
+            "Versez la crème chaude sur le chocolat. Laissez reposer pendant 2 à 3 minutes.",
+            "Mélangez délicatement jusqu&rsquo;à ce que le chocolat soit complètement fondu et lisse.",
+            "Ajoutez le beurre et mélangez jusqu&rsquo;à ce qu&rsquo;il soit entièrement fondu et brillant.",
+            "Couvrez la surface avec du film étirable en le pressant directement sur la ganache pour éviter qu&rsquo;une croûte ne se forme.",
+            "Réfrigérez pendant 3 à 4 heures, ou jusqu&rsquo;à l&rsquo;obtention de la consistance souhaitée.",
+            "Méthode à la casserole : Coupez le chocolat en petits morceaux et placez-le dans un bol résistant à la chaleur.",
+            "Versez la crème entière dans une casserole et faites chauffer à feu doux-moyen jusqu&rsquo;à ce qu&rsquo;elle soit chaude et fumeuse, sans la faire bouillir.",
+            "Versez la crème chaude sur le chocolat et laissez reposer pendant 2 à 3 minutes.",
+            "Remuez délicatement jusqu&rsquo;à ce que le chocolat soit complètement fondu et lisse.",
+            "Ajoutez le beurre et mélangez jusqu&rsquo;à ce qu&rsquo;il soit entièrement fondu et brillant.",
+            "Couvrez la surface avec du film étirable, en le pressant directement sur la ganache.",
+            "Réfrigérez pendant 3 à 4 heures, ou jusqu&rsquo;à ce qu&rsquo;elle soit figée."
         ],
         "tags": [
-            "Desserts",
-            "Italie",
             "Pas cher",
-            "Végé"
+            "pâtisserie",
+            "Sauces"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8340",
+        "title": "Castella Cake Ultra Fluffy",
+        "description": "Un gâteau éponge japonais extrêmement moelleux et aérien, léger comme un nuage, facile à réaliser grâce à une cuisson douce au bain-marie.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8340.webp&v=1796329963000",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7692070359574613280\" data-video-id=\"7692070359574613280\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7692070359574613280\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             140 ml de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             100 ml d&rsquo;huile de tournesol"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             140 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             8 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             140 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Jus de citron"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             Extrait de vanille"
+            }
+        ],
+        "steps": [
+            "Séparez les jaunes et les blancs des œufs.",
+            "Dans un récipient, ajoutez le lait et l&rsquo;huile de tournesol aux jaunes d&rsquo;œufs, puis mélangez bien le tout.",
+            "Incorporez la farine tamisée et mélangez, puis ajoutez un peu d&rsquo;extrait de vanille.",
+            "Montez les blancs en neige avec une pincée de sel et un peu de jus de citron, en ajoutant le sucre tout doucement jusqu&rsquo;à ce qu&rsquo;ils soient bien fermes.",
+            "Incorporez délicatement les jaunes d&rsquo;œufs préparés aux blancs en neige à l&rsquo;aide d&rsquo;une maryse pour ne pas faire retomber la préparation.",
+            "Versez le tout dans un moule tapissé de papier cuisson, puis enveloppez l&rsquo;extérieur du moule avec du papier aluminium.",
+            "Placez le moule dans une plaque remplie d&rsquo;eau pour une cuisson au bain-marie à 160 °C pendant 1 heure.",
+            "Démoulez délicatement après cuisson."
+        ],
+        "tags": [
+            "Asie",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8342",
+        "title": "Gâteau Castella au chocolat",
+        "description": "Un délicieux gâteau Castella au chocolat ultra moelleux, préparé avec une méthode de cuisson au bain-marie.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8342.webp&v=1796329953000",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7606353708162551061\" data-video-id=\"7606353708162551061\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7606353708162551061\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             6 jaunes d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             100 g de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             60 g d&rsquo;huile"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             70 g de farine faible en protéines (farine à gâteau)"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             20 g de cacao en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             6 blancs d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             80 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             6 g de jus de citron"
+            }
+        ],
+        "steps": [
+            "Tamisez la farine et le cacao en poudre dans un bol mélangeur.",
+            "Faites chauffer l&rsquo;huile au micro-ondes pendant environ 50 à 60 secondes (environ 65-70 °C).",
+            "Ajoutez l&rsquo;huile chaude à la farine et mélangez pour obtenir une pâte homogène.",
+            "Ajoutez le lait et les jaunes d&rsquo;œufs, puis mélangez bien.",
+            "Montez les blancs d&rsquo;œufs en neige avec le jus de citron à grande vitesse.",
+            "Ajoutez un tiers du sucre lorsque de grosses bulles apparaissent.",
+            "Continuez à battre et ajoutez un deuxième tiers de sucre lorsque la meringue forme des bulles plus fines.",
+            "Ajoutez le dernier tiers de sucre lorsque la meringue commence à marquer des lignes lors du fouettage.",
+            "Battez la meringue jusqu&rsquo;à l&rsquo;obtention de pics fermes à moyens.",
+            "Incorporez délicatement un tiers de la meringue à la pâte de jaunes d&rsquo;œufs.",
+            "Reversez le tout dans le reste de la meringue et mélangez délicatement en soulevant la masse.",
+            "Versez la pâte dans un moule carré de 18 cm sur 18 cm.",
+            "Faites cuire à 150 °C pendant 1 heure 15 à 30 minutes en utilisant la méthode du bain-marie.",
+            "Retirez le gâteau du four et démoulez-le immédiatement."
+        ],
+        "tags": [
+            "Asie",
+            "pâtisserie"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -78,7 +193,7 @@ export const mockRecipes: Recipe[] = [
         "id": "8344",
         "title": "Gâteau Nuage au Chocolat",
         "description": "Un gâteau spectaculaire composé d&rsquo;un pain de génoise au chocolat moelleux, d&rsquo;un délicieux remplissage au brigadeiro et d&rsquo;une crème nuage ultra-légère et aérienne.",
-        "image": "/images/recipe-placeholder.jpg",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8344.webp&v=1796329942000",
         "category": "desserts",
         "difficulty": "moyen",
         "prepTime": 15,
@@ -188,132 +303,330 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8342",
-        "title": "Gâteau Castella au chocolat",
-        "description": "Un délicieux gâteau Castella au chocolat ultra moelleux, préparé avec une méthode de cuisson au bain-marie.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "patisserie",
+        "id": "8346",
+        "title": "Gaufres à la banane",
+        "description": "De délicieuses gaufres croustillantes à l&rsquo;extérieur et ultra fondantes à l&rsquo;intérieur grâce à des morceaux de banane enrobés d&rsquo;une pâte à pancake, idéales à servir avec de la Nutella.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8346.webp&v=1796329930000",
+        "category": "desserts",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7606353708162551061\" data-video-id=\"7606353708162551061\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7606353708162551061\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714367584283512097\" data-video-id=\"7714367584283512097\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714367584283512097\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥚\n             6 jaunes d&rsquo;œufs"
+                "name": "🌾\n             100 g de farine 00"
             },
             {
                 "quantity": "",
-                "name": "🥛\n             100 g de lait"
+                "name": "🥣\n             4 g (1 cuillère à café) de levure chimique"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             60 g d&rsquo;huile"
+                "name": "🍯\n             15 g (1 cuillère à soupe) de sucre"
             },
             {
                 "quantity": "",
-                "name": "🌾\n             70 g de farine faible en protéines (farine à gâteau)"
+                "name": "🥚\n             1 œuf"
             },
             {
                 "quantity": "",
-                "name": "🍫\n             20 g de cacao en poudre"
+                "name": "🥛\n             85 g de lait"
             },
             {
                 "quantity": "",
-                "name": "🥚\n             6 blancs d&rsquo;œufs"
+                "name": "🥣\n             10 g (1 cuillère à soupe) d&rsquo;huile"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             80 g de sucre"
+                "name": "🍌\n             3 bananes"
             },
             {
                 "quantity": "",
-                "name": "🍋\n             6 g de jus de citron"
+                "name": "🥣\n             Nutella"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             Granola de noisettes ou noisettes concassées"
             }
         ],
         "steps": [
-            "Tamisez la farine et le cacao en poudre dans un bol mélangeur.",
-            "Faites chauffer l&rsquo;huile au micro-ondes pendant environ 50 à 60 secondes (environ 65-70 °C).",
-            "Ajoutez l&rsquo;huile chaude à la farine et mélangez pour obtenir une pâte homogène.",
-            "Ajoutez le lait et les jaunes d&rsquo;œufs, puis mélangez bien.",
-            "Montez les blancs d&rsquo;œufs en neige avec le jus de citron à grande vitesse.",
-            "Ajoutez un tiers du sucre lorsque de grosses bulles apparaissent.",
-            "Continuez à battre et ajoutez un deuxième tiers de sucre lorsque la meringue forme des bulles plus fines.",
-            "Ajoutez le dernier tiers de sucre lorsque la meringue commence à marquer des lignes lors du fouettage.",
-            "Battez la meringue jusqu&rsquo;à l&rsquo;obtention de pics fermes à moyens.",
-            "Incorporez délicatement un tiers de la meringue à la pâte de jaunes d&rsquo;œufs.",
-            "Reversez le tout dans le reste de la meringue et mélangez délicatement en soulevant la masse.",
-            "Versez la pâte dans un moule carré de 18 cm sur 18 cm.",
-            "Faites cuire à 150 °C pendant 1 heure 15 à 30 minutes en utilisant la méthode du bain-marie.",
-            "Retirez le gâteau du four et démoulez-le immédiatement."
+            "Tamiser et mélanger les ingrédients secs dans un récipient.",
+            "Ajouter les ingrédients liquides et mélanger jusqu&rsquo;à obtenir une pâte lisse.",
+            "Éplucher les bananes et les couper en quatre (en deux dans le sens de la longueur, puis en travers).",
+            "Tremper les morceaux de banane dans la pâte, les attraper un par un à l&rsquo;aide de deux fourchettes et les laisser s&rsquo;égoutter.",
+            "Les cuire dans un gaufrier ou une plaque chaude, un ou deux à la fois, pendant environ 2 minutes.",
+            "Servir avec de la Nutella et de la granula de noisettes."
         ],
         "tags": [
-            "Asie",
-            "pâtisserie"
+            "Desserts",
+            "Italie",
+            "Pas cher",
+            "Végé"
         ],
         "isFeatured": false,
         "isFavorite": false,
         "address": ""
     },
     {
-        "id": "8340",
-        "title": "Castella Cake Ultra Fluffy",
-        "description": "Un gâteau éponge japonais extrêmement moelleux et aérien, léger comme un nuage, facile à réaliser grâce à une cuisson douce au bain-marie.",
+        "id": "8350",
+        "title": "Tartelettes riz au lait et caramel",
+        "description": "De délicieuses tartelettes composées d&rsquo;une pâte croustillante, d&rsquo;un praliné amande vanille, d&rsquo;un biscuit madeleine, d&rsquo;un caramel fondant et d&rsquo;un riz au lait délicatement vanillé.",
         "image": "/images/recipe-placeholder.jpg",
-        "category": "patisserie",
+        "category": "glaces",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7692070359574613280\" data-video-id=\"7692070359574613280\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7692070359574613280\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7706596790073707808\" data-video-id=\"7706596790073707808\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7706596790073707808\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥛\n             140 ml de lait"
+                "name": "🌾\n             180g de farine T55 (pâte sucrée)"
             },
             {
                 "quantity": "",
-                "name": "🍾\n             100 ml d&rsquo;huile de tournesol"
+                "name": "🧈\n             80g de beurre doux (pâte sucrée)"
             },
             {
                 "quantity": "",
-                "name": "🌾\n             140 g de farine"
+                "name": "🍯\n             68g de sucre glace (pâte sucrée)"
             },
             {
                 "quantity": "",
-                "name": "🥚\n             8 œufs"
+                "name": "🥣\n             22g de poudre d'amande (pâte sucrée)"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             140 g de sucre"
+                "name": "🧂\n             1,4g de sel (pâte sucrée)"
             },
             {
                 "quantity": "",
-                "name": "🍋\n             Jus de citron"
+                "name": "🥚\n             40g d'œuf (pâte sucrée)"
             },
             {
                 "quantity": "",
-                "name": "🧂\n             1 pincée de sel"
+                "name": "🍦\n             60g d'amandes (praliné amande vanille)"
             },
             {
                 "quantity": "",
-                "name": "🍦\n             Extrait de vanille"
+                "name": "🍯\n             30g de sucre (praliné amande vanille)"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             1/2 gousse de vanille (praliné amande vanille)"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             0,6g de sel (praliné amande vanille)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             50g de praliné (croustillant praliné)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             25g de crêpes dentelle (croustillant praliné)"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             65g de beurre demi sel (biscuit madeleine)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             50g d'œuf (biscuit madeleine)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             15g de sucre en poudre (biscuit madeleine)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             15g de vergeoise brune (biscuit madeleine)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             5g de miel (biscuit madeleine)"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             65g de farine T45 (biscuit madeleine)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             3g de levure chimique (biscuit madeleine)"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             1 gousse de vanille (biscuit madeleine)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             20g de lait (biscuit madeleine)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             70g de sucre en poudre (caramel beurre salé)"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             35g de beurre demi sel (caramel beurre salé)"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             35g de crème liquide 30% MG (caramel beurre salé)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             260g de lait entier (riz au lait)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             150g de crème liquide 30% MG (riz au lait)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             60g de riz rond (riz au lait)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             30g de cassonade (riz au lait)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             1 gousse de vanille (riz au lait)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             30g de lait entier (riz au lait)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             50g de crème gelachoc (riz au lait)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             110g de crème liquide 30% MG (crème gelachoc)"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             1/2 gousse de vanille (crème gelachoc)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             25g de sucre (crème gelachoc)"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             10g de chocolat blanc (crème gelachoc)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             3g de gélatine (crème gelachoc)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             135g de crème liquide 30% MG (crème gelachoc)"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             14g d'eau (crème gelachoc)"
             }
         ],
         "steps": [
-            "Séparez les jaunes et les blancs des œufs.",
-            "Dans un récipient, ajoutez le lait et l&rsquo;huile de tournesol aux jaunes d&rsquo;œufs, puis mélangez bien le tout.",
-            "Incorporez la farine tamisée et mélangez, puis ajoutez un peu d&rsquo;extrait de vanille.",
-            "Montez les blancs en neige avec une pincée de sel et un peu de jus de citron, en ajoutant le sucre tout doucement jusqu&rsquo;à ce qu&rsquo;ils soient bien fermes.",
-            "Incorporez délicatement les jaunes d&rsquo;œufs préparés aux blancs en neige à l&rsquo;aide d&rsquo;une maryse pour ne pas faire retomber la préparation.",
-            "Versez le tout dans un moule tapissé de papier cuisson, puis enveloppez l&rsquo;extérieur du moule avec du papier aluminium.",
-            "Placez le moule dans une plaque remplie d&rsquo;eau pour une cuisson au bain-marie à 160 °C pendant 1 heure.",
-            "Démoulez délicatement après cuisson."
+            "Préparer la pâte sucrée avec les ingrédients indiqués et foncer les cercles à tarte.",
+            "Réaliser le praliné amande vanille et confectionner le croustillant praliné avec les crêpes dentelle.",
+            "Préparer le biscuit madeleine et le cuire.",
+            "Confectionner le caramel au beurre salé.",
+            "Préparer le riz au lait vanillé.",
+            "Réaliser la crème gelachoc.",
+            "Monter et assembler les tartelettes (pâte, praliné, biscuit, caramel et riz au lait)."
         ],
         "tags": [
-            "Asie",
-            "pâtisserie"
+            "France",
+            "Glaces",
+            "pâtisserie",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8348",
+        "title": "Bûche de Noël Forêt-Noire",
+        "description": "Une bûche de Noël revisitée façon Forêt-Noire, ultra gourmande, légère et facile à réaliser avec une génoise cacao, une chantilly au mascarpone et des cerises Amarena.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "glaces",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7713245155037351201\" data-video-id=\"7713245155037351201\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7713245155037351201\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             4 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             120 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             30 g de cacao en poudre non sucré"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             130 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cuillère à soupe de levure chimique"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Une pincée de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             33 cL de crème à fouetter au mascarpone"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             25 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             150 g de cerises Amarena (ou griottes ou bigarreaux)"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             Copeaux de chocolat noir"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Sirop des cerises (pour imbiber)"
+            }
+        ],
+        "steps": [
+            "Réservez la crème à fouetter au mascarpone 15 à 20 minutes au congélateur. Fouettez-la ensuite jusqu&rsquo;à ce qu&rsquo;elle épaississe, puis ajoutez progressivement le sucre glace. Quand elle est bien ferme, réservez-la au réfrigérateur.",
+            "Séparez les blancs des jaunes d&rsquo;œufs pour la génoise. Battez les jaunes avec 65 g de sucre pendant 3 à 4 minutes jusqu&rsquo;à ce que le mélange blanchisse et forme un ruban.",
+            "Montez les blancs en neige. Lorsqu&rsquo;ils sont presque fermes, ajoutez la moitié restante du sucre (65 g) en filet tout en continuant de fouetter.",
+            "Ajoutez un tiers des blancs en neige dans les jaunes pour assouplir la préparation, puis incorporez délicatement le reste à l&rsquo;aide d&rsquo;une maryse.",
+            "Tamisez ensemble la farine, le cacao, la levure chimique et le sel. Incorporez ces poudres progressivement en mélangeant délicatement de bas en haut.",
+            "Étalez la pâte de façon régulière sur une plaque recouverte de papier cuisson ou d&rsquo;un tapis en silicone.",
+            "Faites cuire 10 à 12 minutes à 180 °C.",
+            "À la sortie du four, renversez la génoise sur un torchon propre et humide, puis retirez délicatement le papier ou le moule. Roulez-la immédiatement sur elle-même pendant qu&rsquo;elle est chaude pour qu&rsquo;elle prenne la forme, badigeonnez-la du sirop des cerises et laissez-la refroidir entièrement.",
+            "Étalez une partie de la crème fouettée sur le biscuit refroidi, répartissez les cerises un peu partout, puis roulez la bûche délicatement.",
+            "Recouvrez l&rsquo;extérieur de la bûche avec le reste de crème fouettée, râpez du chocolat noir par-dessus pour faire des copeaux et décorez avec quelques cerises et des brins de romarin."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Glaces",
+            "Noël"
         ],
         "isFeatured": false,
         "isFavorite": false,
