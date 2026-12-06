@@ -2,16 +2,16 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 05/12/2026 17:01:13
+ * Dernière mise à jour: 06/12/2026 11:27:46
  * Total: 901 recettes
  */
-export const exportSyncId = "1796490073503";
+export const exportSyncId = "1796556466850";
 export const mockRecipes: Recipe[] = [
     {
         "id": "8363",
         "title": "Rôti de porc aux épices cajun et patate douce rôtie",
         "description": "Un délicieux rôti de porc parfumé aux épices cajun, relevé d&rsquo;une touche de miel et servi avec une patate douce rôtie. Une recette simple et familiale qui se déguste aussi bien chaude que froide le lendemain.",
-        "image": "/images/recipe-placeholder.jpg",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8363.webp&v=1796558964000",
         "category": "plats",
         "difficulty": "moyen",
         "prepTime": 15,
