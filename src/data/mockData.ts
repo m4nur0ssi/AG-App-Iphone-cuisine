@@ -2,11 +2,334 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 07/12/2026 12:41:26
+ * Dernière mise à jour: 08/12/2026 14:12:05
  * Total: 910 recettes
  */
-export const exportSyncId = "1796647286248";
+export const exportSyncId = "1796739125888";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8370",
+        "title": "Chouchous maison",
+        "description": "Des délicieuses cacahuètes pralinées croustillantes, parfumées à la fleur de sel, idéales à offrir ou à savourer pendant les fêtes.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8370.webp&v=1796741624000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7716220302857981223\" data-video-id=\"7716220302857981223\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7716220302857981223\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥜\n             220 g de cacahuètes nature non salées (ou noix de pécan, amandes...)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             90 g de sucre blanc"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             2 cuillères à soupe d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             2 pincées de fleur de sel"
+            }
+        ],
+        "steps": [
+            "Versez le sucre et l&rsquo;eau dans une poêle.",
+            "Faites chauffer à feu moyen jusqu&rsquo;à ce que le sucre soit dissous et que le mélange commence à bouillonner.",
+            "Ajoutez les cacahuètes et mélangez continuellement pour bien les enrober.",
+            "Poursuivez la cuisson en remuant : le sucre va cristalliser et devenir sableux autour des cacahuètes.",
+            "Continuez de remuer délicatement pendant environ dix minutes jusqu&rsquo;à ce que le sucre fonde à nouveau et forme une jolie couche caramélisée qui enrobe les fruits secs. Baissez le feu si nécessaire.",
+            "Ajoutez la fleur de sel, mélangez puis étalez le tout bien à plat sur une feuille de papier cuisson.",
+            "Séparez les cacahuètes et laissez-les refroidir complètement avant de les stocker ou de les offrir."
+        ],
+        "tags": [
+            "France",
+            "Noël",
+            "Pas cher"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8379",
+        "title": "Bouchées croustillantes avocat, crevettes et mangue",
+        "description": "Des petites coupelles de wraps croustillantes garnies de guacamole crémeux, d&rsquo;une crevette, de dés de mangue et de baies roses, idéales pour un apéritif de fêtes frais et coloré.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8379.webp&v=1796741617000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714795934227434785\" data-video-id=\"7714795934227434785\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714795934227434785\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             2 galettes de wraps"
+            },
+            {
+                "quantity": "",
+                "name": "🥑\n             2 avocats"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             1 citron vert"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1/2 cuillère à café d&rsquo;ail en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel et poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 filet d&rsquo;huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🦐\n             18 crevettes"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1/4 de mangue"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Baies roses"
+            }
+        ],
+        "steps": [
+            "Coupez des galettes de wraps en triangles et placez-les dans un moule à muffins.",
+            "Badigeonnez légèrement d&rsquo;huile d&rsquo;olive et enfournez 15 minutes à 190 °C jusqu&rsquo;à ce qu&rsquo;ils soient dorés et croustillants.",
+            "Garnissez de guacamole à la poche à douille, ajoutez une crevette, quelques dés de mangue et des baies roses."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Noël",
+            "Poissons et crustacés",
+            "Sandwichs"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8381",
+        "title": "Purée et boulettes à la truffe",
+        "description": "Une délicieuse purée maison accompagnée de boulettes de viande parfumées à la truffe et nappées d&rsquo;une sauce onctueuse au fond de veau.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8381.webp&v=1796741610000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7716189146636668199\" data-video-id=\"7716189146636668199\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7716189146636668199\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             1,5 kg de pommes de terre"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             275 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             400 ml de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             600 g de viande hachée"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             190 g de sauce aux truffes"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Paprika"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             Ail en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Ciboulette"
+            },
+            {
+                "quantity": "",
+                "name": "🥖\n             70 g de chapelure"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Eau"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 càs de fond de veau"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             35 cl de crème"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            }
+        ],
+        "steps": [
+            "Éplucher et couper les pommes de terre grossièrement, puis les faire cuire dans l&rsquo;eau pendant environ 35 minutes.",
+            "Dans un saladier, mélanger la viande hachée, l&rsquo;œuf, la sauce aux truffes, le paprika, l&rsquo;ail en poudre, du sel, du poivre, la ciboulette et la chapelure.",
+            "Former les boulettes avec la préparation, puis les faire cuire.",
+            "Une fois les pommes de terre cuites, les écraser, puis incorporer le beurre en deux fois. Terminer en ajoutant le lait également en deux fois.",
+            "Réaliser la sauce en mélangeant un peu d&rsquo;eau avec le fond de veau, puis ajouter la crème et du poivre. Bien mélanger.",
+            "Dresser l&rsquo;assiette avec la purée, les boulettes et la sauce. Régalez-vous !"
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Noël"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8383",
+        "title": "Croissant Burger César au Poulet Croustillant",
+        "description": "Un délicieux croissant feuilleté doré au beurre à l&rsquo;ail et au persil, garni d&rsquo;une salade César crémeuse au parmesan et d&rsquo;une escalope de poulet panée bien croustillante.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8383.webp&v=1796741601000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714395470994476321\" data-video-id=\"7714395470994476321\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714395470994476321\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍗\n             1 escalope de poulet coupée en deux dans la longueur"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 c à café de paprika fumé"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 c à café d&rsquo;ail en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 c à café d&rsquo;oignon en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 c à café de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 c à café de poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 petit filet d&rsquo;huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 œuf battu"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             Farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥖\n             Chapelure panko"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile de friture"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             2 c à soupe de mayonnaise"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             Sauce Worcestershire"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 gousse d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Jus de citron"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Parmesan râpé"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 filet d&rsquo;huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel et poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🥗\n             Salade iceberg"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Croissants ouverts en deux dans l&rsquo;épaisseur"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             Beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Persil"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             Ail"
+            }
+        ],
+        "steps": [
+            "Coupez l&rsquo;escalope en deux dans la longueur et aplatissez-la avec le fond d&rsquo;une casserole. Assaisonnez-la avec le paprika fumé, l&rsquo;ail en poudre, l&rsquo;oignon en poudre, le sel, le poivre et un filet d&rsquo;huile d&rsquo;olive.",
+            "Passez chaque morceau de poulet dans la farine, puis dans l&rsquo;œuf battu et enfin dans la chapelure panko.",
+            "Faites frire le poulet dans de l&rsquo;huile bien chaude jusqu&rsquo;à ce qu&rsquo;il soit bien doré et croustillant.",
+            "Préparez la sauce en mélangeant la mayonnaise, la sauce Worcestershire, l&rsquo;ail, le jus de citron, le parmesan, un filet d&rsquo;huile d&rsquo;olive, le sel et le poivre, puis incorporez la salade iceberg.",
+            "Préparez un mélange de beurre, de persil et d&rsquo;ail. Faites snacker les croissants ouverts à la poêle avec une partie de ce mélange.",
+            "Étalez la sauce sur la base du croissant, ajoutez le poulet croustillant et la salade, puis refermez.",
+            "Badigeonnez le dessus du croissant avec le reste du mélange beurre-ail-persil et sauofragez généreusement de parmesan râpé."
+        ],
+        "tags": [
+            "épicé",
+            "Sandwichs",
+            "USA"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8366",
         "title": "Feuilletés coquillage au saumon fumé",
@@ -420,282 +743,6 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8383",
-        "title": "Croissant Burger César au Poulet Croustillant",
-        "description": "Un délicieux croissant feuilleté doré au beurre à l&rsquo;ail et au persil, garni d&rsquo;une salade César crémeuse au parmesan et d&rsquo;une escalope de poulet panée bien croustillante.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714395470994476321\" data-video-id=\"7714395470994476321\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714395470994476321\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍗\n             1 escalope de poulet coupée en deux dans la longueur"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 c à café de paprika fumé"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1 c à café d&rsquo;ail en poudre"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1 c à café d&rsquo;oignon en poudre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 c à café de sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1 c à café de poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 petit filet d&rsquo;huile d&rsquo;olive"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 œuf battu"
-            },
-            {
-                "quantity": "",
-                "name": "🌾\n             Farine"
-            },
-            {
-                "quantity": "",
-                "name": "🥖\n             Chapelure panko"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             Huile de friture"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             2 c à soupe de mayonnaise"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             Sauce Worcestershire"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1 gousse d&rsquo;ail"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Jus de citron"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             Parmesan râpé"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 filet d&rsquo;huile d&rsquo;olive"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel et poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🥗\n             Salade iceberg"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Croissants ouverts en deux dans l&rsquo;épaisseur"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             Beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Persil"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             Ail"
-            }
-        ],
-        "steps": [
-            "Coupez l&rsquo;escalope en deux dans la longueur et aplatissez-la avec le fond d&rsquo;une casserole. Assaisonnez-la avec le paprika fumé, l&rsquo;ail en poudre, l&rsquo;oignon en poudre, le sel, le poivre et un filet d&rsquo;huile d&rsquo;olive.",
-            "Passez chaque morceau de poulet dans la farine, puis dans l&rsquo;œuf battu et enfin dans la chapelure panko.",
-            "Faites frire le poulet dans de l&rsquo;huile bien chaude jusqu&rsquo;à ce qu&rsquo;il soit bien doré et croustillant.",
-            "Préparez la sauce en mélangeant la mayonnaise, la sauce Worcestershire, l&rsquo;ail, le jus de citron, le parmesan, un filet d&rsquo;huile d&rsquo;olive, le sel et le poivre, puis incorporez la salade iceberg.",
-            "Préparez un mélange de beurre, de persil et d&rsquo;ail. Faites snacker les croissants ouverts à la poêle avec une partie de ce mélange.",
-            "Étalez la sauce sur la base du croissant, ajoutez le poulet croustillant et la salade, puis refermez.",
-            "Badigeonnez le dessus du croissant avec le reste du mélange beurre-ail-persil et sauofragez généreusement de parmesan râpé."
-        ],
-        "tags": [
-            "épicé",
-            "Sandwichs",
-            "USA"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8381",
-        "title": "Purée et boulettes à la truffe",
-        "description": "Une délicieuse purée maison accompagnée de boulettes de viande parfumées à la truffe et nappées d&rsquo;une sauce onctueuse au fond de veau.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7716189146636668199\" data-video-id=\"7716189146636668199\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7716189146636668199\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍎\n             1,5 kg de pommes de terre"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             275 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             400 ml de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             600 g de viande hachée"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             190 g de sauce aux truffes"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Paprika"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             Ail en poudre"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Ciboulette"
-            },
-            {
-                "quantity": "",
-                "name": "🥖\n             70 g de chapelure"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Eau"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             2 càs de fond de veau"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             35 cl de crème"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            }
-        ],
-        "steps": [
-            "Éplucher et couper les pommes de terre grossièrement, puis les faire cuire dans l&rsquo;eau pendant environ 35 minutes.",
-            "Dans un saladier, mélanger la viande hachée, l&rsquo;œuf, la sauce aux truffes, le paprika, l&rsquo;ail en poudre, du sel, du poivre, la ciboulette et la chapelure.",
-            "Former les boulettes avec la préparation, puis les faire cuire.",
-            "Une fois les pommes de terre cuites, les écraser, puis incorporer le beurre en deux fois. Terminer en ajoutant le lait également en deux fois.",
-            "Réaliser la sauce en mélangeant un peu d&rsquo;eau avec le fond de veau, puis ajouter la crème et du poivre. Bien mélanger.",
-            "Dresser l&rsquo;assiette avec la purée, les boulettes et la sauce. Régalez-vous !"
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "Noël"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8379",
-        "title": "Bouchées croustillantes avocat, crevettes et mangue",
-        "description": "Des petites coupelles de wraps croustillantes garnies de guacamole crémeux, d&rsquo;une crevette, de dés de mangue et de baies roses, idéales pour un apéritif de fêtes frais et coloré.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714795934227434785\" data-video-id=\"7714795934227434785\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714795934227434785\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             2 galettes de wraps"
-            },
-            {
-                "quantity": "",
-                "name": "🥑\n             2 avocats"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             1 citron vert"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1/2 cuillère à café d&rsquo;ail en poudre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel et poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 filet d&rsquo;huile d&rsquo;olive"
-            },
-            {
-                "quantity": "",
-                "name": "🦐\n             18 crevettes"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1/4 de mangue"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Baies roses"
-            }
-        ],
-        "steps": [
-            "Coupez des galettes de wraps en triangles et placez-les dans un moule à muffins.",
-            "Badigeonnez légèrement d&rsquo;huile d&rsquo;olive et enfournez 15 minutes à 190 °C jusqu&rsquo;à ce qu&rsquo;ils soient dorés et croustillants.",
-            "Garnissez de guacamole à la poche à douille, ajoutez une crevette, quelques dés de mangue et des baies roses."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "Noël",
-            "Poissons et crustacés",
-            "Sandwichs"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
         "id": "8358",
         "title": "Gâteau au chocolat croustillant",
         "description": "Un gâteau au chocolat incroyablement moelleux nappé d&rsquo;une ganache soyeuse et surmonté d&rsquo;une épaisse couche de cornflakes enrobés de chocolat pour un croustillant irrésistible.",
@@ -770,53 +817,6 @@ export const mockRecipes: Recipe[] = [
             "Pas cher",
             "pâtisserie",
             "USA"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8370",
-        "title": "Chouchous maison",
-        "description": "Des délicieuses cacahuètes pralinées croustillantes, parfumées à la fleur de sel, idéales à offrir ou à savourer pendant les fêtes.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7716220302857981223\" data-video-id=\"7716220302857981223\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7716220302857981223\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥜\n             220 g de cacahuètes nature non salées (ou noix de pécan, amandes...)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             90 g de sucre blanc"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             2 cuillères à soupe d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             2 pincées de fleur de sel"
-            }
-        ],
-        "steps": [
-            "Versez le sucre et l&rsquo;eau dans une poêle.",
-            "Faites chauffer à feu moyen jusqu&rsquo;à ce que le sucre soit dissous et que le mélange commence à bouillonner.",
-            "Ajoutez les cacahuètes et mélangez continuellement pour bien les enrober.",
-            "Poursuivez la cuisson en remuant : le sucre va cristalliser et devenir sableux autour des cacahuètes.",
-            "Continuez de remuer délicatement pendant environ dix minutes jusqu&rsquo;à ce que le sucre fonde à nouveau et forme une jolie couche caramélisée qui enrobe les fruits secs. Baissez le feu si nécessaire.",
-            "Ajoutez la fleur de sel, mélangez puis étalez le tout bien à plat sur une feuille de papier cuisson.",
-            "Séparez les cacahuètes et laissez-les refroidir complètement avant de les stocker ou de les offrir."
-        ],
-        "tags": [
-            "France",
-            "Noël",
-            "Pas cher"
         ],
         "isFeatured": false,
         "isFavorite": false,
