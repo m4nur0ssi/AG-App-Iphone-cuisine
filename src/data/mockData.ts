@@ -2,11 +2,209 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 09/12/2026 13:25:49
- * Total: 915 recettes
+ * Dernière mise à jour: 09/12/2026 16:02:06
+ * Total: 918 recettes
  */
-export const exportSyncId = "1796822749684";
+export const exportSyncId = "1796832126626";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8408",
+        "title": "Feuilleté apéritif de Noël",
+        "description": "Une idée d&rsquo;apéritif simple et rapide pour les fêtes de fin d&rsquo;année, réalisée avec une pâte feuilletée, de l&rsquo;œuf et vos ingrédients préférés.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "aperitifs",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7450074942323887393\" data-video-id=\"7450074942323887393\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7450074942323887393\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             Pâte feuilletée"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             Œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Ingrédients de votre choix (garniture salée ou sucrée)"
+            }
+        ],
+        "steps": [
+            "Étaler la pâte feuilletée et la badigeonner d&rsquo;œuf.",
+            "Couper la pâte et piquer la surface avec une fourchette.",
+            "Ajouter les ingrédients par-dessus.",
+            "Enfourner pendant 15 à 20 minutes jusqu&rsquo;à ce que la pâte soit bien dorée."
+        ],
+        "tags": [
+            "Apéritifs",
+            "Noël",
+            "Pas cher",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8406",
+        "title": "Feuilleté tressé apéritif jambon et fromage",
+        "description": "Un feuilleté apéritif croustillant et fondant garni de fromage frais, de gouda et de jambon, parfait à partager.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "aperitifs",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7701021477302308128\" data-video-id=\"7701021477302308128\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7701021477302308128\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍝\n             2 pâtes feuilletées rectangulaires"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             250 g de fromage Philadelphia allégé"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             6 tranches de gouda (ou Maasdam ou gruyère)"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             4 tranches de jambon (de cochon ou de poulet)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 jaune d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             Un petit peu de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Graines de sésame"
+            }
+        ],
+        "steps": [
+            "Étalez la première pâte feuilletée rectangulaire.",
+            "Ajoutez une bonne dose de fromage Philadelphia sur la pâte.",
+            "Disposez par-dessus les tranches de gouda et les tranches de jambon.",
+            "Quadrillez le tout à l&rsquo;aide d&rsquo;un couteau bien aiguisé.",
+            "À l&rsquo;aide d&rsquo;un pinceau, badigeonnez la pâte feuilletée d&rsquo;un mélange de jaune d&rsquo;œuf et de lait.",
+            "Enfournez pendant 30 minutes à 180°C jusqu&rsquo;à ce que le feuilleté soit bien doré."
+        ],
+        "tags": [
+            "Apéritifs",
+            "France",
+            "Healthy",
+            "Pas cher",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8404",
+        "title": "Fajitas de poulet",
+        "description": "Des fajitas de poulet savoureuses et rapides, garnies de poivrons, d&rsquo;oignons, de fromage fondu et d&rsquo;une sauce crémeuse aux herbes.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7663072440716725536\" data-video-id=\"7663072440716725536\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7663072440716725536\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍗\n             Poulet"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivron"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             Oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Huile végétale"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             Ail en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             Oignon en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Paprika"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Piment"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Cumin"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre noir"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Tortillas"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Fromage"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Yaourt grec"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             Mayonnaise"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Coriandre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Jus de lime"
+            }
+        ],
+        "steps": [
+            "Placer le poulet, le poivron et l&rsquo;oignon sur une plaque de cuisson, arroser d&rsquo;huile végétale et assaisonner avec l&rsquo;ail en poudre, l&rsquo;oignon en poudre, le paprika, le piment, le cumin, le sel et le poivre noir.",
+            "Bien mélanger le tout.",
+            "Cuire au four à 200°C pendant 15 minutes.",
+            "Placer une tortilla dans une poêle, ajouter du fromage et laisser fondre, puis ajouter la garniture cuite, plier et faire dorer pendant une minute supplémentaire.",
+            "Pour la sauce, mélanger le yaourt grec, la mayonnaise, l&rsquo;ail en poudre, la coriandre, le jus de lime, le sel et le poivre."
+        ],
+        "tags": [
+            "épicé",
+            "Mexique",
+            "Sandwichs"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8402",
         "title": "Anneaux de pommes de terre croustillants au parmesan et à l&rsquo;ail",
