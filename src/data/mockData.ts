@@ -2,11 +2,441 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 08/12/2026 14:12:05
- * Total: 910 recettes
+ * Dernière mise à jour: 09/12/2026 13:25:49
+ * Total: 915 recettes
  */
-export const exportSyncId = "1796739125888";
+export const exportSyncId = "1796822749684";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8402",
+        "title": "Anneaux de pommes de terre croustillants au parmesan et à l&rsquo;ail",
+        "description": "De délicieux anneaux de pommes de terre écrasées, façonnés, panés et frits jusqu&rsquo;à obtenir un croustillant doré parfait, accompagnés d&rsquo;une sauce ranch crémeuse.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7621590124500929805\" data-video-id=\"7621590124500929805\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7621590124500929805\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             5 pommes de terre Russet, cuites et écrasées"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1/4 de tasse de fécule de maïs"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             1/4 de tasse de fromage parmesan râpé"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             2 cuillères à soupe de persil haché"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 cuillère à café d&rsquo;ail en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 cuillère à café de paprika fumé"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel et poivre selon le goût"
+            },
+            {
+                "quantity": "",
+                "name": "🥑\n             100 % pure huile d&rsquo;avocat (pour la friture)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Sauce ranch classique"
+            }
+        ],
+        "steps": [
+            "Éplucher et faire bouillir les pommes de terre jusqu&rsquo;à ce qu&rsquo;elles soient tendres à la fourchette, puis les réduire en purée lisse (sans grumeaux). Laisser tiédir légèrement pour faciliter la manipulation.",
+            "Ajouter la fécule de maïs, le parmesan, le persil, l&rsquo;ail en poudre, le paprika fumé, le sel et le poivre. Mélanger jusqu&rsquo;à l&rsquo;obtention d&rsquo;une pâte. Elle doit être souple et malléable, mais pas collante.",
+            "Étaler le mélange sur environ 1,3 cm d&rsquo;épaisseur. Utiliser un grand emporte-pièce pour le cercle extérieur et un plus petit pour couper le trou central.",
+            "Placer les anneaux sur un plateau et les congeler pendant 1 heure (c&rsquo;est une étape clé pour éviter qu&rsquo;ils ne se défont lors de la friture).",
+            "Chauffer l&rsquo;huile d&rsquo;avocat entre 175°C et 180°C. Faire frire par petits lots pendant 3 à 5 minutes jusqu&rsquo;à ce qu&rsquo;ils soient bien dorés et croustillants à l&rsquo;extérieur.",
+            "Retirer, égoutter, puis saupoudrer immédiatement d&rsquo;un peu de sel supplémentaire, de persil et de parmesan.",
+            "Tremper dans la sauce ranch classique et déguster chaud."
+        ],
+        "tags": [
+            "Accompagnements",
+            "épicé",
+            "USA",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8400",
+        "title": "Pommes de terre croustillantes à la harissa et au miel",
+        "description": "Des pommes de terre croustillantes enrobées d&rsquo;un mélange savoureux de harissa et de miel, servies sur un lit de yaourt crémeux au tahini.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7537756985467358486\" data-video-id=\"7537756985467358486\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7537756985467358486\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             Pommes de terre"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile neutre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Pâte de harissa"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             Miel"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Yaourt grec"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Pâte de sésame ou tahini"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Citron"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             Ail"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             Beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Ciboulette"
+            }
+        ],
+        "steps": [
+            "Couper les pommes de terre en morceaux de la taille d&rsquo;une bouchée et les faire bouillir jusqu&rsquo;à ce qu&rsquo;elles soient tendres à la fourchette (7 à 10 min).",
+            "Égoutter les pommes de terre et les secouer dans la casserole pour écorner les bords, ce qui les rendra plus croustillantes. Les laisser reposer quelques minutes pour évacuer l&rsquo;humidité.",
+            "Pendant ce temps, préparer la sauce dans un bol en mélangeant 4 cuillères à soupe de yaourt grec, 1 grosse cuillère à soupe de tahini, une petite gousse d&rsquo;ail, du jus de citron et du sel. Rectifier l&rsquo;assaisonnement selon les goûts.",
+            "Ajouter une quantité généreuse d&rsquo;huile neutre sur une plaque de cuisson et faire chauffer l&rsquo;huile quelques minutes avant d&rsquo;y déposer les pommes de terre.",
+            "Faire cuire les pommes de terre à 180°C jusqu&rsquo;à ce qu&rsquo;elles soient croustillantes à l&rsquo;extérieur, environ 45 minutes, en remuant toutes les 15 minutes.",
+            "Une fois les pommes de terre cuites, faire chauffer une poêle à feu moyen avec de l&rsquo;huile d&rsquo;olive, du beurre et de l&rsquo;ail émincé. Faire revenir 2 minutes puis ajouter 2 cuillères à soupe de harissa (selon la tolérance au piquant) et 1 cuillère à soupe de miel.",
+            "Mélanger le tout, ajouter les pommes de terre, puis dresser sur un lit de yaourt au tahini, parsemer de ciboulette et ajouter un filet de jus de citron."
+        ],
+        "tags": [
+            "Accompagnements",
+            "épicé",
+            "Healthy",
+            "Orient",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8398",
+        "title": "Bao buns aux hauts de poulet laqués et salade de concombres",
+        "description": "Des petits pains briochés vapeur faits maison (bao buns), garnis de tendres hauts de poulet marinés et laqués, accompagnés d&rsquo;une salade de concombres croquante et relevée.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7549252734893985046\" data-video-id=\"7549252734893985046\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7549252734893985046\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             330 g de farine blanche"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 cuillère à café de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1/2 cuillère à café de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             3 g de levure sèche ou 10 g de levure fraîche"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             30 ml de lait à température ambiante"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             150 ml d&rsquo;eau tiède (environ 25 degrés)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cuillère à soupe d&rsquo;huile"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 cuillère à café de vinaigre"
+            },
+            {
+                "quantity": "",
+                "name": "🍗\n             400 g de hauts de poulet désossés et sans peau"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1/2 cuillère à café de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1/2 cuillère à café de poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 cuillère à café de paprika fumé"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1/2 cuillère à café de cumin"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             1/2 cuillère à café de moutarde en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             1/4 de cuillère à café de coriandre en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1/4 de cuillère à café d&rsquo;harissa"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             2 gousses d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 cuillères à soupe de yaourt grec"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 cuillère à soupe d&rsquo;huile de sésame"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             1 cuillère à soupe de ketchup"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 cuillères à soupe de sauce teriyaki"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             Mayonnaise à la sriracha (pour le service)"
+            },
+            {
+                "quantity": "",
+                "name": "🥒\n             1 concombre à salade"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1/2 oignon rouge"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1/4 de cuillère à café de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 gousse d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cuillère à soupe de tahini"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 cuillère à soupe d&rsquo;huile de sésame"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 cuillère à café de miel"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Zeste et jus d&rsquo;un demi-citron"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cuillère à soupe de graines de sésame"
+            }
+        ],
+        "steps": [
+            "Dans un bol, mélangez l&rsquo;eau, le sucre et la levure, puis laissez reposer 5 minutes. Ajoutez la farine, le sel, l&rsquo;huile, le lait et le vinaigre. Mélangez avec une cuillère, puis pétrissez pendant 7 à 10 minutes. Formez une boule de pâte et placez-la dans un bol huilé. Couvrez de film étirable et laissez doubler de volume à température ambiante (environ 60 minutes).",
+            "Pétrissez à nouveau la pâte et divisez-la en 12 parts égales. Façonnez chaque morceau en boule et laissez reposer 10 minutes sous un linge. Aplatissez chaque boule au rouleau pour former un cercle de 3 mm d&rsquo;épaisseur. Badigeonnez d&rsquo;huile et pliez la pâte autour d&rsquo;un bâtonnet à sushi huilé ou d&rsquo;un manche de cuillère en bois. Retirez le bâtonnet et déposez le pain sur un petit morceau de papier sulfurisé (pour éviter qu&rsquo;il ne colle). Répétez l&rsquo;opération avec le reste des boules. Couvrez de film étirable et laissez lever 25 à 30 minutes à température ambiante.",
+            "Remplissez une casserole (adaptée au diamètre de votre panier vapeur en bambou) d&rsquo;environ 4 dl d&rsquo;eau et portez à feu moyen. Lorsque l&rsquo;eau bout, réduisez à feu doux, placez le panier vapeur et 4 bao buns avec leur papier sulfurisé.",
+            "Couvrez et faites cuire les pains à la vapeur pendant 8 à 10 minutes. Retirez-les et laissez-les refroidir sur une planche. (Les pains cuits peuvent être congelés : laissez-les refroidir, placez-les dans un sac plastique et congelez. Pour les consommer, dé congelez-les à température ambiante et réchauffez-les brièvement à la vapeur pendant environ 1 minute).",
+            "Pour la viande, placez les hauts de poulet dans un bol, ajoutez l&rsquo;ail râpé, les épices, l&rsquo;huile et le yaourt grec, puis mélangez bien. Laissez mariner dans un bol couvert au réfrigérateur pendant 2 heures, ou toute une nuit de préférence.",
+            "Sortez la viande du réfrigérateur 15 minutes avant la cuisson. Faites chauffer un gril ou un barbecue et faites cuire le poulet pendant environ 5 à 7 minutes de chaque côté, jusqu&rsquo;à ce qu&rsquo;il soit entièrement cuit. Retirez le poulet, ajoutez les sucs de cuisson, le ketchup et la sauce teriyaki, mélangez et laissez reposer 5 minutes avant de couper en lanières.",
+            "Lavez le concombre, épluchez-le si vous le souhaitez, puis tranchez-le finement à la mandoline. Émincez l&rsquo;oignon rouge en demi-lunes. Mettez le concombre et l&rsquo;oignon dans un bol, ajoutez l&rsquo;ail râpé, le sel, le jus et le zeste de citron, l&rsquo;huile, le tahini, le miel et les graines de sésame, puis mélangez bien.",
+            "Tartinez l&rsquo;intérieur de chaque bao bun de mayonnaise à la sriracha, ajoutez la salade, le poulet et parsemez de quelques graines de sésame."
+        ],
+        "tags": [
+            "Asie",
+            "barbecue",
+            "épicé",
+            "Sandwichs"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8396",
+        "title": "Pommes de terre rôties au chili, à l&rsquo;ail et au miel",
+        "description": "Des pommes de terre rôties croustillantes nappées d&rsquo;une sauce sucrée et épicée à l&rsquo;ail, au piment et au miel.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7345914440245726497\" data-video-id=\"7345914440245726497\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7345914440245726497\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             1,5 kg de pommes de terre Maris Piper, pelées et coupées en morceaux réguliers"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1/2 cuillère à café de bicarbonate de soude"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 cuillère à soupe d&rsquo;ail écrasé"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             3 cuillères à soupe de piment croustillant (type Lao Gan Ma)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 cuillère à soupe et demie de miel"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             1 cuillère à soupe et demie de sauce soja claire"
+            },
+            {
+                "quantity": "",
+                "name": "🍚\n             1 cuillère à soupe de vinaigre de riz"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             2 à 3 oignons nouveaux, finement émincés"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Une poignée de coriandre, finement émincée"
+            }
+        ],
+        "steps": [
+            "Préchauffez votre four à 190°C (chaleur tournante).",
+            "Plongez les pommes de terre dans une grande casserole d&rsquo;eau froide. Ajoutez du sel, le bicarbonate de soude et portez à ébullition. Laissez bouillir jusqu&rsquo;à ce qu&rsquo;un couteau y pénètre facilement, soit environ 10 à 15 minutes. Égouttez-les et laissez-les sécher à la vapeur.",
+            "Versez une quantité généreuse d&rsquo;huile dans une grande plaque de cuisson et placez-la au four pour la faire chauffer quelques minutes. Retirez-la, ajoutez les pommes de terre, du sel et mélangez pour bien les enrober d&rsquo;huile. Faites rôtir pendant 50 à 60 minutes, en les retournant de temps en temps, jusqu&rsquo;à ce qu&rsquo;elles soient dorées et croustillantes.",
+            "Pendant ce temps, placez l&rsquo;ail écrasé dans un bol. Faites chauffer le piment croustillant dans une casserole jusqu&rsquo;à ce qu&rsquo;il grésille (environ 130°C si vous utilisez un thermomètre). Versez-le sur l&rsquo;ail et remuez. Laissez reposer une minute, puis ajoutez le miel, la sauce soja, le vinaigre, les oignons nouveaux et la coriandre. Mélangez et ajustez l&rsquo;équilibre sucré/salé selon vos goûts.",
+            "Versez cette préparation sur les pommes de terre et remuez bien. Servez et régalez-vous !"
+        ],
+        "tags": [
+            "Accompagnements",
+            "Asie",
+            "épicé",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8394",
+        "title": "Mini Boules Feuilletées à la Mozzarella",
+        "description": "De délicieuses petites boules de pâte feuilletée garnies de mozzarella fondante et badigeonnées d&rsquo;un mélange d&rsquo;huile d&rsquo;olive à l&rsquo;ail et aux herbes.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "aperitifs",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711755768852270369\" data-video-id=\"7711755768852270369\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711755768852270369\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             Pâte feuilletée"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Mozzarella"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 jaune d'œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 gousse d'ail"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Persil frais"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d'olive"
+            }
+        ],
+        "steps": [
+            "Découper la pâte feuilletée en petits morceaux.",
+            "Garnir chaque morceau de pâte avec un morceau de mozzarella et former des boules.",
+            "Disposer les boules sur une plaque de cuisson et les badigeonner de jaune d'œuf.",
+            "Préparer un mélange d&rsquo;huile d&rsquo;olive, d&rsquo;ail écrasé et de persil haché.",
+            "Badigeonner les boules avec le mélange à l&rsquo;ail et aux herbes.",
+            "Enfourner jusqu&rsquo;à ce qu&rsquo;elles soient bien dorées et croustillantes."
+        ],
+        "tags": [
+            "Apéritifs",
+            "Pas cher",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8370",
         "title": "Chouchous maison",
