@@ -1,8 +1,8 @@
 {
-  "lastSync": "2026-12-11T19:12:25.550Z",
-  "totalRecipes": 921,
+  "lastSync": "2026-12-11T21:42:47.218Z",
+  "totalRecipes": 922,
   "trigger": "repository_dispatch",
   "mode": "recent",
   "status": "success",
-  "ts": 1797016345
+  "ts": 1797025367
 }

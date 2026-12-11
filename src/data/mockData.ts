@@ -2,11 +2,61 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 11/12/2026 19:12:25
- * Total: 921 recettes
+ * Dernière mise à jour: 11/12/2026 21:42:47
+ * Total: 922 recettes
  */
-export const exportSyncId = "1797016345518";
+export const exportSyncId = "1797025367188";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8427",
+        "title": "Molly Cake",
+        "description": "Découvrez le Molly Cake, un biscuit ultra-moelleux et aérien, idéal pour remplacer la génoise dans vos layer cakes, entremets ou gâteaux décorés.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "glaces",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7534953502116826390\" data-video-id=\"7534953502116826390\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7534953502116826390\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             125 g d'œufs entiers"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             200 g de sucre semoule"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             200 g de farine T45"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             8 g de levure chimique"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             200 g de crème chantilly (185 g de crème 30% + 15 g de sucre glace)"
+            }
+        ],
+        "steps": [
+            "Montez les œufs et le sucre à froid au batteur jusqu&rsquo;à obtenir une texture de ruban souple et que le mélange blanchisse.",
+            "Tamisez la farine et la levure chimique directement au-dessus de la masse et incorporez délicatement à l&rsquo;aide d&rsquo;une maryse en plusieurs fois pour éviter les grumeaux et préserver la légèreté.",
+            "Montez la crème chantilly souple, puis ajoutez-la délicatement à la préparation pour un maximum de moelleux.",
+            "Versez et étalez la pâte de manière homogène sur une plaque à l&rsquo;aide d&rsquo;une spatule.",
+            "Enfournez pour 12 minutes à 180°C en chaleur tournante.",
+            "Laissez refroidir le biscuit, retournez-le puis décollez délicatement le papier sulfurisé."
+        ],
+        "tags": [
+            "France",
+            "Glaces",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8394",
         "title": "Mini Boules Feuilletées à la Mozzarella",
