@@ -2,16 +2,16 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 11/12/2026 21:42:47
+ * Dernière mise à jour: 12/12/2026 17:54:40
  * Total: 922 recettes
  */
-export const exportSyncId = "1797025367188";
+export const exportSyncId = "1797098080810";
 export const mockRecipes: Recipe[] = [
     {
         "id": "8427",
         "title": "Molly Cake",
         "description": "Découvrez le Molly Cake, un biscuit ultra-moelleux et aérien, idéal pour remplacer la génoise dans vos layer cakes, entremets ou gâteaux décorés.",
-        "image": "/images/recipe-placeholder.jpg",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8427.webp&v=1797100553000",
         "category": "glaces",
         "difficulty": "moyen",
         "prepTime": 15,
