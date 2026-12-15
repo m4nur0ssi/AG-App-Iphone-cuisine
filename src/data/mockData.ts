@@ -2,11 +2,332 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 14/12/2026 22:19:15
+ * Dernière mise à jour: 15/12/2026 22:44:10
  * Total: 931 recettes
  */
-export const exportSyncId = "1797286755077";
+export const exportSyncId = "1797374650072";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8430",
+        "title": "Croissants feuilletés au saumon et fromage frais",
+        "description": "De petits croissants feuilletés parfaits pour un apéritif de Noël rapide et gourmand, garnis de saumon et de fromage frais.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8430.webp&v=1797377181000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7716988641188318503\" data-video-id=\"7716988641188318503\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7716988641188318503\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             1 pâte feuilletée"
+            },
+            {
+                "quantity": "",
+                "name": "🐟\n             2 tranches de saumon"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 jaune d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Graines de sésame"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Fromage frais"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             Œufs de truite (optionnel)"
+            }
+        ],
+        "steps": [
+            "Déroulez la pâte feuilletée et découpez-la pour former des triangles de croissants.",
+            "Garnissez chaque triangle de fromage frais et d&rsquo;un morceau de saumon.",
+            "Roulez la pâte pour former les petits croissants.",
+            "Badigeonnez-les avec le jaune d&rsquo;œuf et parsemez de graines de sésame.",
+            "Enfournez à 180 degrés pendant 20 minutes."
+        ],
+        "tags": [
+            "Noël",
+            "Poissons et crustacés"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8432",
+        "title": "Vol-au-vent aux noix de pétoncles pour Noël",
+        "description": "Une entrée originale et économique en forme de coquille Saint-Jacques, garnie de poireaux, champignons et noix de pétoncles dans une sauce crémeuse.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8432.webp&v=1797377174000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7715117528447536423\" data-video-id=\"7715117528447536423\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7715117528447536423\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥜\n             500 g de noix de pétoncles ou noix de Saint-Jacques"
+            },
+            {
+                "quantity": "",
+                "name": "🍝\n             Pâtes feuilletées"
+            },
+            {
+                "quantity": "",
+                "name": "🍐\n             2 blancs de poireaux"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             2 échalotes"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             250 g de champignons de Paris"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             40 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             15 cl de vin blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             20 cl de crème liquide entière"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 œuf pour la dorure"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Ciboulette"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            }
+        ],
+        "steps": [
+            "Saisissez rapidement les noix de pétoncles dans une poêle avec un peu de beurre, puis réservez-les.",
+            "Dans la même poêle, faites revenir à feu doux les échalotes ciselées et les poireaux émincés.",
+            "Coupez les champignons, faites-les sauter à la poêle et ajoutez-les aux poireaux.",
+            "Déglacez avec le vin blanc et laissez réduire.",
+            "Ajoutez la crème liquide, salez, poivrez et laissez réduire jusqu'à obtenir une sauce onctueuse, puis incorporez les noix de pétoncles.",
+            "Posez du papier cuisson transparent sur la pâte feuilletée, dessinez la forme d&rsquo;une coquille Saint-Jacques en appuyant légèrement, puis découpez.",
+            "Pour le montage, préparez trois parties : la base du dessous, la base du milieu creusée collée avec un peu de la dorure, et la coquille du dessus.",
+            "Piquez le centre de la base, badigeonnez de dorure à l&rsquo;œuf et enfournez à 180 °C pendant 15 à 20 minutes en cuisant les chapeaux séparément.",
+            "Garnissez les feuilletés avec la préparation bien chaude et déposez les chapeaux par-dessus."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Noël",
+            "Pas cher",
+            "Poissons et crustacés"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8434",
+        "title": "Feuilletés à la feta et au miel",
+        "description": "De délicieux petits feuilletés croustillants garnis d&rsquo;un mélange de feta et de mozzarella, dorés au four et sublimés par un filet de miel et du thym frais.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8434.webp&v=1797377167000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7710333834096692502\" data-video-id=\"7710333834096692502\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7710333834096692502\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             1 pâte feuilletée (en rouleau)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             200 g de feta bien émiettée"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             120 g de mozzarella râpée"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 œuf (blanc et jaune séparés)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Graines de sésame"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             Miel"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Thym frais"
+            }
+        ],
+        "steps": [
+            "Préchauffer le four à 180 °C.",
+            "Mélanger les deux types de fromage avec le blanc d&rsquo;œuf (garder le jaune de côté pour la dorure).",
+            "Étaler ce mélange sur la pâte feuilletée, en laissant un léger espace vide verticalement au milieu.",
+            "Couper la pâte en deux au milieu pour séparer les deux côtés, puis rouler chaque côté sur lui-même.",
+            "Découper en morceaux de 2 à 3 cm de large et les aplatir autant que possible.",
+            "Disposer les morceaux sur une plaque de cuisson recouverte de papier sulfurisé.",
+            "Mélanger le jaune d&rsquo;œuf avec un trait d&rsquo;eau et badigeonner les feuilletés.",
+            "Saupoudrer de graines de sésame et enfourner pendant 18 à 20 minutes jusqu&rsquo;à ce qu&rsquo;ils soient bien dorés et gonflés.",
+            "Dès la sortie du four, arroser d&rsquo;un filet de miel et parsemer d&rsquo;un peu de thym."
+        ],
+        "tags": [
+            "Noël",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8436",
+        "title": "Piles de pommes de terre croustillantes du Sud-Ouest",
+        "description": "Des couches de pommes de terre assaisonnées aux épices tacos, dotées d&rsquo;une croûte de fromage croustillante et arrosées de sauce chipotle.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8436.webp&v=1797377160000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7312889836287954207\" data-video-id=\"7312889836287954207\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7312889836287954207\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             3 à 4 grosses pommes de terre coupées finement"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             1 cuillère à soupe de beurre à l&rsquo;ail fondu"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 cuillères à soupe d&rsquo;assaisonnement doux pour tacos"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d&rsquo;olive en spray"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Fromage Pepper Jack râpé"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Sauce ranch au chipotle"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Ciboulette"
+            }
+        ],
+        "steps": [
+            "Couper finement 3 à 4 grosses pommes de terre à l&rsquo;aide d&rsquo;un couteau ou d&rsquo;une mandoline.",
+            "Ajouter les pommes de terre dans un grand bol avec 1 cuillère à soupe de beurre à l&rsquo;ail fondu et 2 cuillères à soupe d&rsquo;assaisonnement doux pour tacos, puis bien mélanger.",
+            "Vaporiser un moule à cupcakes avec de l&rsquo;huile d&rsquo;olive en spray.",
+            "Ajouter 1 cuillère à café de fromage Pepper Jack râpé dans chaque empreinte du moule à cupcakes.",
+            "Disposer les tranches de pommes de terre en couches dans chaque empreinte jusqu&rsquo;en haut.",
+            "Garnir les pommes de terre avec un supplément de fromage (remplir).",
+            "Cuire à découvert à 200 °C (400 °F) pendant 35 à 45 minutes, jusqu&rsquo;à ce qu&rsquo;elles soient croustillantes et dorées.",
+            "Garnir de sauce ranch au chipotle et de ciboulette avant de servir."
+        ],
+        "tags": [
+            "épicé",
+            "Noël",
+            "USA",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8438",
+        "title": "Jambon spirale de Noël laqué au miel et à la moutarde",
+        "description": "Un magnifique jambon de Noël en spirale, tendre et juteux à l&rsquo;intérieur, nappé d&rsquo;un glaçage sucré et moutardé irrésistible.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8438.webp&v=1797377153000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7451669033533066501\" data-video-id=\"7451669033533066501\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7451669033533066501\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥓\n             1 jambon en spirale de 1,8 kg (totalement cuit)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 tasse de miel"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             1/2 tasse de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             3 cuillères à soupe de moutarde de Dijon"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 tasses de jus d&rsquo;ananas"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             2 cuillères à soupe de moutarde à l&rsquo;ancienne"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1/4 tasse de cassonade"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             2 cuillères à soupe de miel"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cuillère à soupe d&rsquo;épices Jerk séchées"
+            }
+        ],
+        "steps": [
+            "Badigeonnez soigneusement le jambon en veillant à bien faire pénétrer la sauce entre toutes les couches.",
+            "Placez le jambon dans un plat à rôtir et enfournez à 160°C (325°F) pendant 2 heures.",
+            "Préparez le glaçage en portant à frémissement le jus d&rsquo;ananas, la moutarde à l&rsquo;ancienne, la cassonade, le miel et les épices Jerk, puis faites réduire de moitié ou jusqu&rsquo;à épaississement.",
+            "Après 2 heures de cuisson, sortez le jambon du four, appliquez le glaçage et remettez au four pendant 10 minutes.",
+            "Laissez reposer 10 minutes avant de servir, puis mélangez les sucs de cuisson avec le reste du glaçage pour obtenir une délicieuse sauce d&rsquo;accompagnement."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Noël",
+            "USA"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8446",
         "title": "Cassolettes de ravioles au foie gras et aux champignons",
@@ -236,327 +557,6 @@ export const mockRecipes: Recipe[] = [
             "Gratins",
             "Noël",
             "Pas cher"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8438",
-        "title": "Jambon spirale de Noël laqué au miel et à la moutarde",
-        "description": "Un magnifique jambon de Noël en spirale, tendre et juteux à l&rsquo;intérieur, nappé d&rsquo;un glaçage sucré et moutardé irrésistible.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7451669033533066501\" data-video-id=\"7451669033533066501\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7451669033533066501\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥓\n             1 jambon en spirale de 1,8 kg (totalement cuit)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             1 tasse de miel"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             1/2 tasse de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             3 cuillères à soupe de moutarde de Dijon"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             2 tasses de jus d&rsquo;ananas"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             2 cuillères à soupe de moutarde à l&rsquo;ancienne"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1/4 tasse de cassonade"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             2 cuillères à soupe de miel"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 cuillère à soupe d&rsquo;épices Jerk séchées"
-            }
-        ],
-        "steps": [
-            "Badigeonnez soigneusement le jambon en veillant à bien faire pénétrer la sauce entre toutes les couches.",
-            "Placez le jambon dans un plat à rôtir et enfournez à 160°C (325°F) pendant 2 heures.",
-            "Préparez le glaçage en portant à frémissement le jus d&rsquo;ananas, la moutarde à l&rsquo;ancienne, la cassonade, le miel et les épices Jerk, puis faites réduire de moitié ou jusqu&rsquo;à épaississement.",
-            "Après 2 heures de cuisson, sortez le jambon du four, appliquez le glaçage et remettez au four pendant 10 minutes.",
-            "Laissez reposer 10 minutes avant de servir, puis mélangez les sucs de cuisson avec le reste du glaçage pour obtenir une délicieuse sauce d&rsquo;accompagnement."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "Noël",
-            "USA"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8436",
-        "title": "Piles de pommes de terre croustillantes du Sud-Ouest",
-        "description": "Des couches de pommes de terre assaisonnées aux épices tacos, dotées d&rsquo;une croûte de fromage croustillante et arrosées de sauce chipotle.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7312889836287954207\" data-video-id=\"7312889836287954207\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7312889836287954207\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍎\n             3 à 4 grosses pommes de terre coupées finement"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             1 cuillère à soupe de beurre à l&rsquo;ail fondu"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             2 cuillères à soupe d&rsquo;assaisonnement doux pour tacos"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             Huile d&rsquo;olive en spray"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Fromage Pepper Jack râpé"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Sauce ranch au chipotle"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Ciboulette"
-            }
-        ],
-        "steps": [
-            "Couper finement 3 à 4 grosses pommes de terre à l&rsquo;aide d&rsquo;un couteau ou d&rsquo;une mandoline.",
-            "Ajouter les pommes de terre dans un grand bol avec 1 cuillère à soupe de beurre à l&rsquo;ail fondu et 2 cuillères à soupe d&rsquo;assaisonnement doux pour tacos, puis bien mélanger.",
-            "Vaporiser un moule à cupcakes avec de l&rsquo;huile d&rsquo;olive en spray.",
-            "Ajouter 1 cuillère à café de fromage Pepper Jack râpé dans chaque empreinte du moule à cupcakes.",
-            "Disposer les tranches de pommes de terre en couches dans chaque empreinte jusqu&rsquo;en haut.",
-            "Garnir les pommes de terre avec un supplément de fromage (remplir).",
-            "Cuire à découvert à 200 °C (400 °F) pendant 35 à 45 minutes, jusqu&rsquo;à ce qu&rsquo;elles soient croustillantes et dorées.",
-            "Garnir de sauce ranch au chipotle et de ciboulette avant de servir."
-        ],
-        "tags": [
-            "épicé",
-            "Noël",
-            "USA",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8434",
-        "title": "Feuilletés à la feta et au miel",
-        "description": "De délicieux petits feuilletés croustillants garnis d&rsquo;un mélange de feta et de mozzarella, dorés au four et sublimés par un filet de miel et du thym frais.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7710333834096692502\" data-video-id=\"7710333834096692502\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7710333834096692502\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🌾\n             1 pâte feuilletée (en rouleau)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             200 g de feta bien émiettée"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             120 g de mozzarella râpée"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 œuf (blanc et jaune séparés)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Graines de sésame"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             Miel"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Thym frais"
-            }
-        ],
-        "steps": [
-            "Préchauffer le four à 180 °C.",
-            "Mélanger les deux types de fromage avec le blanc d&rsquo;œuf (garder le jaune de côté pour la dorure).",
-            "Étaler ce mélange sur la pâte feuilletée, en laissant un léger espace vide verticalement au milieu.",
-            "Couper la pâte en deux au milieu pour séparer les deux côtés, puis rouler chaque côté sur lui-même.",
-            "Découper en morceaux de 2 à 3 cm de large et les aplatir autant que possible.",
-            "Disposer les morceaux sur une plaque de cuisson recouverte de papier sulfurisé.",
-            "Mélanger le jaune d&rsquo;œuf avec un trait d&rsquo;eau et badigeonner les feuilletés.",
-            "Saupoudrer de graines de sésame et enfourner pendant 18 à 20 minutes jusqu&rsquo;à ce qu&rsquo;ils soient bien dorés et gonflés.",
-            "Dès la sortie du four, arroser d&rsquo;un filet de miel et parsemer d&rsquo;un peu de thym."
-        ],
-        "tags": [
-            "Noël",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8432",
-        "title": "Vol-au-vent aux noix de pétoncles pour Noël",
-        "description": "Une entrée originale et économique en forme de coquille Saint-Jacques, garnie de poireaux, champignons et noix de pétoncles dans une sauce crémeuse.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7715117528447536423\" data-video-id=\"7715117528447536423\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7715117528447536423\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥜\n             500 g de noix de pétoncles ou noix de Saint-Jacques"
-            },
-            {
-                "quantity": "",
-                "name": "🍝\n             Pâtes feuilletées"
-            },
-            {
-                "quantity": "",
-                "name": "🍐\n             2 blancs de poireaux"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             2 échalotes"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             250 g de champignons de Paris"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             40 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             15 cl de vin blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             20 cl de crème liquide entière"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 œuf pour la dorure"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Ciboulette"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            }
-        ],
-        "steps": [
-            "Saisissez rapidement les noix de pétoncles dans une poêle avec un peu de beurre, puis réservez-les.",
-            "Dans la même poêle, faites revenir à feu doux les échalotes ciselées et les poireaux émincés.",
-            "Coupez les champignons, faites-les sauter à la poêle et ajoutez-les aux poireaux.",
-            "Déglacez avec le vin blanc et laissez réduire.",
-            "Ajoutez la crème liquide, salez, poivrez et laissez réduire jusqu'à obtenir une sauce onctueuse, puis incorporez les noix de pétoncles.",
-            "Posez du papier cuisson transparent sur la pâte feuilletée, dessinez la forme d&rsquo;une coquille Saint-Jacques en appuyant légèrement, puis découpez.",
-            "Pour le montage, préparez trois parties : la base du dessous, la base du milieu creusée collée avec un peu de la dorure, et la coquille du dessus.",
-            "Piquez le centre de la base, badigeonnez de dorure à l&rsquo;œuf et enfournez à 180 °C pendant 15 à 20 minutes en cuisant les chapeaux séparément.",
-            "Garnissez les feuilletés avec la préparation bien chaude et déposez les chapeaux par-dessus."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "France",
-            "Noël",
-            "Pas cher",
-            "Poissons et crustacés"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8430",
-        "title": "Croissants feuilletés au saumon et fromage frais",
-        "description": "De petits croissants feuilletés parfaits pour un apéritif de Noël rapide et gourmand, garnis de saumon et de fromage frais.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7716988641188318503\" data-video-id=\"7716988641188318503\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7716988641188318503\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🌾\n             1 pâte feuilletée"
-            },
-            {
-                "quantity": "",
-                "name": "🐟\n             2 tranches de saumon"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 jaune d&rsquo;œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Graines de sésame"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Fromage frais"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             Œufs de truite (optionnel)"
-            }
-        ],
-        "steps": [
-            "Déroulez la pâte feuilletée et découpez-la pour former des triangles de croissants.",
-            "Garnissez chaque triangle de fromage frais et d&rsquo;un morceau de saumon.",
-            "Roulez la pâte pour former les petits croissants.",
-            "Badigeonnez-les avec le jaune d&rsquo;œuf et parsemez de graines de sésame.",
-            "Enfournez à 180 degrés pendant 20 minutes."
-        ],
-        "tags": [
-            "Noël",
-            "Poissons et crustacés"
         ],
         "isFeatured": false,
         "isFavorite": false,
