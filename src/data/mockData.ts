@@ -2,11 +2,1753 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 18/12/2026 09:25:05
- * Total: 937 recettes
+ * Dernière mise à jour: 18/12/2026 20:53:12
+ * Total: 939 recettes
  */
-export const exportSyncId = "1797585905411";
+export const exportSyncId = "1797627192220";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "4725",
+        "title": "Crispy Beef Tacos",
+        "description": "Une recette de tacos au bœuf croustillants, garnis de fromage mozzarella, accompagnés d&rsquo;une sauce maison crémeuse et d&rsquo;une salsa fraîche.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F03%2FCrispy-Braised-Chipotle-Beef-Tacos-1.jpeg&v=1797629387000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7590791206016257302\" data-video-id=\"7590791206016257302\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7590791206016257302\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             Tortillas de blé"
+            },
+            {
+                "quantity": "",
+                "name": "🥩\n             250g Bœuf haché"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             2 petits oignons"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Huile végétale pour la friture"
+            },
+            {
+                "quantity": "",
+                "name": "🍅\n             1 cuillère à soupe de concentré de tomate"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Assaisonnement pour tacos (facultatif)"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 cuillère à soupe de paprika fumé"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 cuillère à café de poudre d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 cuillère à café de poudre d&rsquo;oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cuillère à café d&rsquo;origan"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 cuillère à café de flocons de piment"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 cuillère à café de poivre de Cayenne"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cuillère à café de fécule de maïs (facultatif)"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             3 gousses d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cuillère à café de pâte de chipotle (facultatif)"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             1/2 tasse d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel et poivre au goût"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Fromage mozzarella"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             Mayonnaise (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             Ketchup (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             Moutarde au miel (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Pâte de chipotle (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Sauce BBQ (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Jus de citron (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🍅\n             Tomates (pour la salsa)"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             Oignon (pour la salsa)"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Coriandre (pour la salsa)"
+            },
+            {
+                "quantity": "",
+                "name": "🍚\n             Vinaigre de riz (pour la salsa)"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Jus de citron vert (pour la salsa)"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel et poivre (pour la salsa)"
+            }
+        ],
+        "steps": [
+            "Les étapes de préparation ne sont pas détaillées dans la description fournie."
+        ],
+        "tags": [
+            "Mexique"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "4002",
+        "title": "Lahsa Yéménite",
+        "description": "Un plat yéménite traditionnel à base d&rsquo;oignons, de tomates et d&rsquo;œufs, mijoté avec des épices et du fromage liquide, puis servi avec du pain. Idéal pour le petit-déjeuner.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F03%2Flahsa_yemenite_magazine_1775837034057.jpg&v=1797629374000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7379597152055561473\" data-video-id=\"7379597152055561473\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7379597152055561473\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n</section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧅\n 1 grand oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🍅\n 2 grandes tomates mûres"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n 4 à 5 piments forts (facultatif)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n 3 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n Huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n Fromage liquide"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n Sel et poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n 1 cuillère à café de poudre de cumin"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n 1 cuillère à café de poudre de coriandre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n 1 cuillère à café de paprika"
+            },
+            {
+                "quantity": "",
+                "name": "🍅\n 1 cuillère à soupe de purée de tomates"
+            }
+        ],
+        "steps": [
+            "Hacher les légumes.",
+            "Faire revenir l&rsquo;oignon dans un filet d&rsquo;huile d&rsquo;olive.",
+            "Une fois l&rsquo;oignon doré, ajouter les tomates. Assaisonner avec du sel, du poivre, du cumin, de la coriandre, du paprika et de la purée de tomates (et toute autre épice préférée).",
+            "Laisser cuire les tomates à feu moyen-doux jusqu&rsquo;à ce qu&rsquo;elles soient dissoutes.",
+            "Éteindre le feu, puis casser les œufs dans le mélange. Mélanger soigneusement et ajouter un peu d&rsquo;eau.",
+            "Rallumer le feu à doux et étaler le fromage sur le dessus.",
+            "Couvrir et laisser cuire pendant 3 à 5 minutes.",
+            "Garnir, servir avec du pain et déguster."
+        ],
+        "tags": [
+            "Famille",
+            "Orient",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "6598",
+        "title": "Thé glacé vanille et nectarine",
+        "description": "Une boisson rafraîchissante et parfumée, parfaite pour l&rsquo;été, à base de pêches, nectarines, miel, vanille et thé.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F07%2Frecipe_6598_1783516733341.jpeg&v=1797629357000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7658624308171771168\" data-video-id=\"7658624308171771168\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7658624308171771168\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             2 pêches jaunes"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 nectarines"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             2 cuillères à soupe de miel"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             2 gousses de vanille"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             2 sachets de thé à la vanille pour 1,5 litre d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Glaçons"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Menthe (pour la garniture)"
+            }
+        ],
+        "steps": [
+            "Mélangez une nectarine avec deux pêches.",
+            "Récupérez deux gousses de vanille.",
+            "Ajoutez une cuillère à soupe de miel et un petit peu de thé à la vanille infusé et refroidi.",
+            "Mixez le tout.",
+            "Versez la purée dans une carafe avec un peu de menthe, plein de glaçons et le reste du thé.",
+            "Mélangez et servez."
+        ],
+        "tags": [
+            "Healthy",
+            "Rafraîchissements",
+            "Végé",
+            "Voilà l'été"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8292",
+        "title": "Bun&rsquo;s Maison Jambon Fromage",
+        "description": "Découvrez comment préparer des buns jambon fromage maison, une alternative saine et délicieuse aux versions industrielles. Faciles à congeler, ils sont parfaits pour un repas rapide et savoureux, et bien meilleurs pour la santé.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F11%2Frecette-8292.webp&v=1797629337000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711016984976051488\" data-video-id=\"7711016984976051488\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711016984976051488\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧀\n             200 g de fromage râpé (comté, emmental, cheddar...)"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             4 tranches de jambon blanc coupées en petits morceaux"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             2 cuillères à soupe de crème fraîche"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             1 cuillère à soupe de moutarde"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             500 g de farine T45"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             10 g de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             20 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             8 g de levure boulangère sèche"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             250 ml de lait tiède"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             70 g de beurre mou"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 jaune d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             Un peu de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Graines de sésame (facultatif)"
+            }
+        ],
+        "steps": [
+            "Préparez la pâte : mélangez la farine avec la levure et le sucre. Ajoutez le lait, le sel et un œuf.",
+            "Pétrissez au robot ou à la main pendant une dizaine de minutes, en incorporant le beurre mou au fur et à mesure.",
+            "Laissez reposer la pâte pendant environ 1h30, jusqu&rsquo;à ce qu&rsquo;elle double de volume.",
+            "Préparez la farce : mélangez le jambon haché, le comté râpé, un peu de crème, de la moutarde et du poivre.",
+            "Une fois que la pâte a doublé de volume, dégasez-la et divisez-la en pâtons égaux.",
+            "Étalez chaque petit pâton. Déposez une belle boulette de farce au centre.",
+            "Rabattez les bords vers le haut et pincez bien avec le bout des doigts pour garder toute la farce à l&rsquo;intérieur pendant la cuisson.",
+            "Une fois que tous les buns sont prêts, laissez-les de nouveau reposer une demi-heure sur une plaque recouverte de papier cuisson.",
+            "Dorez les buns avec un mélange de jaune d&rsquo;œuf et un peu de lait. Ajoutez un peu de sésame si vous le souhaitez.",
+            "Enfournez à 180°C pendant 25 minutes."
+        ],
+        "tags": [
+            "Healthy",
+            "Sandwichs"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8406",
+        "title": "Feuilleté tressé apéritif jambon et fromage",
+        "description": "Un feuilleté apéritif croustillant et fondant garni de fromage frais, de gouda et de jambon, parfait à partager.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8406.webp&v=1797629323000",
+        "category": "aperitifs",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7701021477302308128\" data-video-id=\"7701021477302308128\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7701021477302308128\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍝\n             2 pâtes feuilletées rectangulaires"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             250 g de fromage Philadelphia allégé"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             6 tranches de gouda (ou Maasdam ou gruyère)"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             4 tranches de jambon (de cochon ou de poulet)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 jaune d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             Un petit peu de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Graines de sésame"
+            }
+        ],
+        "steps": [
+            "Étalez la première pâte feuilletée rectangulaire.",
+            "Ajoutez une bonne dose de fromage Philadelphia sur la pâte.",
+            "Disposez par-dessus les tranches de gouda et les tranches de jambon.",
+            "Quadrillez le tout à l&rsquo;aide d&rsquo;un couteau bien aiguisé.",
+            "À l&rsquo;aide d&rsquo;un pinceau, badigeonnez la pâte feuilletée d&rsquo;un mélange de jaune d&rsquo;œuf et de lait.",
+            "Enfournez pendant 30 minutes à 180°C jusqu&rsquo;à ce que le feuilleté soit bien doré."
+        ],
+        "tags": [
+            "Apéritifs",
+            "France",
+            "Healthy",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8446",
+        "title": "Cassolettes de ravioles au foie gras et aux champignons",
+        "description": "De délicieuses cassolettes fondantes garnies de ravioles, de champignons sautés et d&rsquo;une sauce crémeuse au foie gras, le tout gratiné au parmesan.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8446.webp&v=1797629306000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714019135813979431\" data-video-id=\"7714019135813979431\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714019135813979431\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             250g de champignons"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             35cl de crème"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             130g de foie gras"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 paquet de ravioles"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Parmesan"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            }
+        ],
+        "steps": [
+            "Couper les champignons en petits morceaux, puis les faire revenir dans une poêle avec de l&rsquo;huile d&rsquo;olive.",
+            "Dans une casserole, faire chauffer la crème et le foie gras, puis assaisonner la sauce avec du sel et du poivre.",
+            "Mettre de la crème dans le fond des cassolettes, puis alterner les couches dans l&rsquo;ordre : ravioles, crème, champignons et, pour finir, sur le dessus, mettre du parmesan.",
+            "Enfourner pendant environ 25 minutes."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Gratins",
+            "Noël"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "6353",
+        "title": "Virgin Mojito",
+        "description": "Un mojito express, prêt en seulement 2 minutes.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F06%2Frecipe_6353_1782569582238-1.jpg&v=1797629291000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7252370449462562074\" data-video-id=\"7252370449462562074\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7252370449462562074\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍋\n             1/2 citron vert"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             10 feuilles menthe"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             1/2 jus de citron vert"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Glaçon"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             Sprite ou eau gazeuse + sucre roux"
+            }
+        ],
+        "steps": [
+            "Suivre les instructions dans la vidéo"
+        ],
+        "tags": [
+            "Rafraîchissements",
+            "Végé",
+            "Voilà l'été"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8029",
+        "title": "Gratin de chou-fleur, pommes de terre et jambon",
+        "description": "Un gratin bien crémeux et réconfortant, parfait pour un repas en famille ou un dîner cosy. Avec une béchamel maison onctueuse, des légumes fondants et du comté gratiné au four, c&rsquo;est un plat auquel il est impossible de résister !",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F10%2Frecette-8029.webp&v=1797629276000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7608236797155429654\" data-video-id=\"7608236797155429654\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7608236797155429654\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥬\n             1 chou-fleur"
+            },
+            {
+                "quantity": "",
+                "name": "🍎\n             5 pommes de terre"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             4 tranches de jambon blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             4 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             50 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             50 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             60 cl de lait entier"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             200 g de comté râpé"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Muscade"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Jus de citron"
+            }
+        ],
+        "steps": [
+            "Prélevez les fleurettes d&rsquo;un chou-fleur et nettoyez-les avec de l&rsquo;eau et un peu de jus de citron.",
+            "Coupez les pommes de terre en gros morceaux. Faites cuire le chou-fleur et les pommes de terre à la vapeur.",
+            "Faites cuire les œufs pour qu&rsquo;ils soient durs. Découpez le jambon blanc en grandes lanières.",
+            "Râpez le comté.",
+            "Préparez une béchamel en réalisant un roux avec du beurre et de la farine, puis montez-le avec du lait entier.",
+            "Assaisonnez la béchamel avec du sel, du poivre et de la noix de muscade. Coupez les œufs durs en quatre morceaux.",
+            "Dans un plat à gratin, déposez la moitié des légumes cuits, puis les lanières de jambon et les œufs. Ajoutez une couche de comté râpé, puis le reste des légumes.",
+            "Versez toute la béchamel et terminez avec le reste du comté râpé.",
+            "Enfournez pour environ 30 à 35 minutes à 190 degrés, jusqu&rsquo;à ce que le gratin soit bien doré. Servez avec une salade verte bien vinaigrée."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Gratins"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8358",
+        "title": "Gâteau au chocolat croustillant",
+        "description": "Un gâteau au chocolat incroyablement moelleux nappé d&rsquo;une ganache soyeuse et surmonté d&rsquo;une épaisse couche de cornflakes enrobés de chocolat pour un croustillant irrésistible.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8358.webp&v=1797629260000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711895455738711326\" data-video-id=\"7711895455738711326\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711895455738711326\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             3 gros œufs à température ambiante"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             ¾ tasse de sirop d&rsquo;érable"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             ½ tasse d&rsquo;huile neutre"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             ½ tasse de café infusé, de lait de coco ou de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             ¼ tasse (30 g) de cacao en poudre non sucré"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             1 ½ tasse de farine avec levure incorporée (ou farine tout usage + 1 cuillère à café de levure chimique)"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Une pincée de sel (facultatif)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             1 ½ tasse (355 ml) de crème entière à fouetter"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             198 g (7 oz) de chocolat mi-sucré"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             5 tasses de cornflakes nature"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             198 g (7 oz) de chocolat mi-sucré"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cuillère à café d&rsquo;huile de coco"
+            }
+        ],
+        "steps": [
+            "Préchauffez le four à 177 °C (350 °F) et huilez un moule de 23 x 33 cm (9 x 13 pouces).",
+            "Mixez les œufs, le sirop d&rsquo;érable, l&rsquo;huile et le café (ou le lait de votre choix) pendant moins de 30 secondes jusqu&rsquo;à obtention d&rsquo;un mélange homogène.",
+            "Ajoutez le cacao, la farine et le sel. Mélangez délicatement ou pulsez brièvement pour ne pas rendre la pâte dense.",
+            "Versez la préparation dans le moule et enfournez pendant 25 à 30 minutes, jusqu&rsquo;à ce qu&rsquo;un cure-dent inséré au centre en ressorte propre.",
+            "Pendant que le gâteau cuit, faites fondre la crème et le chocolat au four à micro-ondes par cycles de 30 secondes en remuant entre chaque fois, jusqu&rsquo;à l&rsquo;obtention d&rsquo;une ganache lisse.",
+            "Pour le croustillant, faites fondre le chocolat et l&rsquo;huile de coco par cycles de 30 secondes en remuant, puis versez sur les cornflakes et mélangez pour bien les enrober.",
+            "Laissez refroidir le gâteau 10 minutes, piquez-le partout avec une fourchette, versez la ganache par-dessus pour qu&rsquo;elle pénètre, puis répartissez les cornflakes au chocolat.",
+            "Couvrez et réservez au réfrigérateur pendant quelques heures avant de couper et de déguster."
+        ],
+        "tags": [
+            "pâtisserie",
+            "USA"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "7059",
+        "title": "Porc au caramel",
+        "description": "Une recette de porc au caramel ultra simple, fondante et délicieuse. Nécessite une casserole, quelques ingrédients et un peu de patience pour un plat doux, sucré-salé, à refaire les yeux fermés.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F08%2Frecipe_7059_1786450767317.jpg&v=1797629246000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7495457251457649942\" data-video-id=\"7495457251457649942\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7495457251457649942\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             1,5 kg de travers de porc"
+            },
+            {
+                "quantity": "",
+                "name": "🍚\n             500 g de riz blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             60 ml de sauce soja (salée ou sucrée, selon le goût)"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             Quelques gouttes d'ail ou 2 à 3 gousses d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Un peu d'huile neutre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             Un peu d'eau"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             120 g de sucre"
+            }
+        ],
+        "steps": [
+            "1. Découper les travers de porc et les faire mariner dans la sauce soja et l&rsquo;ail.",
+            "2. Faire chauffer un peu d&rsquo;huile dans une casserole. Commencer par le côté gras, puis faire dorer toutes les faces de la viande.",
+            "3. Couvrir et laisser cuire à feu doux pendant 45 minutes à 1 heure 30.",
+            "4. À mi-cuisson, récupérer le jus de cuisson et le mettre de côté. Ajouter un peu d&rsquo;eau et continuer la cuisson.",
+            "5. Quand la viande est bien fondante, remettre le jus de cuisson, ajouter le sucre et laisser réduire jusqu&rsquo;à obtenir un caramel nappant.",
+            "6. Servir avec du riz blanc."
+        ],
+        "tags": [
+            "Asie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8453",
+        "title": "Filet mignon farci au chorizo et sa sauce crémeuse",
+        "description": "Un filet mignon de porc généreusement farci d&rsquo;une duxelles de champignons, de chorizo et de poivrons grillés, rôti au four et servi avec une sauce onctueuse au chorizo.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8453.webp&v=1797629231000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7718470094770212129\" data-video-id=\"7718470094770212129\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7718470094770212129\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             700 g de filet mignon de porc"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             200 g de chorizo frais à griller"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             100 g de chorizo (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             250 g de champignons de Paris"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             2 échalotes"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             3 gousses d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 poivron rouge grillé"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             25 cl de crème liquide entière"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            }
+        ],
+        "steps": [
+            "Ouvrez le filet mignon en portefeuille sur toute sa longueur à l&rsquo;aide d&rsquo;un couteau bien aiguisé.",
+            "Mixez grossièrement par à-coups les champignons de Paris avec une échalote et deux gousses d&rsquo;ail.",
+            "Faites revenir et dessécher le hachis de champignons dans une poêle avec un filet d&rsquo;huile d&rsquo;olive jusqu&rsquo;à complète évaporation de l&rsquo;eau, puis laissez refroidir.",
+            "Mélangez la préparation de champignons refroidie avec la chair du chorizo frais.",
+            "Étalez cette farce sur le filet mignon ouvert, puis déposez par-dessus des lanières de poivron grillé.",
+            "Roulez délicatement la viande sur elle-même et ficelez-la fermement (ou filmez-la en ballotine si vous préparez le plat à l&rsquo;avance).",
+            "Faites dorer le filet mignon sur toutes ses faces dans une poêle bien chaude avec un filet d&rsquo;huile d&rsquo;olive.",
+            "Enfournez à 180 °C pendant 35 à 45 minutes, jusqu&rsquo;à atteindre environ 74 °C à cœur.",
+            "Pendant ce temps, préparez la sauce : coupez le reste de chorizo en rondelles et faites-le griller quelques minutes dans la poêle avec la deuxième échalote et la dernière gousse d&rsquo;ail émincées.",
+            "Versez la crème liquide, laissez infuser et frémir une dizaine de minutes.",
+            "Mixez la sauce au mixeur plongeant, puis passez-la au chinois pour obtenir une texture bien lisse.",
+            "Sortez le filet mignon du four, retirez les ficelles, découpez-le en médaillons et servez-le bien chaud nappé de sauce au chorizo."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "épicé",
+            "France",
+            "Noël"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "7916",
+        "title": "Cakes salés variés (8 versions avec une seule pâte)",
+        "description": "Découvrez une recette simple et rapide pour préparer 8 cakes salés différents à partir d&rsquo;une seule pâte de base. Parfaits pour vos apéritifs dînatoires ou vos pique-niques, ces cakes sont faciles à personnaliser avec une multitude de garnitures",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F09%2Frecette-7916.webp&v=1797629215000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7686879524490874145\" data-video-id=\"7686879524490874145\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7686879524490874145\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             2 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             400 ml de crème liquide"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             200 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 sachet de levure chimique"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             100 g de fromage râpé"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             Jambon blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Comté"
+            },
+            {
+                "quantity": "",
+                "name": "🍅\n             Tomates cerises"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             Ail"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Mozzarella"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Basilic frais"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Mini poivrons"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             Chorizo"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Pesto"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Parmesan"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Chèvre"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             Lardons"
+            },
+            {
+                "quantity": "",
+                "name": "🐟\n             Saumon fumé"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Zeste de citron"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Ciboulette"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Roquefort"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             Noix"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Olives noires"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Origan"
+            }
+        ],
+        "steps": [
+            "Dans un grand bol, mélangez les 2 œufs, les 400 ml de crème liquide, le sel et le poivre.",
+            "Ajoutez les 200 g de farine et le sachet de levure chimique, puis mélangez jusqu&rsquo;à obtenir une pâte bien homogène.",
+            "Incorporez les 100 g de fromage râpé à la pâte et mélangez à nouveau.",
+            "Préparez les garnitures : coupez les mini poivrons et faites-les cuire 4 minutes au micro-ondes avec un fond d&rsquo;eau. Coupez également le chorizo, le jambon blanc, le comté, le basilic frais, la mozzarella, le saumon fumé et le chèvre en petits morceaux. Utilisez des tomates cerises que vous aurez préalablement fait cuire avec de l&rsquo;ail, du sel et du poivre.",
+            "Préchauffez votre four à 180°C.",
+            "Remplissez vos moules (mini cakes, muffins ou un grand moule) avec la pâte de base.",
+            "Garnissez chaque cake avec les ingrédients de votre choix. Pour cela, mélangez les trois quarts de la garniture à la pâte dans le moule, puis ajoutez le quart restant sur le dessus pour la décoration. Voici les 8 versions proposées : jambon-Comté ; tomates cerises rôties à l&rsquo;ail, mozzarella et basilic ; poivrons-chorizo ; pesto, parmesan et basilic ; chèvre-lardons ; saumon fumé, zeste de citron et ciboulette ; roquefort-noix ; et façon pizza avec tomates cerises, mozzarella, olives noires et origan.",
+            "Enfournez les cakes pour 30 à 35 minutes à 180°C.",
+            "Laissez refroidir légèrement avant de déguster."
+        ],
+        "tags": [
+            "Plats"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8432",
+        "title": "Vol-au-vent aux noix de pétoncles pour Noël",
+        "description": "Une entrée originale et économique en forme de coquille Saint-Jacques, garnie de poireaux, champignons et noix de pétoncles dans une sauce crémeuse.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8432.webp&v=1797629198000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7715117528447536423\" data-video-id=\"7715117528447536423\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7715117528447536423\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥜\n             500 g de noix de pétoncles ou noix de Saint-Jacques"
+            },
+            {
+                "quantity": "",
+                "name": "🍝\n             Pâtes feuilletées"
+            },
+            {
+                "quantity": "",
+                "name": "🍐\n             2 blancs de poireaux"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             2 échalotes"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             250 g de champignons de Paris"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             40 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             15 cl de vin blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             20 cl de crème liquide entière"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 œuf pour la dorure"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Ciboulette"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            }
+        ],
+        "steps": [
+            "Saisissez rapidement les noix de pétoncles dans une poêle avec un peu de beurre, puis réservez-les.",
+            "Dans la même poêle, faites revenir à feu doux les échalotes ciselées et les poireaux émincés.",
+            "Coupez les champignons, faites-les sauter à la poêle et ajoutez-les aux poireaux.",
+            "Déglacez avec le vin blanc et laissez réduire.",
+            "Ajoutez la crème liquide, salez, poivrez et laissez réduire jusqu'à obtenir une sauce onctueuse, puis incorporez les noix de pétoncles.",
+            "Posez du papier cuisson transparent sur la pâte feuilletée, dessinez la forme d&rsquo;une coquille Saint-Jacques en appuyant légèrement, puis découpez.",
+            "Pour le montage, préparez trois parties : la base du dessous, la base du milieu creusée collée avec un peu de la dorure, et la coquille du dessus.",
+            "Piquez le centre de la base, badigeonnez de dorure à l&rsquo;œuf et enfournez à 180 °C pendant 15 à 20 minutes en cuisant les chapeaux séparément.",
+            "Garnissez les feuilletés avec la préparation bien chaude et déposez les chapeaux par-dessus."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Noël",
+            "Poissons et crustacés"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "3972",
+        "title": "Patatas con carne (Ragoût de pommes de terre au bœuf)",
+        "description": "Un ragoût de pommes de terre au bœuf, plat emblématique de la cuisine espagnole, simple, savoureux et nourrissant, idéal pour toute la famille. Ses origines rurales en font un plat économique et réconfortant, combinant des ingrédients basiques mais e",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F03%2Frecipe_1774522437973.jpg&v=1797629183000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7409752181001243937\" data-video-id=\"7409752181001243937\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7409752181001243937\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             1200 g de patates"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             600 g de viande maigre de veau"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             1 l d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             100 ml de vin rouge"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             2 gousses d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 et ½ poivron rouge"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 feuilles de laurier"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 cuillère à café de paprika doux"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            }
+        ],
+        "steps": [
+            "Assaisonnez la viande et faites-la revenir dans une cocotte avec un peu d&rsquo;huile.",
+            "Lorsque la viande est dorée, ajoutez l&rsquo;ail haché, l&rsquo;oignon et le poivron. Cuisinez au moins 10 minutes en remuant souvent.",
+            "Lorsque les légumes sont tendres, ajoutez le vin et laissez réduire.",
+            "Pendant ce temps, pelez, lavez et cassez les pommes de terre (chascar).",
+            "Ajoutez les pommes de terre à la cocotte et cuisinez 2 minutes de plus, en remuant souvent.",
+            "Ajoutez la cuillère à café de paprika et cuisinez 1 minute.",
+            "Ajoutez la feuille de laurier.",
+            "Couvrez d&rsquo;eau, rectifiez l&rsquo;assaisonnement si nécessaire, couvrez et laissez mijoter à feu doux pendant 50 minutes. Le temps de cuisson peut varier selon la variété de pomme de terre et de veau."
+        ],
+        "tags": [
+            "Espagne",
+            "Famille"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "5153",
+        "title": "Brochettes de poulet et purée maison",
+        "description": "Une recette facile et rapide de brochettes de poulet marinées aux épices, cuites à l&rsquo;air fryer, accompagnées d&rsquo;une onctueuse purée de pommes de terre maison.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F04%2Fcarapelli-brochette-poulet-533x800-1.jpg&v=1797629167000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7627149873606921494\" data-video-id=\"7627149873606921494\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7627149873606921494\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n</section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍗\n 1 kg de blanc de poulet"
+            },
+            {
+                "quantity": "",
+                "name": "🍅\n 1 c. à soupe de concentré de tomate"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n 1 c. à soupe de yaourt nature"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n 1 c. à café de paprika"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n 1 c. à café de thym"
+            },
+            {
+                "quantity": "",
+                "name": "🍗\n 1 c. à café d&rsquo;assaisonnement poulet"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n ½ c. à café de piment"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n ½ c. à café de curry"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n ¼ c. à café de poivre noir"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n 1 c. à café de sel (selon goût)"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n 2 gousses d'ail hachées"
+            },
+            {
+                "quantity": "",
+                "name": "🍎\n 1,2 kg de pommes de terre"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n 100 g de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n 40 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n Sel"
+            }
+        ],
+        "steps": [
+            "Coupez le poulet en morceaux.",
+            "Dans un grand bol, mélangez le concentré de tomate, le yaourt nature, le paprika, le thym, l&rsquo;assaisonnement poulet, le piment, le curry, le poivre noir, le sel et l&rsquo;ail haché pour la marinade.",
+            "Ajoutez les morceaux de poulet à la marinade et mélangez bien. Laissez mariner au moins 1 heure (idéalement plus) au réfrigérateur.",
+            "Enfilez le poulet mariné sur des brochettes.",
+            "Disposez les brochettes dans le panier de votre air fryer en les espaçant bien.",
+            "Faites cuire les brochettes 15 minutes à 190°C, en les retournant à mi-cuisson, jusqu&rsquo;à ce qu&rsquo;elles soient dorées et juteuses.",
+            "Faites cuire les pommes de terre à la vapeur jusqu&rsquo;à ce qu&rsquo;elles soient tendres.",
+            "Écrasez ou mixez les pommes de terre selon la texture souhaitée.",
+            "Ajoutez le lait, le beurre et le sel aux pommes de terre écrasées. Mélangez jusqu'à obtenir une purée lisse.",
+            "Servez les brochettes avec la purée et arrosez avec le jus de cuisson du poulet pour plus de goût."
+        ],
+        "tags": [
+            "France",
+            "Orient"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "6422",
+        "title": "SAUCE SWEET CHILI",
+        "description": "Une sauce sweet chili maison, bien meilleure que celle du commerce, avec plus de goût, moins chère et sans conservateur.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F06%2Frecipe_6422_1782823481876.jpg&v=1797629152000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7378175594032303393\" data-video-id=\"7378175594032303393\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7378175594032303393\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌶️\n             10 piments oiseaux"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             5 gousses d'ail"
+            },
+            {
+                "quantity": "",
+                "name": "🍚\n             3/4 bol de vinaigre de riz"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             3/4 du bol de sucre blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🫘\n             1/2 bol de sauce poisson"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             1 bol d'eau (25 cl)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 cas de maizena"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de sel"
+            }
+        ],
+        "steps": [
+            "Mélangez les piments oiseaux et les gousses d'ail pour obtenir une pâte.",
+            "Faites revenir la pâte dans de l'huile neutre à feu doux.",
+            "Ajoutez le vinaigre de riz, le sucre blanc et la sauce poisson.",
+            "Laissez cuire à feu doux pendant 15 minutes.",
+            "Rectifiez avec du sel, ajoutez un peu d'eau et faites revenir encore 5 minutes.",
+            "Épaississez le tout avec la fécule de maïs.",
+            "Servez."
+        ],
+        "tags": [
+            "Asi",
+            "épicé",
+            "Sauces"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "6995",
+        "title": "Rouleaux croustillants au reblochon et bœuf",
+        "description": "Une recette ultra gourmande, croustillante à l'extérieur et fondante à l'intérieur, parfaite pour un apéritif, un repas ou à partager !",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F07%2Frecipe_6995_1784714635073.jpg&v=1797629138000",
+        "category": "aperitifs",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7663856534018903329\" data-video-id=\"7663856534018903329\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7663856534018903329\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥩\n             1 kg de bœuf haché"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 reblochon"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             2 oignons"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             15 cl de crème"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             10 cl de vin blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             2 c. à soupe de moutarde à l'ancienne"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             15 feuilles de brique"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             Beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            }
+        ],
+        "steps": [
+            "Émincer les oignons et les faire revenir dans une poêle avec un peu de beurre jusqu&rsquo;à ce qu&rsquo;ils soient translucides.",
+            "Ajouter le bœuf haché et le faire dorer en l&rsquo;émiettant.",
+            "Incorporer le vin blanc, la crème et la moutarde à l'ancienne. Laisser mijoter quelques minutes pour que la sauce épaississe légèrement.",
+            "Assaisonner la farce avec du sel et du poivre. Réserver.",
+            "Couper le reblochon en petits morceaux.",
+            "Préchauffer le four à 200°C.",
+            "Faire fondre un peu de beurre pour badigeonner les feuilles de brique.",
+            "Prendre une feuille de brique, la badigeonner légèrement de beurre fondu. Déposer une portion de farce au bœuf et quelques morceaux de reblochon sur un bord.",
+            "Rouler la feuille de brique pour former un rouleau bien serré. Répéter l&rsquo;opération pour les 14 autres rouleaux.",
+            "Disposer les rouleaux sur une plaque de cuisson recouverte de papier sulfurisé.",
+            "Enfourner pendant 15 minutes, ou jusqu'à ce que les rouleaux soient bien dorés et croustillants."
+        ],
+        "tags": [
+            "Apéritifs",
+            "C'est l'hiver",
+            "France"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "7954",
+        "title": "Soupe à la Tomate Rôtie et Grilled Cheese",
+        "description": "Découvrez la meilleure soupe à la tomate rôtie de l&rsquo;automne, accompagnée d&rsquo;un délicieux grilled cheese maison. Des légumes rôtis au four pour une saveur intense, une soupe ultra-lisse et onctueuse, et un sandwich croustillant au fromage f",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F09%2Frecette-7954.webp&v=1797629121000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7690185117674769697\" data-video-id=\"7690185117674769697\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7690185117674769697\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍅\n             5 grandes tomates mûres et juteuses"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             2 grands poivrons rouges"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 grand oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             2 têtes d'ail entières"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             10 feuilles de basilic frais"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             500 ml de bouillon de légumes"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             15 cl de crème liquide"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Origan"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d'olive"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 cuillère à café de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥖\n             Pain de mie (maison de préférence)"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Tranches de mozzarella"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Comté"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             Beurre"
+            }
+        ],
+        "steps": [
+            "Préchauffez votre four à 200°C.",
+            "Coupez grossièrement les tomates, les poivrons et l&rsquo;oignon.",
+            "Placez les légumes coupés dans un plat allant au four.",
+            "Coupez le haut des têtes d&rsquo;ail et ajoutez-les également dans le plat.",
+            "Assaisonnez généreusement avec du sel, du poivre et de l&rsquo;origan.",
+            "Ajoutez un généreux filet d&rsquo;huile d&rsquo;olive, en insistant sur l&rsquo;ail.",
+            "Enfournez pendant environ 1 heure, jusqu&rsquo;à ce que les légumes soient bien rôtis et légèrement caramélisés, sans être brûlés.",
+            "Versez tous les légumes rôtis avec leur jus dans une cocotte.",
+            "Ajoutez les feuilles de basilic et le bouillon de légumes.",
+            "Mixez le tout très finement jusqu&rsquo;à obtenir une soupe bien lisse.",
+            "Passez la soupe au tamis pour obtenir une texture vraiment ultra lisse et onctueuse. Prenez votre temps pour récupérer un maximum de soupe.",
+            "Remettez la soupe dans la cocotte à feu doux.",
+            "Ajoutez une cuillère à café de sucre et la crème liquide.",
+            "Mélangez, ajustez l&rsquo;assaisonnement si nécessaire, et laissez mijoter quelques minutes à feu doux.",
+            "Pendant ce temps, préparez le grilled cheese : garnissez votre pain de mie avec des tranches de mozzarella et de Comté.",
+            "Faites dorer les sandwichs dans du beurre des deux côtés, à feu très doux. Le but est d&rsquo;avoir un pain bien doré et croustillant tout en laissant le fromage fondre complètement à l&rsquo;intérieur.",
+            "Pour servir, ajoutez un petit filet de crème liquide, un filet d&rsquo;huile d&rsquo;olive, un peu d&rsquo;origan et une feuille de basilic sur la soupe."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Sandwichs",
+            "Soupes",
+            "USA",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "6829",
+        "title": "Salade de pommes de terre, haricots verts et thon",
+        "description": "Une salade fraîche et savoureuse à base de pommes de terre, haricots verts, thon et œufs durs, relevée par une sauce onctueuse au yaourt grec et cornichons, idéale pour l&rsquo;été.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F07%2Frecipe_6829_1784117646863.jpeg&v=1797629098000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7656931243350625569\" data-video-id=\"7656931243350625569\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7656931243350625569\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             700 g de pommes de terre à chair ferme"
+            },
+            {
+                "quantity": "",
+                "name": "🫘\n             250 g de haricots verts frais"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 petit oignon rouge"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 boîte de thon au naturel"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             3 œufs durs"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             8 tiges de ciboulette"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Olives noires à la grecque dénoyautées coupées en rondelles"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 cuillères à soupe de yaourt grec"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             1 cuillère à café de moutarde fine"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             1 cuillère à café de mayonnaise"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Jus de citron"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 cornichons hachés en petits morceaux"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Un filet d&rsquo;huile d&rsquo;olive"
+            }
+        ],
+        "steps": [
+            "Faire cuire les pommes de terre avec leur peau dans de l'eau salée pendant 30 à 35 minutes, jusqu&rsquo;à ce qu&rsquo;elles soient tendres.",
+            "Retirer la peau des pommes de terre et les couper en quartiers.",
+            "Équeuter les haricots verts et les cuire 5 à 7 minutes dans l'eau bouillante.",
+            "Plonger immédiatement les haricots verts dans l'eau glacée pour fixer leur couleur.",
+            "Émincer l'oignon rouge et la ciboulette.",
+            "Préparer la sauce : dans un bol, mélanger 2 cuillères à soupe de yaourt grec, 1 cuillère à café de moutarde fine, 1 cuillère à café de mayonnaise, la ciboulette ciselée, le jus de citron, les 2 cornichons hachés en petits morceaux et 1 œuf dur coupé en petits morceaux.",
+            "Dans un grand saladier, mélanger les pommes de terre coupées, les haricots verts, l&rsquo;oignon rouge émincé, le thon égoutté et les olives noires en rondelles.",
+            "Assaisonner la salade avec la sauce préparée et bien mélanger.",
+            "Ajouter les 2 œufs durs restants coupés en deux à la fin, et arroser d&rsquo;un filet d'huile d'olive."
+        ],
+        "tags": [
+            "Grèce",
+            "Healthy",
+            "Poissons et crustacés",
+            "Salades",
+            "Voilà l'été"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "4716",
+        "title": "Cheesy Beef Crunch Pockets",
+        "description": "Des poches croustillantes et savoureuses garnies de bœuf haché, de poivrons, de maïs et de mozzarella fondante, le tout enveloppé dans des galettes de pain plat et cuit au four jusqu&rsquo;à obtenir une texture dorée et croustillante.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F03%2Fcheesy.jpeg&v=1797629072000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7591467472184692001\" data-video-id=\"7591467472184692001\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7591467472184692001\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             galettes fines plates - 4 feuilles"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             boeuf haché - 9 oz (250 g)"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             beurre - 1 cuillère à café"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             oignon - 1 moyen, finement haché"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             poivron vert - 1, finement haché"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             poivron rouge - 1, finement haché"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             maïs (en boîte ou surgelé, décongelé) - ½ tasse (80 g)"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             mozzarella râpée - 7 oz (200 g)"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             sel - à goût"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             poivre noir - ½ cuillère à café"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             paprika ou flocons de piment - ½ cuillère à café"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             persil frais - une petite poignée, haché (optionnel)"
+            }
+        ],
+        "steps": [
+            "Chauffez une poêle à feu moyen. Ajoutez le beurre et le boeuf haché, faites cuire jusqu&rsquo;à ce que le boeuf soit doré. Ajoutez l&rsquo;oignon (essorez le jus excédentaire si très juteux) et faites sauter 2-3 min. Ajoutez les poivrons, le maïs, le sel, le poivre, le paprika. Faites cuire jusqu&rsquo;à ce que les légumes soient tendres et parfumés. Mélangez le persil si vous l&rsquo;utilisez. Laissez la farce refroidir légèrement.",
+            "Saupoudrez légèrement la galette d&rsquo;eau pour la rendre flexible. Coupez chaque feuille en deux.",
+            "Placez la farce de viande d&rsquo;un côté, ajoutez le fromage râpé par-dessus. Pliez en triangles.",
+            "Disposez les triangles sur une plaque de cuisson recouverte de papier. Saupoudrez un peu de fromage supplémentaire par-dessus. Faites cuire à 180°C (350°F) pendant 20-25 minutes, jusqu&rsquo;à ce que les triangles soient dorés et croustillants.",
+            "Laissez reposer 5 minutes - puis savourez cette croquant."
+        ],
+        "tags": [
+            "USA"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8477",
+        "title": "Bûche tiramisu facile et sans cuisson",
+        "description": "Une délicieuse bûche façon tiramisu sans cuisson, composée de boudoirs imbibés de café et d&rsquo;une chantilly au mascarpone onctueuse, le tout saupoudré de cacao.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "glaces",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7719838345584479527\" data-video-id=\"7719838345584479527\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7719838345584479527\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧀\n             250 g de mascarpone (bien froid)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             400 ml de crème liquide entière 30 % MG (bien froide)"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             Vanille en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             70 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             30 boudoirs pâtissiers ou biscuits cuillères"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Environ 300 ml de café froid"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             Cacao en poudre non sucré"
+            }
+        ],
+        "steps": [
+            "Fouetter le mascarpone, la crème liquide bien froide, la vanille en poudre et le sucre glace au batteur jusqu&rsquo;à obtenir une crème bien ferme qui tient même si on penche le saladier.",
+            "Tremper chaque biscuit environ 2 secondes dans le café froid (pas plus pour garder de la tenue).",
+            "Disposer les biscuits en 3 rangées de 10 sur une feuille de papier cuisson.",
+            "Étaler les 2/3 de la crème mascarpone sur les biscuits puis saupoudrer de cacao.",
+            "Rouler délicatement la bûche à l&rsquo;aide du papier cuisson.",
+            "Recouvrir la bûche avec le tiers restant de crème et lisser la surface.",
+            "Laisser reposer au réfrigérateur pendant 24h (ou au moins une nuit) avant de déguster.",
+            "Saupoudrer de cacao en poudre avant de servir."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Glaces",
+            "Italie",
+            "Noël",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8475",
+        "title": "Médaillons de pommes de terre aux oignons caramélisés",
+        "description": "De délicieux médaillons de pommes de terre croustillants garnis d&rsquo;oignons fondants caramélisés, parfaits pour accompagner vos repas de fête.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7720680668467842337\" data-video-id=\"7720680668467842337\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7720680668467842337\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             700g de pommes de terre à chair tendre"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             4 oignons"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             3 jaunes d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             25g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Persillade"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            }
+        ],
+        "steps": [
+            "Préparer la purée avec les pommes de terre cuites.",
+            "Incorporer les jaunes d&rsquo;œufs, le beurre et la persillade à la purée.",
+            "Faire caraméliser les oignons émincés.",
+            "Façonner des médaillons avec la préparation de pommes de terre et ajouter les oignons caramélisés.",
+            "Enfourner à 190°C pendant 25 minutes."
+        ],
+        "tags": [
+            "Accompagnements",
+            "C'est l'hiver",
+            "Noël",
+            "Pas cher",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8440",
         "title": "Mille-feuille de pommes de terre",
@@ -174,150 +1916,6 @@ export const mockRecipes: Recipe[] = [
         "tags": [
             "Glaces",
             "Noël"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8446",
-        "title": "Cassolettes de ravioles au foie gras et aux champignons",
-        "description": "De délicieuses cassolettes fondantes garnies de ravioles, de champignons sautés et d&rsquo;une sauce crémeuse au foie gras, le tout gratiné au parmesan.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8446.webp&v=1797588377000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714019135813979431\" data-video-id=\"7714019135813979431\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714019135813979431\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             250g de champignons"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             35cl de crème"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             130g de foie gras"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 paquet de ravioles"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             Parmesan"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             Huile d&rsquo;olive"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            }
-        ],
-        "steps": [
-            "Couper les champignons en petits morceaux, puis les faire revenir dans une poêle avec de l&rsquo;huile d&rsquo;olive.",
-            "Dans une casserole, faire chauffer la crème et le foie gras, puis assaisonner la sauce avec du sel et du poivre.",
-            "Mettre de la crème dans le fond des cassolettes, puis alterner les couches dans l&rsquo;ordre : ravioles, crème, champignons et, pour finir, sur le dessus, mettre du parmesan.",
-            "Enfourner pendant environ 25 minutes."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "France",
-            "Gratins",
-            "Noël",
-            "Pas cher"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8453",
-        "title": "Filet mignon farci au chorizo et sa sauce crémeuse",
-        "description": "Un filet mignon de porc généreusement farci d&rsquo;une duxelles de champignons, de chorizo et de poivrons grillés, rôti au four et servi avec une sauce onctueuse au chorizo.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8453.webp&v=1797588369000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7718470094770212129\" data-video-id=\"7718470094770212129\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7718470094770212129\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             700 g de filet mignon de porc"
-            },
-            {
-                "quantity": "",
-                "name": "🥓\n             200 g de chorizo frais à griller"
-            },
-            {
-                "quantity": "",
-                "name": "🥓\n             100 g de chorizo (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             250 g de champignons de Paris"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             2 échalotes"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             3 gousses d&rsquo;ail"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1 poivron rouge grillé"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             25 cl de crème liquide entière"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             Huile d&rsquo;olive"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            }
-        ],
-        "steps": [
-            "Ouvrez le filet mignon en portefeuille sur toute sa longueur à l&rsquo;aide d&rsquo;un couteau bien aiguisé.",
-            "Mixez grossièrement par à-coups les champignons de Paris avec une échalote et deux gousses d&rsquo;ail.",
-            "Faites revenir et dessécher le hachis de champignons dans une poêle avec un filet d&rsquo;huile d&rsquo;olive jusqu&rsquo;à complète évaporation de l&rsquo;eau, puis laissez refroidir.",
-            "Mélangez la préparation de champignons refroidie avec la chair du chorizo frais.",
-            "Étalez cette farce sur le filet mignon ouvert, puis déposez par-dessus des lanières de poivron grillé.",
-            "Roulez délicatement la viande sur elle-même et ficelez-la fermement (ou filmez-la en ballotine si vous préparez le plat à l&rsquo;avance).",
-            "Faites dorer le filet mignon sur toutes ses faces dans une poêle bien chaude avec un filet d&rsquo;huile d&rsquo;olive.",
-            "Enfournez à 180 °C pendant 35 à 45 minutes, jusqu&rsquo;à atteindre environ 74 °C à cœur.",
-            "Pendant ce temps, préparez la sauce : coupez le reste de chorizo en rondelles et faites-le griller quelques minutes dans la poêle avec la deuxième échalote et la dernière gousse d&rsquo;ail émincées.",
-            "Versez la crème liquide, laissez infuser et frémir une dizaine de minutes.",
-            "Mixez la sauce au mixeur plongeant, puis passez-la au chinois pour obtenir une texture bien lisse.",
-            "Sortez le filet mignon du four, retirez les ficelles, découpez-le en médaillons et servez-le bien chaud nappé de sauce au chorizo."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "épicé",
-            "France",
-            "Noël",
-            "Pas cher"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -765,89 +2363,6 @@ export const mockRecipes: Recipe[] = [
         ],
         "tags": [
             "Noël",
-            "Poissons et crustacés"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8432",
-        "title": "Vol-au-vent aux noix de pétoncles pour Noël",
-        "description": "Une entrée originale et économique en forme de coquille Saint-Jacques, garnie de poireaux, champignons et noix de pétoncles dans une sauce crémeuse.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8432.webp&v=1797377174000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7715117528447536423\" data-video-id=\"7715117528447536423\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7715117528447536423\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥜\n             500 g de noix de pétoncles ou noix de Saint-Jacques"
-            },
-            {
-                "quantity": "",
-                "name": "🍝\n             Pâtes feuilletées"
-            },
-            {
-                "quantity": "",
-                "name": "🍐\n             2 blancs de poireaux"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             2 échalotes"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             250 g de champignons de Paris"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             40 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             15 cl de vin blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             20 cl de crème liquide entière"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 œuf pour la dorure"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Ciboulette"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            }
-        ],
-        "steps": [
-            "Saisissez rapidement les noix de pétoncles dans une poêle avec un peu de beurre, puis réservez-les.",
-            "Dans la même poêle, faites revenir à feu doux les échalotes ciselées et les poireaux émincés.",
-            "Coupez les champignons, faites-les sauter à la poêle et ajoutez-les aux poireaux.",
-            "Déglacez avec le vin blanc et laissez réduire.",
-            "Ajoutez la crème liquide, salez, poivrez et laissez réduire jusqu'à obtenir une sauce onctueuse, puis incorporez les noix de pétoncles.",
-            "Posez du papier cuisson transparent sur la pâte feuilletée, dessinez la forme d&rsquo;une coquille Saint-Jacques en appuyant légèrement, puis découpez.",
-            "Pour le montage, préparez trois parties : la base du dessous, la base du milieu creusée collée avec un peu de la dorure, et la coquille du dessus.",
-            "Piquez le centre de la base, badigeonnez de dorure à l&rsquo;œuf et enfournez à 180 °C pendant 15 à 20 minutes en cuisant les chapeaux séparément.",
-            "Garnissez les feuilletés avec la préparation bien chaude et déposez les chapeaux par-dessus."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "France",
-            "Noël",
-            "Pas cher",
             "Poissons et crustacés"
         ],
         "isFeatured": false,
@@ -1612,66 +3127,6 @@ export const mockRecipes: Recipe[] = [
             "épicé",
             "Mexique",
             "Sandwichs"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8406",
-        "title": "Feuilleté tressé apéritif jambon et fromage",
-        "description": "Un feuilleté apéritif croustillant et fondant garni de fromage frais, de gouda et de jambon, parfait à partager.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8406.webp&v=1797018838000",
-        "category": "aperitifs",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7701021477302308128\" data-video-id=\"7701021477302308128\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7701021477302308128\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍝\n             2 pâtes feuilletées rectangulaires"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             250 g de fromage Philadelphia allégé"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             6 tranches de gouda (ou Maasdam ou gruyère)"
-            },
-            {
-                "quantity": "",
-                "name": "🥓\n             4 tranches de jambon (de cochon ou de poulet)"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 jaune d&rsquo;œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             Un petit peu de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Graines de sésame"
-            }
-        ],
-        "steps": [
-            "Étalez la première pâte feuilletée rectangulaire.",
-            "Ajoutez une bonne dose de fromage Philadelphia sur la pâte.",
-            "Disposez par-dessus les tranches de gouda et les tranches de jambon.",
-            "Quadrillez le tout à l&rsquo;aide d&rsquo;un couteau bien aiguisé.",
-            "À l&rsquo;aide d&rsquo;un pinceau, badigeonnez la pâte feuilletée d&rsquo;un mélange de jaune d&rsquo;œuf et de lait.",
-            "Enfournez pendant 30 minutes à 180°C jusqu&rsquo;à ce que le feuilleté soit bien doré."
-        ],
-        "tags": [
-            "Apéritifs",
-            "France",
-            "Healthy",
-            "Pas cher",
-            "tarte"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -2621,86 +4076,6 @@ export const mockRecipes: Recipe[] = [
             "Noël",
             "Soupes",
             "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8358",
-        "title": "Gâteau au chocolat croustillant",
-        "description": "Un gâteau au chocolat incroyablement moelleux nappé d&rsquo;une ganache soyeuse et surmonté d&rsquo;une épaisse couche de cornflakes enrobés de chocolat pour un croustillant irrésistible.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8358.webp&v=1796590854000",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711895455738711326\" data-video-id=\"7711895455738711326\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711895455738711326\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥚\n             3 gros œufs à température ambiante"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             ¾ tasse de sirop d&rsquo;érable"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             ½ tasse d&rsquo;huile neutre"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             ½ tasse de café infusé, de lait de coco ou de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🍫\n             ¼ tasse (30 g) de cacao en poudre non sucré"
-            },
-            {
-                "quantity": "",
-                "name": "🌾\n             1 ½ tasse de farine avec levure incorporée (ou farine tout usage + 1 cuillère à café de levure chimique)"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Une pincée de sel (facultatif)"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             1 ½ tasse (355 ml) de crème entière à fouetter"
-            },
-            {
-                "quantity": "",
-                "name": "🍫\n             198 g (7 oz) de chocolat mi-sucré"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             5 tasses de cornflakes nature"
-            },
-            {
-                "quantity": "",
-                "name": "🍫\n             198 g (7 oz) de chocolat mi-sucré"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 cuillère à café d&rsquo;huile de coco"
-            }
-        ],
-        "steps": [
-            "Préchauffez le four à 177 °C (350 °F) et huilez un moule de 23 x 33 cm (9 x 13 pouces).",
-            "Mixez les œufs, le sirop d&rsquo;érable, l&rsquo;huile et le café (ou le lait de votre choix) pendant moins de 30 secondes jusqu&rsquo;à obtention d&rsquo;un mélange homogène.",
-            "Ajoutez le cacao, la farine et le sel. Mélangez délicatement ou pulsez brièvement pour ne pas rendre la pâte dense.",
-            "Versez la préparation dans le moule et enfournez pendant 25 à 30 minutes, jusqu&rsquo;à ce qu&rsquo;un cure-dent inséré au centre en ressorte propre.",
-            "Pendant que le gâteau cuit, faites fondre la crème et le chocolat au four à micro-ondes par cycles de 30 secondes en remuant entre chaque fois, jusqu&rsquo;à l&rsquo;obtention d&rsquo;une ganache lisse.",
-            "Pour le croustillant, faites fondre le chocolat et l&rsquo;huile de coco par cycles de 30 secondes en remuant, puis versez sur les cornflakes et mélangez pour bien les enrober.",
-            "Laissez refroidir le gâteau 10 minutes, piquez-le partout avec une fourchette, versez la ganache par-dessus pour qu&rsquo;elle pénètre, puis répartissez les cornflakes au chocolat.",
-            "Couvrez et réservez au réfrigérateur pendant quelques heures avant de couper et de déguster."
-        ],
-        "tags": [
-            "Pas cher",
-            "pâtisserie",
-            "USA"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -4601,100 +5976,6 @@ export const mockRecipes: Recipe[] = [
             "épicé",
             "Healthy",
             "Poissons et crustacés"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8292",
-        "title": "Bun&rsquo;s Maison Jambon Fromage",
-        "description": "Découvrez comment préparer des buns jambon fromage maison, une alternative saine et délicieuse aux versions industrielles. Faciles à congeler, ils sont parfaits pour un repas rapide et savoureux, et bien meilleurs pour la santé.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F11%2Frecette-8292.webp&v=1795433732000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711016984976051488\" data-video-id=\"7711016984976051488\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711016984976051488\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🧀\n             200 g de fromage râpé (comté, emmental, cheddar...)"
-            },
-            {
-                "quantity": "",
-                "name": "🥓\n             4 tranches de jambon blanc coupées en petits morceaux"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             2 cuillères à soupe de crème fraîche"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             1 cuillère à soupe de moutarde"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🌾\n             500 g de farine T45"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             10 g de sel"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             20 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             8 g de levure boulangère sèche"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             250 ml de lait tiède"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             70 g de beurre mou"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 jaune d&rsquo;œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             Un peu de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Graines de sésame (facultatif)"
-            }
-        ],
-        "steps": [
-            "Préparez la pâte : mélangez la farine avec la levure et le sucre. Ajoutez le lait, le sel et un œuf.",
-            "Pétrissez au robot ou à la main pendant une dizaine de minutes, en incorporant le beurre mou au fur et à mesure.",
-            "Laissez reposer la pâte pendant environ 1h30, jusqu&rsquo;à ce qu&rsquo;elle double de volume.",
-            "Préparez la farce : mélangez le jambon haché, le comté râpé, un peu de crème, de la moutarde et du poivre.",
-            "Une fois que la pâte a doublé de volume, dégasez-la et divisez-la en pâtons égaux.",
-            "Étalez chaque petit pâton. Déposez une belle boulette de farce au centre.",
-            "Rabattez les bords vers le haut et pincez bien avec le bout des doigts pour garder toute la farce à l&rsquo;intérieur pendant la cuisson.",
-            "Une fois que tous les buns sont prêts, laissez-les de nouveau reposer une demi-heure sur une plaque recouverte de papier cuisson.",
-            "Dorez les buns avec un mélange de jaune d&rsquo;œuf et un peu de lait. Ajoutez un peu de sésame si vous le souhaitez.",
-            "Enfournez à 180°C pendant 25 minutes."
-        ],
-        "tags": [
-            "Healthy",
-            "Pas cher",
-            "Sandwichs"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -7983,52 +9264,6 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "6353",
-        "title": "Virgin Mojito",
-        "description": "Un mojito express, prêt en seulement 2 minutes.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F06%2Frecipe_6353_1782569582238-1.jpg&v=1794134419000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7252370449462562074\" data-video-id=\"7252370449462562074\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7252370449462562074\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍋\n             1/2 citron vert"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             10 feuilles menthe"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             1/2 jus de citron vert"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Glaçon"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             Sprite ou eau gazeuse + sucre roux"
-            }
-        ],
-        "steps": [
-            "Suivre les instructions dans la vidéo"
-        ],
-        "tags": [
-            "Pas cher",
-            "Rafraîchissements",
-            "Végé",
-            "Voilà l'été"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
         "id": "8158",
         "title": "Carottes enrobées de bacon avec un glaçage érable et Dijon",
         "description": "Ces carottes enrobées de bacon et nappées d&rsquo;un glaçage sucré-salé à l&rsquo;érable et à la moutarde de Dijon sont le plat d&rsquo;accompagnement idéal pour votre menu de Thanksgiving. La cuisson sur une grille assure un bacon croustillant de to",
@@ -11175,88 +12410,6 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8029",
-        "title": "Gratin de chou-fleur, pommes de terre et jambon",
-        "description": "Un gratin bien crémeux et réconfortant, parfait pour un repas en famille ou un dîner cosy. Avec une béchamel maison onctueuse, des légumes fondants et du comté gratiné au four, c&rsquo;est un plat auquel il est impossible de résister !",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F10%2Frecette-8029.webp&v=1791920529000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7608236797155429654\" data-video-id=\"7608236797155429654\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7608236797155429654\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥬\n             1 chou-fleur"
-            },
-            {
-                "quantity": "",
-                "name": "🍎\n             5 pommes de terre"
-            },
-            {
-                "quantity": "",
-                "name": "🥓\n             4 tranches de jambon blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             4 œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             50 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🌾\n             50 g de farine"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             60 cl de lait entier"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             200 g de comté râpé"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Muscade"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Jus de citron"
-            }
-        ],
-        "steps": [
-            "Prélevez les fleurettes d&rsquo;un chou-fleur et nettoyez-les avec de l&rsquo;eau et un peu de jus de citron.",
-            "Coupez les pommes de terre en gros morceaux. Faites cuire le chou-fleur et les pommes de terre à la vapeur.",
-            "Faites cuire les œufs pour qu&rsquo;ils soient durs. Découpez le jambon blanc en grandes lanières.",
-            "Râpez le comté.",
-            "Préparez une béchamel en réalisant un roux avec du beurre et de la farine, puis montez-le avec du lait entier.",
-            "Assaisonnez la béchamel avec du sel, du poivre et de la noix de muscade. Coupez les œufs durs en quatre morceaux.",
-            "Dans un plat à gratin, déposez la moitié des légumes cuits, puis les lanières de jambon et les œufs. Ajoutez une couche de comté râpé, puis le reste des légumes.",
-            "Versez toute la béchamel et terminez avec le reste du comté râpé.",
-            "Enfournez pour environ 30 à 35 minutes à 190 degrés, jusqu&rsquo;à ce que le gratin soit bien doré. Servez avec une salade verte bien vinaigrée."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "France",
-            "Gratins",
-            "Pas cher"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
         "id": "8031",
         "title": "Soupe à l&rsquo;oignon gratinée",
         "description": "Découvrez une recette gourmande et économique de soupe à l&rsquo;oignon gratinée, un véritable classique français réconfortant. Avec ses oignons caramélisés, son bouillon savoureux, son pain grillé et sa généreuse couche de comté fondu, elle saura ra",
@@ -13406,114 +14559,6 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "7954",
-        "title": "Soupe à la Tomate Rôtie et Grilled Cheese",
-        "description": "Découvrez la meilleure soupe à la tomate rôtie de l&rsquo;automne, accompagnée d&rsquo;un délicieux grilled cheese maison. Des légumes rôtis au four pour une saveur intense, une soupe ultra-lisse et onctueuse, et un sandwich croustillant au fromage f",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F09%2Frecette-7954.webp&v=1790680581000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7690185117674769697\" data-video-id=\"7690185117674769697\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7690185117674769697\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍅\n             5 grandes tomates mûres et juteuses"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             2 grands poivrons rouges"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1 grand oignon"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             2 têtes d'ail entières"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             10 feuilles de basilic frais"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             500 ml de bouillon de légumes"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             15 cl de crème liquide"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Origan"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             Huile d'olive"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             1 cuillère à café de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🥖\n             Pain de mie (maison de préférence)"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             Tranches de mozzarella"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             Comté"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             Beurre"
-            }
-        ],
-        "steps": [
-            "Préchauffez votre four à 200°C.",
-            "Coupez grossièrement les tomates, les poivrons et l&rsquo;oignon.",
-            "Placez les légumes coupés dans un plat allant au four.",
-            "Coupez le haut des têtes d&rsquo;ail et ajoutez-les également dans le plat.",
-            "Assaisonnez généreusement avec du sel, du poivre et de l&rsquo;origan.",
-            "Ajoutez un généreux filet d&rsquo;huile d&rsquo;olive, en insistant sur l&rsquo;ail.",
-            "Enfournez pendant environ 1 heure, jusqu&rsquo;à ce que les légumes soient bien rôtis et légèrement caramélisés, sans être brûlés.",
-            "Versez tous les légumes rôtis avec leur jus dans une cocotte.",
-            "Ajoutez les feuilles de basilic et le bouillon de légumes.",
-            "Mixez le tout très finement jusqu&rsquo;à obtenir une soupe bien lisse.",
-            "Passez la soupe au tamis pour obtenir une texture vraiment ultra lisse et onctueuse. Prenez votre temps pour récupérer un maximum de soupe.",
-            "Remettez la soupe dans la cocotte à feu doux.",
-            "Ajoutez une cuillère à café de sucre et la crème liquide.",
-            "Mélangez, ajustez l&rsquo;assaisonnement si nécessaire, et laissez mijoter quelques minutes à feu doux.",
-            "Pendant ce temps, préparez le grilled cheese : garnissez votre pain de mie avec des tranches de mozzarella et de Comté.",
-            "Faites dorer les sandwichs dans du beurre des deux côtés, à feu très doux. Le but est d&rsquo;avoir un pain bien doré et croustillant tout en laissant le fromage fondre complètement à l&rsquo;intérieur.",
-            "Pour servir, ajoutez un petit filet de crème liquide, un filet d&rsquo;huile d&rsquo;olive, un peu d&rsquo;origan et une feuille de basilic sur la soupe."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "Pas cher",
-            "Sandwichs",
-            "Soupes",
-            "USA",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
         "id": "7957",
         "title": "Roulé de pâte feuilletée aux pommes",
         "description": "Une pâte feuilletée croustillante et beurrée avec une garniture juteuse aux pommes, magnifiquement roulée et tout simplement irrésistible.",
@@ -14355,142 +15400,6 @@ export const mockRecipes: Recipe[] = [
         ],
         "tags": [
             "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "7916",
-        "title": "Cakes salés variés (8 versions avec une seule pâte)",
-        "description": "Découvrez une recette simple et rapide pour préparer 8 cakes salés différents à partir d&rsquo;une seule pâte de base. Parfaits pour vos apéritifs dînatoires ou vos pique-niques, ces cakes sont faciles à personnaliser avec une multitude de garnitures",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F09%2Frecette-7916.webp&v=1790508751000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7686879524490874145\" data-video-id=\"7686879524490874145\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7686879524490874145\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥚\n             2 œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             400 ml de crème liquide"
-            },
-            {
-                "quantity": "",
-                "name": "🌾\n             200 g de farine"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 sachet de levure chimique"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             100 g de fromage râpé"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🥓\n             Jambon blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             Comté"
-            },
-            {
-                "quantity": "",
-                "name": "🍅\n             Tomates cerises"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             Ail"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             Mozzarella"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Basilic frais"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Mini poivrons"
-            },
-            {
-                "quantity": "",
-                "name": "🥓\n             Chorizo"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Pesto"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             Parmesan"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Chèvre"
-            },
-            {
-                "quantity": "",
-                "name": "🥓\n             Lardons"
-            },
-            {
-                "quantity": "",
-                "name": "🐟\n             Saumon fumé"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Zeste de citron"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Ciboulette"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Roquefort"
-            },
-            {
-                "quantity": "",
-                "name": "🥜\n             Noix"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Olives noires"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Origan"
-            }
-        ],
-        "steps": [
-            "Dans un grand bol, mélangez les 2 œufs, les 400 ml de crème liquide, le sel et le poivre.",
-            "Ajoutez les 200 g de farine et le sachet de levure chimique, puis mélangez jusqu&rsquo;à obtenir une pâte bien homogène.",
-            "Incorporez les 100 g de fromage râpé à la pâte et mélangez à nouveau.",
-            "Préparez les garnitures : coupez les mini poivrons et faites-les cuire 4 minutes au micro-ondes avec un fond d&rsquo;eau. Coupez également le chorizo, le jambon blanc, le comté, le basilic frais, la mozzarella, le saumon fumé et le chèvre en petits morceaux. Utilisez des tomates cerises que vous aurez préalablement fait cuire avec de l&rsquo;ail, du sel et du poivre.",
-            "Préchauffez votre four à 180°C.",
-            "Remplissez vos moules (mini cakes, muffins ou un grand moule) avec la pâte de base.",
-            "Garnissez chaque cake avec les ingrédients de votre choix. Pour cela, mélangez les trois quarts de la garniture à la pâte dans le moule, puis ajoutez le quart restant sur le dessus pour la décoration. Voici les 8 versions proposées : jambon-Comté ; tomates cerises rôties à l&rsquo;ail, mozzarella et basilic ; poivrons-chorizo ; pesto, parmesan et basilic ; chèvre-lardons ; saumon fumé, zeste de citron et ciboulette ; roquefort-noix ; et façon pizza avec tomates cerises, mozzarella, olives noires et origan.",
-            "Enfournez les cakes pour 30 à 35 minutes à 180°C.",
-            "Laissez refroidir légèrement avant de déguster."
-        ],
-        "tags": [
-            "Pas cher",
-            "Plats"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -21030,66 +21939,6 @@ export const mockRecipes: Recipe[] = [
             "minceur",
             "Poissons et crustacés",
             "Sans lactose"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "6598",
-        "title": "Thé glacé vanille et nectarine",
-        "description": "Une boisson rafraîchissante et parfumée, parfaite pour l&rsquo;été, à base de pêches, nectarines, miel, vanille et thé.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F07%2Frecipe_6598_1783516733341.jpeg&v=1788888193000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7658624308171771168\" data-video-id=\"7658624308171771168\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7658624308171771168\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             2 pêches jaunes"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             2 nectarines"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             2 cuillères à soupe de miel"
-            },
-            {
-                "quantity": "",
-                "name": "🍦\n             2 gousses de vanille"
-            },
-            {
-                "quantity": "",
-                "name": "🍦\n             2 sachets de thé à la vanille pour 1,5 litre d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Glaçons"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Menthe (pour la garniture)"
-            }
-        ],
-        "steps": [
-            "Mélangez une nectarine avec deux pêches.",
-            "Récupérez deux gousses de vanille.",
-            "Ajoutez une cuillère à soupe de miel et un petit peu de thé à la vanille infusé et refroidi.",
-            "Mixez le tout.",
-            "Versez la purée dans une carafe avec un peu de menthe, plein de glaçons et le reste du thé.",
-            "Mélangez et servez."
-        ],
-        "tags": [
-            "Healthy",
-            "Pas cher",
-            "Rafraîchissements",
-            "Végé",
-            "Voilà l'été"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -28316,70 +29165,6 @@ export const mockRecipes: Recipe[] = [
         ],
         "tags": [
             "Apéritifs"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "6422",
-        "title": "SAUCE SWEET CHILI",
-        "description": "Une sauce sweet chili maison, bien meilleure que celle du commerce, avec plus de goût, moins chère et sans conservateur.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F06%2Frecipe_6422_1782823481876.jpg&v=1788882229000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7378175594032303393\" data-video-id=\"7378175594032303393\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7378175594032303393\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🌶️\n             10 piments oiseaux"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             5 gousses d'ail"
-            },
-            {
-                "quantity": "",
-                "name": "🍚\n             3/4 bol de vinaigre de riz"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             3/4 du bol de sucre blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🫘\n             1/2 bol de sauce poisson"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             1 bol d'eau (25 cl)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 cas de maizena"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 pincée de sel"
-            }
-        ],
-        "steps": [
-            "Mélangez les piments oiseaux et les gousses d'ail pour obtenir une pâte.",
-            "Faites revenir la pâte dans de l'huile neutre à feu doux.",
-            "Ajoutez le vinaigre de riz, le sucre blanc et la sauce poisson.",
-            "Laissez cuire à feu doux pendant 15 minutes.",
-            "Rectifiez avec du sel, ajoutez un peu d'eau et faites revenir encore 5 minutes.",
-            "Épaississez le tout avec la fécule de maïs.",
-            "Servez."
-        ],
-        "tags": [
-            "Asi",
-            "épicé",
-            "Pas cher",
-            "Sauces"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -39245,63 +40030,6 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "7059",
-        "title": "Porc au caramel",
-        "description": "Une recette de porc au caramel ultra simple, fondante et délicieuse. Nécessite une casserole, quelques ingrédients et un peu de patience pour un plat doux, sucré-salé, à refaire les yeux fermés.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F08%2Frecipe_7059_1786450767317.jpg&v=1787152383000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7495457251457649942\" data-video-id=\"7495457251457649942\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7495457251457649942\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             1,5 kg de travers de porc"
-            },
-            {
-                "quantity": "",
-                "name": "🍚\n             500 g de riz blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             60 ml de sauce soja (salée ou sucrée, selon le goût)"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             Quelques gouttes d'ail ou 2 à 3 gousses d&rsquo;ail"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             Un peu d'huile neutre"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             Un peu d'eau"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             120 g de sucre"
-            }
-        ],
-        "steps": [
-            "1. Découper les travers de porc et les faire mariner dans la sauce soja et l&rsquo;ail.",
-            "2. Faire chauffer un peu d&rsquo;huile dans une casserole. Commencer par le côté gras, puis faire dorer toutes les faces de la viande.",
-            "3. Couvrir et laisser cuire à feu doux pendant 45 minutes à 1 heure 30.",
-            "4. À mi-cuisson, récupérer le jus de cuisson et le mettre de côté. Ajouter un peu d&rsquo;eau et continuer la cuisson.",
-            "5. Quand la viande est bien fondante, remettre le jus de cuisson, ajouter le sucre et laisser réduire jusqu&rsquo;à obtenir un caramel nappant.",
-            "6. Servir avec du riz blanc."
-        ],
-        "tags": [
-            "Asie",
-            "Pas cher"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
         "id": "7102",
         "title": "Boulettes Kefta, aubergines grillées et yaourt grec",
         "description": "Une recette savoureuse de boulettes de viande hachée (kefta) accompagnées d&rsquo;aubergines grillées à l&rsquo;huile d&rsquo;olive et d&rsquo;une sauce onctueuse au yaourt grec, tahini et harissa, le tout parsemé de pignons de pin et servi avec du p",
@@ -43412,82 +44140,6 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "6995",
-        "title": "Rouleaux croustillants au reblochon et bœuf",
-        "description": "Une recette ultra gourmande, croustillante à l'extérieur et fondante à l'intérieur, parfaite pour un apéritif, un repas ou à partager !",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F07%2Frecipe_6995_1784714635073.jpg&v=1784722043000",
-        "category": "aperitifs",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7663856534018903329\" data-video-id=\"7663856534018903329\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7663856534018903329\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥩\n             1 kg de bœuf haché"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 reblochon"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             2 oignons"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             15 cl de crème"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             10 cl de vin blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             2 c. à soupe de moutarde à l'ancienne"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             15 feuilles de brique"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             Beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            }
-        ],
-        "steps": [
-            "Émincer les oignons et les faire revenir dans une poêle avec un peu de beurre jusqu&rsquo;à ce qu&rsquo;ils soient translucides.",
-            "Ajouter le bœuf haché et le faire dorer en l&rsquo;émiettant.",
-            "Incorporer le vin blanc, la crème et la moutarde à l'ancienne. Laisser mijoter quelques minutes pour que la sauce épaississe légèrement.",
-            "Assaisonner la farce avec du sel et du poivre. Réserver.",
-            "Couper le reblochon en petits morceaux.",
-            "Préchauffer le four à 200°C.",
-            "Faire fondre un peu de beurre pour badigeonner les feuilles de brique.",
-            "Prendre une feuille de brique, la badigeonner légèrement de beurre fondu. Déposer une portion de farce au bœuf et quelques morceaux de reblochon sur un bord.",
-            "Rouler la feuille de brique pour former un rouleau bien serré. Répéter l&rsquo;opération pour les 14 autres rouleaux.",
-            "Disposer les rouleaux sur une plaque de cuisson recouverte de papier sulfurisé.",
-            "Enfourner pendant 15 minutes, ou jusqu'à ce que les rouleaux soient bien dorés et croustillants."
-        ],
-        "tags": [
-            "Apéritifs",
-            "C'est l'hiver",
-            "France",
-            "Pas cher"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
         "id": "6993",
         "title": "Tartare de chorizo",
         "description": "Une recette simple et rapide pour préparer un tartare frais et relevé à base de chorizo, de légumes croquants et d&rsquo;une sauce savoureuse.",
@@ -45575,94 +46227,6 @@ export const mockRecipes: Recipe[] = [
             "Asie",
             "épicé",
             "Healthy",
-            "Salades",
-            "Voilà l'été"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "6829",
-        "title": "Salade de pommes de terre, haricots verts et thon",
-        "description": "Une salade fraîche et savoureuse à base de pommes de terre, haricots verts, thon et œufs durs, relevée par une sauce onctueuse au yaourt grec et cornichons, idéale pour l&rsquo;été.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F07%2Frecipe_6829_1784117646863.jpeg&v=1784125409000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7656931243350625569\" data-video-id=\"7656931243350625569\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7656931243350625569\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍎\n             700 g de pommes de terre à chair ferme"
-            },
-            {
-                "quantity": "",
-                "name": "🫘\n             250 g de haricots verts frais"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1 petit oignon rouge"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 boîte de thon au naturel"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             3 œufs durs"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             8 tiges de ciboulette"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Olives noires à la grecque dénoyautées coupées en rondelles"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             2 cuillères à soupe de yaourt grec"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             1 cuillère à café de moutarde fine"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             1 cuillère à café de mayonnaise"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Jus de citron"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             2 cornichons hachés en petits morceaux"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             Un filet d&rsquo;huile d&rsquo;olive"
-            }
-        ],
-        "steps": [
-            "Faire cuire les pommes de terre avec leur peau dans de l'eau salée pendant 30 à 35 minutes, jusqu&rsquo;à ce qu&rsquo;elles soient tendres.",
-            "Retirer la peau des pommes de terre et les couper en quartiers.",
-            "Équeuter les haricots verts et les cuire 5 à 7 minutes dans l'eau bouillante.",
-            "Plonger immédiatement les haricots verts dans l'eau glacée pour fixer leur couleur.",
-            "Émincer l'oignon rouge et la ciboulette.",
-            "Préparer la sauce : dans un bol, mélanger 2 cuillères à soupe de yaourt grec, 1 cuillère à café de moutarde fine, 1 cuillère à café de mayonnaise, la ciboulette ciselée, le jus de citron, les 2 cornichons hachés en petits morceaux et 1 œuf dur coupé en petits morceaux.",
-            "Dans un grand saladier, mélanger les pommes de terre coupées, les haricots verts, l&rsquo;oignon rouge émincé, le thon égoutté et les olives noires en rondelles.",
-            "Assaisonner la salade avec la sauce préparée et bien mélanger.",
-            "Ajouter les 2 œufs durs restants coupés en deux à la fin, et arroser d&rsquo;un filet d'huile d'olive."
-        ],
-        "tags": [
-            "Grèce",
-            "Healthy",
-            "Pas cher",
-            "Poissons et crustacés",
             "Salades",
             "Voilà l'été"
         ],
@@ -56046,226 +56610,6 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "4725",
-        "title": "Crispy Beef Tacos",
-        "description": "Une recette de tacos au bœuf croustillants, garnis de fromage mozzarella, accompagnés d&rsquo;une sauce maison crémeuse et d&rsquo;une salsa fraîche.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F03%2FCrispy-Braised-Chipotle-Beef-Tacos-1.jpeg&v=1781968668000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7590791206016257302\" data-video-id=\"7590791206016257302\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7590791206016257302\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             Tortillas de blé"
-            },
-            {
-                "quantity": "",
-                "name": "🥩\n             250g Bœuf haché"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             2 petits oignons"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Huile végétale pour la friture"
-            },
-            {
-                "quantity": "",
-                "name": "🍅\n             1 cuillère à soupe de concentré de tomate"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Assaisonnement pour tacos (facultatif)"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 cuillère à soupe de paprika fumé"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1 cuillère à café de poudre d&rsquo;ail"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1 cuillère à café de poudre d&rsquo;oignon"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 cuillère à café d&rsquo;origan"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1 cuillère à café de flocons de piment"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1 cuillère à café de poivre de Cayenne"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 cuillère à café de fécule de maïs (facultatif)"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             3 gousses d&rsquo;ail"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 cuillère à café de pâte de chipotle (facultatif)"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             1/2 tasse d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel et poivre au goût"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             Fromage mozzarella"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             Mayonnaise (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             Ketchup (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             Moutarde au miel (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Pâte de chipotle (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Sauce BBQ (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Jus de citron (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🍅\n             Tomates (pour la salsa)"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             Oignon (pour la salsa)"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Coriandre (pour la salsa)"
-            },
-            {
-                "quantity": "",
-                "name": "🍚\n             Vinaigre de riz (pour la salsa)"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Jus de citron vert (pour la salsa)"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel et poivre (pour la salsa)"
-            }
-        ],
-        "steps": [
-            "Les étapes de préparation ne sont pas détaillées dans la description fournie."
-        ],
-        "tags": [
-            "Mexique",
-            "Pas cher"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "4716",
-        "title": "Cheesy Beef Crunch Pockets",
-        "description": "Des poches croustillantes et savoureuses garnies de bœuf haché, de poivrons, de maïs et de mozzarella fondante, le tout enveloppé dans des galettes de pain plat et cuit au four jusqu&rsquo;à obtenir une texture dorée et croustillante.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F03%2Fcheesy.jpeg&v=1781968658000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7591467472184692001\" data-video-id=\"7591467472184692001\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7591467472184692001\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             galettes fines plates - 4 feuilles"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             boeuf haché - 9 oz (250 g)"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             beurre - 1 cuillère à café"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             oignon - 1 moyen, finement haché"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             poivron vert - 1, finement haché"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             poivron rouge - 1, finement haché"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             maïs (en boîte ou surgelé, décongelé) - ½ tasse (80 g)"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             mozzarella râpée - 7 oz (200 g)"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             sel - à goût"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             poivre noir - ½ cuillère à café"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             paprika ou flocons de piment - ½ cuillère à café"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             persil frais - une petite poignée, haché (optionnel)"
-            }
-        ],
-        "steps": [
-            "Chauffez une poêle à feu moyen. Ajoutez le beurre et le boeuf haché, faites cuire jusqu&rsquo;à ce que le boeuf soit doré. Ajoutez l&rsquo;oignon (essorez le jus excédentaire si très juteux) et faites sauter 2-3 min. Ajoutez les poivrons, le maïs, le sel, le poivre, le paprika. Faites cuire jusqu&rsquo;à ce que les légumes soient tendres et parfumés. Mélangez le persil si vous l&rsquo;utilisez. Laissez la farce refroidir légèrement.",
-            "Saupoudrez légèrement la galette d&rsquo;eau pour la rendre flexible. Coupez chaque feuille en deux.",
-            "Placez la farce de viande d&rsquo;un côté, ajoutez le fromage râpé par-dessus. Pliez en triangles.",
-            "Disposez les triangles sur une plaque de cuisson recouverte de papier. Saupoudrez un peu de fromage supplémentaire par-dessus. Faites cuire à 180°C (350°F) pendant 20-25 minutes, jusqu&rsquo;à ce que les triangles soient dorés et croustillants.",
-            "Laissez reposer 5 minutes - puis savourez cette croquant."
-        ],
-        "tags": [
-            "Pas cher",
-            "USA"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
         "id": "4722",
         "title": "Crispy Smashed Potatoes",
         "description": "Des pommes de terre écrasées ultra croustillantes à l&rsquo;extérieur et moelleuses à l&rsquo;intérieur, incroyablement addictives.",
@@ -66252,100 +66596,6 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "5153",
-        "title": "Brochettes de poulet et purée maison",
-        "description": "Une recette facile et rapide de brochettes de poulet marinées aux épices, cuites à l&rsquo;air fryer, accompagnées d&rsquo;une onctueuse purée de pommes de terre maison.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F04%2Fcarapelli-brochette-poulet-533x800-1.jpg&v=1776347090000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7627149873606921494\" data-video-id=\"7627149873606921494\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7627149873606921494\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n</section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍗\n 1 kg de blanc de poulet"
-            },
-            {
-                "quantity": "",
-                "name": "🍅\n 1 c. à soupe de concentré de tomate"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n 1 c. à soupe de yaourt nature"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n 1 c. à café de paprika"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n 1 c. à café de thym"
-            },
-            {
-                "quantity": "",
-                "name": "🍗\n 1 c. à café d&rsquo;assaisonnement poulet"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n ½ c. à café de piment"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n ½ c. à café de curry"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n ¼ c. à café de poivre noir"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n 1 c. à café de sel (selon goût)"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n 2 gousses d'ail hachées"
-            },
-            {
-                "quantity": "",
-                "name": "🍎\n 1,2 kg de pommes de terre"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n 100 g de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n 40 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n Sel"
-            }
-        ],
-        "steps": [
-            "Coupez le poulet en morceaux.",
-            "Dans un grand bol, mélangez le concentré de tomate, le yaourt nature, le paprika, le thym, l&rsquo;assaisonnement poulet, le piment, le curry, le poivre noir, le sel et l&rsquo;ail haché pour la marinade.",
-            "Ajoutez les morceaux de poulet à la marinade et mélangez bien. Laissez mariner au moins 1 heure (idéalement plus) au réfrigérateur.",
-            "Enfilez le poulet mariné sur des brochettes.",
-            "Disposez les brochettes dans le panier de votre air fryer en les espaçant bien.",
-            "Faites cuire les brochettes 15 minutes à 190°C, en les retournant à mi-cuisson, jusqu&rsquo;à ce qu&rsquo;elles soient dorées et juteuses.",
-            "Faites cuire les pommes de terre à la vapeur jusqu&rsquo;à ce qu&rsquo;elles soient tendres.",
-            "Écrasez ou mixez les pommes de terre selon la texture souhaitée.",
-            "Ajoutez le lait, le beurre et le sel aux pommes de terre écrasées. Mélangez jusqu'à obtenir une purée lisse.",
-            "Servez les brochettes avec la purée et arrosez avec le jus de cuisson du poulet pour plus de goût."
-        ],
-        "tags": [
-            "France",
-            "Orient",
-            "Pas cher"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
         "id": "5083",
         "title": "Coktail fraise menthe",
         "description": "Une boisson rafraîchissante et fruitée, parfaite pour l&rsquo;été, à base d&rsquo;eau, de citrons, de fraises et de menthe.",
@@ -66651,83 +66901,6 @@ export const mockRecipes: Recipe[] = [
         "tags": [
             "Famille",
             "Grèce",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "4002",
-        "title": "Lahsa Yéménite",
-        "description": "Un plat yéménite traditionnel à base d&rsquo;oignons, de tomates et d&rsquo;œufs, mijoté avec des épices et du fromage liquide, puis servi avec du pain. Idéal pour le petit-déjeuner.",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F03%2Flahsa_yemenite_magazine_1775837034057.jpg&v=1775845558000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7379597152055561473\" data-video-id=\"7379597152055561473\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7379597152055561473\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n</section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🧅\n 1 grand oignon"
-            },
-            {
-                "quantity": "",
-                "name": "🍅\n 2 grandes tomates mûres"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n 4 à 5 piments forts (facultatif)"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n 3 œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n Huile d&rsquo;olive"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n Fromage liquide"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n Sel et poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n 1 cuillère à café de poudre de cumin"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n 1 cuillère à café de poudre de coriandre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n 1 cuillère à café de paprika"
-            },
-            {
-                "quantity": "",
-                "name": "🍅\n 1 cuillère à soupe de purée de tomates"
-            }
-        ],
-        "steps": [
-            "Hacher les légumes.",
-            "Faire revenir l&rsquo;oignon dans un filet d&rsquo;huile d&rsquo;olive.",
-            "Une fois l&rsquo;oignon doré, ajouter les tomates. Assaisonner avec du sel, du poivre, du cumin, de la coriandre, du paprika et de la purée de tomates (et toute autre épice préférée).",
-            "Laisser cuire les tomates à feu moyen-doux jusqu&rsquo;à ce qu&rsquo;elles soient dissoutes.",
-            "Éteindre le feu, puis casser les œufs dans le mélange. Mélanger soigneusement et ajouter un peu d&rsquo;eau.",
-            "Rallumer le feu à doux et étaler le fromage sur le dessus.",
-            "Couvrir et laisser cuire pendant 3 à 5 minutes.",
-            "Garnir, servir avec du pain et déguster."
-        ],
-        "tags": [
-            "Famille",
-            "Orient",
-            "Pas cher",
             "Végé"
         ],
         "isFeatured": false,
@@ -68431,82 +68604,6 @@ export const mockRecipes: Recipe[] = [
             "**Cuisson de la sauce :** Incorporez progressivement 250 à 300 ml de bouillon de volaille, en ajustant la quantité pour obtenir la consistance désirée.",
             "**Assaisonnement de la sauce :** Ajoutez 1 cac de La Costaude (ou un mélange de paprika doux et piquant, 2 doses de doux pour 1 dose de piquant). Salez et poivrez à votre goût.",
             "**Service :** Servez les pommes de terre croustillantes nappées de sauce bravas."
-        ],
-        "tags": [
-            "Espagne",
-            "Famille",
-            "Pas cher"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "3972",
-        "title": "Patatas con carne (Ragoût de pommes de terre au bœuf)",
-        "description": "Un ragoût de pommes de terre au bœuf, plat emblématique de la cuisine espagnole, simple, savoureux et nourrissant, idéal pour toute la famille. Ses origines rurales en font un plat économique et réconfortant, combinant des ingrédients basiques mais e",
-        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F03%2Frecipe_1774522437973.jpg&v=1774526053000",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7409752181001243937\" data-video-id=\"7409752181001243937\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7409752181001243937\" rel=\"noopener noreferrer\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             1200 g de patates"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             600 g de viande maigre de veau"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             1 l d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             100 ml de vin rouge"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             2 gousses d&rsquo;ail"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1 et ½ poivron rouge"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1 oignon"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             2 feuilles de laurier"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 cuillère à café de paprika doux"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             Huile d&rsquo;olive"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            }
-        ],
-        "steps": [
-            "Assaisonnez la viande et faites-la revenir dans une cocotte avec un peu d&rsquo;huile.",
-            "Lorsque la viande est dorée, ajoutez l&rsquo;ail haché, l&rsquo;oignon et le poivron. Cuisinez au moins 10 minutes en remuant souvent.",
-            "Lorsque les légumes sont tendres, ajoutez le vin et laissez réduire.",
-            "Pendant ce temps, pelez, lavez et cassez les pommes de terre (chascar).",
-            "Ajoutez les pommes de terre à la cocotte et cuisinez 2 minutes de plus, en remuant souvent.",
-            "Ajoutez la cuillère à café de paprika et cuisinez 1 minute.",
-            "Ajoutez la feuille de laurier.",
-            "Couvrez d&rsquo;eau, rectifiez l&rsquo;assaisonnement si nécessaire, couvrez et laissez mijoter à feu doux pendant 50 minutes. Le temps de cuisson peut varier selon la variété de pomme de terre et de veau."
         ],
         "tags": [
             "Espagne",
