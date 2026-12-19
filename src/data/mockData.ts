@@ -2,10 +2,10 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 19/12/2026 00:13:20
+ * Dernière mise à jour: 19/12/2026 08:58:46
  * Total: 940 recettes
  */
-export const exportSyncId = "1797639200681";
+export const exportSyncId = "1797670726134";
 export const mockRecipes: Recipe[] = [
     {
         "id": "8479",
