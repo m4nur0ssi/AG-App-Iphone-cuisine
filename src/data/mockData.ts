@@ -2,11 +2,125 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 22/12/2026 22:38:27
- * Total: 943 recettes
+ * Dernière mise à jour: 22/12/2026 23:26:30
+ * Total: 945 recettes
  */
-export const exportSyncId = "1797979107191";
+export const exportSyncId = "1797981990835";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8493",
+        "title": "Praliné maison",
+        "description": "Un délicieux praliné maison réalisé avec seulement trois ingrédients, parfait à offrir pour les fêtes ou à déguster.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7583450386263018774\" data-video-id=\"7583450386263018774\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7583450386263018774\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             400 g d&rsquo;amandes"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             400 g de noisettes"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             400 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Un peu d&rsquo;huile de noisette ou d&rsquo;amande (facultatif)"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Une pincée de fleur de sel"
+            }
+        ],
+        "steps": [
+            "Torréfiez les amandes et les noisettes au four pendant 10 à 15 minutes à 180 °C.",
+            "Retirez la peau des noisettes.",
+            "Faites fondre le sucre dans une casserole en plusieurs fois pour obtenir un caramel à sec, en veillant à ne pas le faire trop brunir.",
+            "Recouvrez les fruits secs avec le caramel et laissez refroidir complètement.",
+            "Cassez la plaque de fruits secs caramélisés en gros morceaux pour aider votre mixeur.",
+            "Placez le tout dans le mixeur et mixez à puissance maximum, en n&rsquo;hésitant pas à racler les bords et à faire des pauses pour éviter la surchauffe.",
+            "Ajoutez éventuellement une cuillère à café d&rsquo;huile de noisette ou d&rsquo;amande pour aider à liquéfier le mélange si nécessaire.",
+            "Incorporez un petit peu de fleur de sel pour relever le tout, puis remplissez de jolis petits bocaux."
+        ],
+        "tags": [
+            "France",
+            "Noël",
+            "Pas cher",
+            "pâtisserie",
+            "Sans Gluten"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8491",
+        "title": "Financiers aux amandes",
+        "description": "Des petits biscuits moelleux et rapides à préparer, confectionnés avec un beurre noisette parfumé.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7708443235475066145\" data-video-id=\"7708443235475066145\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7708443235475066145\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧈\n             100 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             100 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             70 g de poudre d'amandes"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             40 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             3 blancs d'œufs (environ 90 g)"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             1 cuillère à café d'extrait de vanille (facultatif)"
+            }
+        ],
+        "steps": [
+            "Préchauffez votre four.",
+            "Faites cuire le beurre dans une casserole jusqu'à l'obtention d'un beurre noisette.",
+            "Versez le beurre noisette dans un récipient pour qu'il redescende rapidement à température.",
+            "Mélangez le sucre glace, la poudre d'amandes, la farine et la pincée de sel dans un bol.",
+            "Ajoutez les blancs d'œufs et la vanille au mélange de poudres.",
+            "Incorporez le beurre noisette à la préparation jusqu&rsquo;à l&rsquo;obtention d&rsquo;une texture bien lisse.",
+            "Versez la préparation dans des moules à financiers.",
+            "Enfournez à 180 °C pour le temps de cuisson nécessaire."
+        ],
+        "tags": [
+            "France",
+            "Pas cher",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8489",
         "title": "Gâteau façon fraisier à la bavaroise",
