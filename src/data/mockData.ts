@@ -2,16 +2,308 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 22/12/2026 09:54:13
- * Total: 941 recettes
+ * Dernière mise à jour: 22/12/2026 22:38:27
+ * Total: 943 recettes
  */
-export const exportSyncId = "1797933253503";
+export const exportSyncId = "1797979107191";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8489",
+        "title": "Gâteau façon fraisier à la bavaroise",
+        "description": "Un délicieux gâteau façon fraisier composé d&rsquo;une génoise moelleuse, d&rsquo;une crème bavaroise au mascarpone, de fraises fraîches et d&rsquo;un glaçage miroir fruité.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7360623397493099808\" data-video-id=\"7360623397493099808\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7360623397493099808\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             4 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             125 g de sucre en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             125 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1/2 sachet de levure chimique"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             75 cl de crème liquide entière"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             300 g de mascarpone"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             10 g de gélatine"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             450 g de coulis de fraise"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             100 g de sucre en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             450 g de coulis de fraise (pour le glaçage)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             8 g de gélatine (ou agar-agar pour le glaçage)"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             25 cl d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             50 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍓\n             Les queues de fraises"
+            },
+            {
+                "quantity": "",
+                "name": "🍓\n             250 g de fraises"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Chantilly"
+            }
+        ],
+        "steps": [
+            "Montez les blancs en neige, puis ajoutez le sucre, les jaunes d&rsquo;œufs, ainsi que la farine et la levure chimique en suivant.",
+            "Versez la pâte dans un moule et enfournez pendant 20 minutes à 180 °C.",
+            "Une fois la génoise cuite, démoulez-la et divisez-la en deux dans le sens de la largeur.",
+            "Gardez une génoise entière et taillez l&rsquo;autre en un cercle plus petit, puis réservez.",
+            "Pour le sirop, portez à ébullition l&rsquo;eau, le sucre et les queues des fraises, puis réservez.",
+            "Faites tremper la gélatine pendant 10 minutes dans de l&rsquo;eau froide.",
+            "Découpez et mixez les fraises.",
+            "Ajoutez la gélatine au jus de fraise et portez le tout à ébullition dans une casserole, puis retirez du feu et laissez refroidir.",
+            "Montez une chantilly ferme avec la crème liquide entière et le sucre.",
+            "Ajoutez le mascarpone à la chantilly et continuez de battre.",
+            "Incorporez le jus de fraise (bien refroidi) à la préparation.",
+            "Mélangez délicatement et réservez au frais.",
+            "Pour le glaçage miroir, mixez les fraises et placez-les dans une casserole à feu doux.",
+            "Ajoutez la gélatine ou l&rsquo;agar-agar, mélangez jusqu&rsquo;à ébullition, puis laissez bien refroidir avant de napper le gâteau.",
+            "Imbibez légèrement les génoises avec le sirop préparé.",
+            "Placez la grande génoise au fond du plat.",
+            "Disposez des fraises coupées en deux tout autour des parois du moule.",
+            "Versez la moitié de la crème bavaroise.",
+            "Posez la deuxième génoise (la plus petite) par-dessus.",
+            "Versez le reste de la bavaroise, lissez la surface et placez au frais pendant 30 minutes.",
+            "Versez le glaçage par-dessus.",
+            "Remettez au frais pendant une nuit minimum.",
+            "Le lendemain, décerclez délicatement le gâteau et décorez-le avec de la chantilly et des fraises fraîches."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie",
+            "Voilà l'été"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8475",
+        "title": "Médaillons de pommes de terre aux oignons caramélisés",
+        "description": "De délicieux médaillons de pommes de terre croustillants garnis d&rsquo;oignons fondants caramélisés, parfaits pour accompagner vos repas de fête.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8475.webp&v=1797980441000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7720680668467842337\" data-video-id=\"7720680668467842337\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7720680668467842337\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             700g de pommes de terre à chair tendre"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             4 oignons"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             3 jaunes d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             25g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Persillade"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            }
+        ],
+        "steps": [
+            "Préparer la purée avec les pommes de terre cuites.",
+            "Incorporer les jaunes d&rsquo;œufs, le beurre et la persillade à la purée.",
+            "Faire caraméliser les oignons émincés.",
+            "Façonner des médaillons avec la préparation de pommes de terre et ajouter les oignons caramélisés.",
+            "Enfourner à 190°C pendant 25 minutes."
+        ],
+        "tags": [
+            "Accompagnements",
+            "C'est l'hiver",
+            "Noël",
+            "Pas cher",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8477",
+        "title": "Bûche tiramisu facile et sans cuisson",
+        "description": "Une délicieuse bûche façon tiramisu sans cuisson, composée de boudoirs imbibés de café et d&rsquo;une chantilly au mascarpone onctueuse, le tout saupoudré de cacao.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8477.webp&v=1797980434000",
+        "category": "glaces",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7719838345584479527\" data-video-id=\"7719838345584479527\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7719838345584479527\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧀\n             250 g de mascarpone (bien froid)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             400 ml de crème liquide entière 30 % MG (bien froide)"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             Vanille en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             70 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             30 boudoirs pâtissiers ou biscuits cuillères"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Environ 300 ml de café froid"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             Cacao en poudre non sucré"
+            }
+        ],
+        "steps": [
+            "Fouetter le mascarpone, la crème liquide bien froide, la vanille en poudre et le sucre glace au batteur jusqu&rsquo;à obtenir une crème bien ferme qui tient même si on penche le saladier.",
+            "Tremper chaque biscuit environ 2 secondes dans le café froid (pas plus pour garder de la tenue).",
+            "Disposer les biscuits en 3 rangées de 10 sur une feuille de papier cuisson.",
+            "Étaler les 2/3 de la crème mascarpone sur les biscuits puis saupoudrer de cacao.",
+            "Rouler délicatement la bûche à l&rsquo;aide du papier cuisson.",
+            "Recouvrir la bûche avec le tiers restant de crème et lisser la surface.",
+            "Laisser reposer au réfrigérateur pendant 24h (ou au moins une nuit) avant de déguster.",
+            "Saupoudrer de cacao en poudre avant de servir."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Glaces",
+            "Italie",
+            "Noël",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8479",
+        "title": "Moules gratinées au chorizo",
+        "description": "De délicieuses moules gratinées avec un beurre persillé au chorizo et un voile de chapelure, parfaites pour un apéritif festif ou de fin d&rsquo;année.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8479.webp&v=1797980427000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7719960525349621031\" data-video-id=\"7719960525349621031\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7719960525349621031\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             600 g de moules"
+            },
+            {
+                "quantity": "",
+                "name": "🥓\n             70 g de chorizo (piquant ou non)"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             80 g de beurre mou"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             1/2 bouquet de persil"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1/2 c. à café d&rsquo;ail en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1/2 c. à café de piment doux"
+            },
+            {
+                "quantity": "",
+                "name": "🥖\n             2 c. à soupe de chapelure"
+            },
+            {
+                "quantity": "",
+                "name": "🥖\n             Un supplément de chapelure pour le dessus"
+            }
+        ],
+        "steps": [
+            "Faites ouvrir les moules à feu vif pendant quelques minutes, puis jetez celles qui restent fermées.",
+            "Mixez ensemble le chorizo, le beurre mou, le persil, l&rsquo;ail en poudre, le piment doux et la chapelure.",
+            "Conservez une seule coquille par moule et garnissez-les avec la préparation au chorizo.",
+            "Saupoudrez d&rsquo;un peu de chapelure sur le dessus pour le croustillant.",
+            "Enfournez à 200 °C pendant 8 à 10 minutes, jusqu&rsquo;à ce que les moules soient bien gratinées et dorées."
+        ],
+        "tags": [
+            "épicé",
+            "Espagne",
+            "Gratins",
+            "Noël",
+            "Pas cher",
+            "Poissons et crustacés"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8481",
         "title": "Gâteau au chocolat et croustillant de cornflakes",
         "description": "Un délicieux gâteau au chocolat moelleux surmonté de cornflakes croustillants enrobés de chocolat et d&rsquo;un glaçage crémeux, parfait pour l&rsquo;iftar.",
-        "image": "/images/recipe-placeholder.jpg",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8481.webp&v=1797980419000",
         "category": "glaces",
         "difficulty": "moyen",
         "prepTime": 15,
@@ -106,64 +398,109 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8479",
-        "title": "Moules gratinées au chorizo",
-        "description": "De délicieuses moules gratinées avec un beurre persillé au chorizo et un voile de chapelure, parfaites pour un apéritif festif ou de fin d&rsquo;année.",
+        "id": "8483",
+        "title": "Panettones maison",
+        "description": "Des panettones maison moelleux, généreux et parfumés, parfaits pour les fêtes de fin d&rsquo;année. Réalisés avec une poolish et une méthode traditionnelle pour une mie filante irrésistible.",
         "image": "/images/recipe-placeholder.jpg",
         "category": "plats",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7719960525349621031\" data-video-id=\"7719960525349621031\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7719960525349621031\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722196439241100583\" data-video-id=\"7722196439241100583\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722196439241100583\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥣\n             600 g de moules"
+                "name": "🍇\n             200g de raisins secs"
             },
             {
                 "quantity": "",
-                "name": "🥓\n             70 g de chorizo (piquant ou non)"
+                "name": "🥣\n             200g d'oranges confites"
             },
             {
                 "quantity": "",
-                "name": "🧈\n             80 g de beurre mou"
+                "name": "🥣\n             Le jus d'1 orange"
             },
             {
                 "quantity": "",
-                "name": "🌿\n             1/2 bouquet de persil"
+                "name": "🥣\n             Le zeste d'1 orange"
             },
             {
                 "quantity": "",
-                "name": "🧄\n             1/2 c. à café d&rsquo;ail en poudre"
+                "name": "🍋\n             Le zeste d'1 citron"
             },
             {
                 "quantity": "",
-                "name": "🌶️\n             1/2 c. à café de piment doux"
+                "name": "💧\n             2 cuillères à soupe de rhum ou d'eau de vie"
             },
             {
                 "quantity": "",
-                "name": "🥖\n             2 c. à soupe de chapelure"
+                "name": "🌾\n             390g de lait (ou 350g selon la force de la farine)"
             },
             {
                 "quantity": "",
-                "name": "🥖\n             Un supplément de chapelure pour le dessus"
+                "name": "🥣\n             40g de levure fraîche (ou 14g de levure sèche)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             2 cuillères à café de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 cuillère à soupe de miel"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             200g de farine forte T00 (type farine à pizza)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             4 oeufs entiers + 2 autres pour la suite"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             6 jaunes d'œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             300g de sucre au total (60g pour la poolish + 240g pour la pâte)"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             860g de farine T00 au total (200g pour la poolish + 660g pour la pâte)"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             2 cuillères à café de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             250g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             Vanille en poudre ou liquide"
             }
         ],
         "steps": [
-            "Faites ouvrir les moules à feu vif pendant quelques minutes, puis jetez celles qui restent fermées.",
-            "Mixez ensemble le chorizo, le beurre mou, le persil, l&rsquo;ail en poudre, le piment doux et la chapelure.",
-            "Conservez une seule coquille par moule et garnissez-les avec la préparation au chorizo.",
-            "Saupoudrez d&rsquo;un peu de chapelure sur le dessus pour le croustillant.",
-            "Enfournez à 200 °C pendant 8 à 10 minutes, jusqu&rsquo;à ce que les moules soient bien gratinées et dorées."
+            "La veille, faites tremper les raisins secs, les oranges confites, le jus d&rsquo;orange, les zestes d&rsquo;agrumes et l&rsquo;alcool dans un récipient couvert à température ambiante toute une nuit.",
+            "Préparez la poolish la veille en mélangeant le lait, la levure, le sucre, le miel et la farine au fouet dans un saladier. Couvrez et laissez gonfler au chaud pendant 30 minutes.",
+            "Après 30 minutes, ajoutez 4 œufs entiers, 60g de sucre et 260g de farine dans la poolish. Mélangez au fouet, filmez le bol et placez-le toute la nuit au réfrigérateur.",
+            "Le lendemain, dans le bol du robot, mettez la poolish, le sucre, les 2 œufs entiers, les 6 jaunes d&rsquo;œufs, la farine, le sel et la vanille. Pétrissez 15 minutes avec la feuille.",
+            "Remplacez par le crochet pétrin et pétrissez encore 15 minutes en incorporant progressivement le beurre froid en morceaux, jusqu&rsquo;à obtenir un voile élastique sur la pâte.",
+            "Ajoutez les fruits secs bien égouttés et pétrissez brièvement pour les incorporer.",
+            "Couvrez et laissez pousser 1 heure au chaud, à l&rsquo;abri des courants d&rsquo;air.",
+            "Rabattez la pâte en 4 ou 5 plis, puis laissez de nouveau pousser 1 heure au chaud.",
+            "Divisez la pâte selon le format choisi (500g pour les grands, environ 80g pour les petits) et placez-la dans les moules.",
+            "Laissez pousser jusqu'à ce que la pâte atteigne le ras du moule.",
+            "Préchauffez le four à 175°C. Badigeonnez de jaune d'œuf, incisez les gros panettones en croix et ajoutez de petits morceaux de beurre sur le dessus.",
+            "Enfournez les grands panettones 15 minutes à 175°C puis 25 minutes à 165°C (pour les petits : 10 minutes à 175°C puis 10 minutes à 165°C).",
+            "Vérifiez la cuisson à l&rsquo;aide d&rsquo;une pique qui doit ressortir sèche. À la sortie du four, piquez la base avec une ou deux brochettes et suspendez-les la tête en bas jusqu&rsquo;à complet refroidissement."
         ],
         "tags": [
-            "épicé",
-            "Espagne",
-            "Gratins",
-            "Noël",
-            "Pas cher",
-            "Poissons et crustacés"
+            "C'est l'hiver",
+            "Italie",
+            "Noël"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -1789,123 +2126,6 @@ export const mockRecipes: Recipe[] = [
         ],
         "tags": [
             "USA"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8477",
-        "title": "Bûche tiramisu facile et sans cuisson",
-        "description": "Une délicieuse bûche façon tiramisu sans cuisson, composée de boudoirs imbibés de café et d&rsquo;une chantilly au mascarpone onctueuse, le tout saupoudré de cacao.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "glaces",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7719838345584479527\" data-video-id=\"7719838345584479527\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7719838345584479527\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🧀\n             250 g de mascarpone (bien froid)"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             400 ml de crème liquide entière 30 % MG (bien froide)"
-            },
-            {
-                "quantity": "",
-                "name": "🍦\n             Vanille en poudre"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             70 g de sucre glace"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             30 boudoirs pâtissiers ou biscuits cuillères"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Environ 300 ml de café froid"
-            },
-            {
-                "quantity": "",
-                "name": "🍫\n             Cacao en poudre non sucré"
-            }
-        ],
-        "steps": [
-            "Fouetter le mascarpone, la crème liquide bien froide, la vanille en poudre et le sucre glace au batteur jusqu&rsquo;à obtenir une crème bien ferme qui tient même si on penche le saladier.",
-            "Tremper chaque biscuit environ 2 secondes dans le café froid (pas plus pour garder de la tenue).",
-            "Disposer les biscuits en 3 rangées de 10 sur une feuille de papier cuisson.",
-            "Étaler les 2/3 de la crème mascarpone sur les biscuits puis saupoudrer de cacao.",
-            "Rouler délicatement la bûche à l&rsquo;aide du papier cuisson.",
-            "Recouvrir la bûche avec le tiers restant de crème et lisser la surface.",
-            "Laisser reposer au réfrigérateur pendant 24h (ou au moins une nuit) avant de déguster.",
-            "Saupoudrer de cacao en poudre avant de servir."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "Glaces",
-            "Italie",
-            "Noël",
-            "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8475",
-        "title": "Médaillons de pommes de terre aux oignons caramélisés",
-        "description": "De délicieux médaillons de pommes de terre croustillants garnis d&rsquo;oignons fondants caramélisés, parfaits pour accompagner vos repas de fête.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7720680668467842337\" data-video-id=\"7720680668467842337\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7720680668467842337\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍎\n             700g de pommes de terre à chair tendre"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             4 oignons"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             3 jaunes d&rsquo;œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             25g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Persillade"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            }
-        ],
-        "steps": [
-            "Préparer la purée avec les pommes de terre cuites.",
-            "Incorporer les jaunes d&rsquo;œufs, le beurre et la persillade à la purée.",
-            "Faire caraméliser les oignons émincés.",
-            "Façonner des médaillons avec la préparation de pommes de terre et ajouter les oignons caramélisés.",
-            "Enfourner à 190°C pendant 25 minutes."
-        ],
-        "tags": [
-            "Accompagnements",
-            "C'est l'hiver",
-            "Noël",
-            "Pas cher",
-            "Végé"
         ],
         "isFeatured": false,
         "isFavorite": false,
