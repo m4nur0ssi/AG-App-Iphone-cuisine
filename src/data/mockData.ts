@@ -2,11 +2,1277 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 26/12/2026 18:47:54
- * Total: 987 recettes
+ * Dernière mise à jour: 26/12/2026 23:06:50
+ * Total: 995 recettes
  */
-export const exportSyncId = "1798310875012";
+export const exportSyncId = "1798326410092";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8610",
+        "title": "Feuilletine Maison (Pâte à cigarette)",
+        "description": "Apprenez à réaliser facilement de la feuilletine maison croustillante à partir d&rsquo;une simple recette de pâte à cigarette, idéale pour vos entremets comme le Royal chocolat.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8610.webp&v=1798328407000",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7515471065473109270\" data-video-id=\"7515471065473109270\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7515471065473109270\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧈\n             50 g de beurre pommade"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             50 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             50 g d&rsquo;œuf (environ un œuf)"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             50 g de farine"
+            }
+        ],
+        "steps": [
+            "Dans un bol, travaillez le beurre en pommade.",
+            "Ajoutez le sucre glace et mélangez bien.",
+            "Incorporez l&rsquo;œuf, puis terminez en ajoutant la farine pour obtenir une pâte homogène.",
+            "Étalez finement la pâte sur une toile de cuisson (type Silpat).",
+            "Faites cuire au four à 175°C pendant 10 minutes.",
+            "Laissez refroidir, puis émiettez la préparation pour obtenir de la feuilletine."
+        ],
+        "tags": [
+            "France",
+            "Pas cher",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8612",
+        "title": "Nougatine aux amandes",
+        "description": "Découvrez la recette traditionnelle de la nougatine aux amandes à base de sucre, de glucose et de beurre.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8612.webp&v=1798328395000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7375605080629710085\" data-video-id=\"7375605080629710085\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7375605080629710085\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍯\n             1 kg de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 kg de glucose"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             700 g de beurre"
+            }
+        ],
+        "steps": [
+            "Mélangez le sucre avec le glucose.",
+            "Faites cuire le tout à 170 degrés.",
+            "Détaillez la nougatine avec des cercles pour lui donner la forme souhaitée.",
+            "Astuce : si elle durcit trop vite, passez-la quelques secondes au four pour la travailler plus facilement."
+        ],
+        "tags": [
+            "France",
+            "Pas cher",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8614",
+        "title": "Gel de fruits rouges onctueux pour entremets",
+        "description": "Un gel de fruits rouges ultra-onctueux et concentré en goût, idéal pour l&rsquo;insertion dans les entremets et pâtisseries.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8614.webp&v=1798328385000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7646074010807061792\" data-video-id=\"7646074010807061792\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7646074010807061792\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍇\n             400 g de framboises"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             200 g de myrtilles"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             50 g de sucre (1)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             6 g de pectine NH"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             10 g de sucre (2)"
+            },
+            {
+                "quantity": "",
+                "name": "🍇\n             200 g de framboises entières"
+            }
+        ],
+        "steps": [
+            "Placez les fruits rouges et le sucre (1) dans un saladier, puis couvrez d&rsquo;un film plastique ou d&rsquo;un couvercle.",
+            "Faites cuire au bain-marie pendant 30 à 45 minutes à feu doux pour que les fruits rejettent tout leur jus.",
+            "Récupérez 300 g de ce jus concentré et faites-le bouillir pendant 1 minute avec le sucre (2) et la pectine NH.",
+            "Versez le tout dans un récipient à fond large pour accélérer le refroidissement, puis laissez reposer au frais environ 30 minutes.",
+            "Mixez la préparation obtenue pour obtenir un gel parfaitement lisse."
+        ],
+        "tags": [
+            "France",
+            "Healthy",
+            "Pas cher",
+            "pâtisserie",
+            "Sans Gluten",
+            "Sans lactose"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8616",
+        "title": "Glaçage miroir au chocolat sans glucose",
+        "description": "Un glaçage miroir ultra brillant réalisé sans chocolat en tablette, sans glucose et sans lait concentré, avec seulement 5 ingrédients à base de cacao en poudre.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8616.webp&v=1798328374000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7721797340025163047\" data-video-id=\"7721797340025163047\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7721797340025163047\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "💧\n             180 g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             150 g de crème liquide"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             330 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             120 g de cacao non sucré"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             14 g de gélatine"
+            }
+        ],
+        "steps": [
+            "Réhydratez la gélatine dans de l&rsquo;eau froide.",
+            "Portez l&rsquo;eau à ébullition dans une casserole, puis ajoutez le sucre et la crème liquide. Mélangez bien jusqu&rsquo;à dissolution complète du sucre.",
+            "Hors du feu, ajoutez la gélatine réhydratée et le cacao en poudre non sucré tamisé.",
+            "Transférez le tout dans un récipient haut et étroit, puis mixez au mixeur plongeant en inclinant légèrement la tête et en la maintenant immergée pour éviter d&rsquo;incorporer de l&rsquo;air.",
+            "Si nécessaire, passez le glaçage au tamis pour éliminer les bulles restantes.",
+            "Utilisez le glaçage à 37 °C sur un entremets ou une bûche impérativement congelés."
+        ],
+        "tags": [
+            "France",
+            "Noël",
+            "pâtisserie",
+            "Sans Gluten"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8618",
+        "title": "Feuilletés aux poireaux et à la viande hachée",
+        "description": "De délicieux feuilletés croustillants garnis de poireaux fondants à la crème, de viande hachée épicée et de fromage râpé, parfaits pour accompagner vos soupes d&rsquo;automne et d&rsquo;hiver.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8618.webp&v=1798328362000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7704005692818066720\" data-video-id=\"7704005692818066720\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7704005692818066720\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             300 g de viande hachée"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Cumin"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre noir"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍐\n             2 blancs de poireaux"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 c. à café de graines de cumin"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 c. à soupe d&rsquo;huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 c. à café de poivre noir"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 c. à café de pâte d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Thym séché"
+            },
+            {
+                "quantity": "",
+                "name": "🍝\n             2 pâtes feuilletées prêtes à dérouler"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 jaune d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             Un peu de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Fromage râpé"
+            }
+        ],
+        "steps": [
+            "Découpez les poireaux.",
+            "Faites-les revenir dans une poêle avec un filet d&rsquo;huile d&rsquo;olive, les oignons finement coupés, du cumin, du poivre noir, de la pâte d&rsquo;ail et du thym séché.",
+            "Une fois les poireaux bien revenus, ajoutez du sel, une cuillère de crème fraîche et la viande hachée préalablement cuite avec ses épices.",
+            "Mélangez le tout et laissez totalement refroidir.",
+            "Disposez la farce sur des disques de pâte feuilletée taillés.",
+            "Ajoutez un petit peu de fromage râpé et refermez avec un autre disque de pâte feuilletée.",
+            "Soudez bien les bords à la fourchette.",
+            "Badigeonnez les feuilletés de dorure préparée avec un jaune d&rsquo;œuf et un peu de lait.",
+            "Enfournez à 200 °C pendant 20 minutes jusqu&rsquo;à obtenir une belle couleur dorée."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Pas cher",
+            "Plats",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8639",
+        "title": "Panna cotta à la cacahuète et caramel au beurre salé",
+        "description": "Une délicieuse panna cotta parfumée à la cacahuète, surmontée d&rsquo;un caramel au beurre salé, de chouchous et de sarrasin grillé. Un dessert de Noël idéal et préparable à l&rsquo;avance.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722574544455699764\" data-video-id=\"7722574544455699764\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722574544455699764\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             440 g de crème liquide entière (30 à 35 % MG)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             160 g de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 g d'agar-agar"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             60 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             4 c. à soupe de purée de cacahuète"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             2 c. à café d'extrait de vanille"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de fleur de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Un peu d'huile neutre (pépins de raisin ou tournesol) pour les verres"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             100 g de sucre (pour le caramel)"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             40 g de beurre salé"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             20 cl de crème liquide entière (pour le caramel)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 c. à soupe de purée de cacahuète (pour le caramel)"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de fleur de sel (si besoin)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Quelques chouchous"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Du sarrasin décortiqué et grillé"
+            }
+        ],
+        "steps": [
+            "Dans une casserole, fouettez la crème, le lait, l'agar-agar, le sucre, la purée de cacahuète, la vanille et la fleur de sel.",
+            "Portez à ébullition et maintenez-la 30 secondes en remuant.",
+            "Versez dans 4 verres légèrement huilés au pinceau, laissez tiédir, puis placez au frais au moins 3 heures.",
+            "Faites fondre le sucre à sec jusqu'à ce qu'il soit ambré.",
+            "Hors du feu, ajoutez le beurre, puis versez la crème chaude petit à petit en remuant.",
+            "Ajoutez la purée de cacahuète, remettez sur le feu et portez à ébullition, puis réservez et laissez refroidir.",
+            "Au moment de servir, démoulez ou nappez les panna cotta de caramel et ajoutez quelques chouchous et du sarrasin grillé pour le croquant."
+        ],
+        "tags": [
+            "Desserts",
+            "Noël"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8637",
+        "title": "Gel de poires",
+        "description": "Apprenez à réaliser facilement un gel de poires parfait pour accompagner et sublimer tous vos desserts de fêtes.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7712523808879545639\" data-video-id=\"7712523808879545639\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7712523808879545639\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍐\n             4 poires (soit environ 800 g)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             150 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             16 g de pectine"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Le jus d&rsquo;un citron"
+            }
+        ],
+        "steps": [
+            "Épluchez les poires puis coupez-les en morceaux.",
+            "Mettez les poires dans une casserole, ajoutez le jus de citron et faites cuire à feu doux pendant 5 minutes.",
+            "Mélangez bien le sucre et la pectine ensemble.",
+            "Ajoutez le mélange sucre-pectine aux poires, puis laissez cuire environ 15 à 20 minutes.",
+            "Placez la préparation dans un récipient et laissez reposer au frais le temps que le gel fige."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Healthy",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8635",
+        "title": "Namelaka au chocolat noir",
+        "description": "Une délicieuse crème namelaka au chocolat noir, ultra crémeuse et fondante, facile à réaliser et parfaite pour accompagner vos desserts.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714777362914659617\" data-video-id=\"7714777362914659617\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714777362914659617\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             3 feuilles de gélatine"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             125 g de chocolat noir"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             20 g de miel"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             200 g de crème"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             100 g de lait"
+            }
+        ],
+        "steps": [
+            "Faites tremper les feuilles de gélatine dans de l&rsquo;eau froide.",
+            "Faites chauffer le lait avec le miel dans une casserole jusqu&rsquo;à ébullition.",
+            "Hors du feu, incorporez les feuilles de gélatine essorées dans le lait chaud et mélangez bien pour les faire fondre.",
+            "Versez progressivement le mélange chaud sur le chocolat noir afin de le faire fondre, puis mélangez jusqu&rsquo;à obtenir une texture brillante.",
+            "Ajoutez la crème bien froide et mélangez à nouveau.",
+            "Filmez la préparation au contact avec un film alimentaire et placez au réfrigérateur ou au congélateur pendant 2 à 3 heures pour laisser la crème prendre.",
+            "Détendez légèrement la crème avant de l&rsquo;utiliser."
+        ],
+        "tags": [
+            "Desserts",
+            "France",
+            "Pas cher"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8565",
+        "title": "Pâte feuilletée facile",
+        "description": "Apprenez à réaliser facilement une pâte feuilletée maison digne d&rsquo;une boulangerie grâce à cette méthode détaillée en plusieurs tours simples.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8565.webp&v=1798322818000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7228991282184555803\" data-video-id=\"7228991282184555803\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7228991282184555803\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             450 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             150 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             225 g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             9 g de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             5 g de vinaigre blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             270 g de beurre pour le tourage"
+            }
+        ],
+        "steps": [
+            "Dans le bol d&rsquo;un robot muni de la feuille, mélangez la farine et les 150 g de beurre jusqu&rsquo;à obtenir une texture sablée semblable à de la poudre d&rsquo;amande.",
+            "Pesez l&rsquo;eau, le sel et le vinaigre blanc, puis mélangez bien pour dissoudre le sel.",
+            "Versez le mélange liquide dans le bol sur le sablage et mélangez brièvement pour obtenir une pâte homogène sans trop insérer d&rsquo;élasticité.",
+            "Formez une boule de pâte, tracez une croix sur le dessus pour faciliter le refroidissement et l&rsquo;étalage, filmez au contact et placez au réfrigérateur pendant environ une heure.",
+            "Tapotez le beurre de tourage (270 g) pour lui donner une forme carrée.",
+            "Étalez la détrempe en forme de croix en laissant le centre un peu plus épais pour éviter que le beurre ne perce, déposez le beurre au centre et rabattez les bords.",
+            "Tapotez et étalez la pâte sur une épaisseur d&rsquo;environ un centimètre en fleurant légèrement si nécessaire.",
+            "Pliez la pâte en trois comme un portefeuille pour réaliser un tour simple.",
+            "Répétez l&rsquo;opération pour obtenir deux tours simples, puis placez la pâte au réfrigérateur pendant une demi-heure.",
+            "Réitérez les tours simples par séries de deux, intercalés par des temps de repos de trente minutes au frais, jusqu&rsquo;à obtenir un total de six tours.",
+            "Laissez reposer la pâte feuilletée une nuit au réfrigérateur avant de l&rsquo;utiliser pour vos préparations."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8567",
+        "title": "Biscuit à la cuillère",
+        "description": "Apprenez à réaliser le biscuit à la cuillère parfait, léger et moelleux, grâce aux secrets de fabrication d&rsquo;un ancien candidat du Meilleur Pâtissier.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8567.webp&v=1798322808000",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7468014240532565270\" data-video-id=\"7468014240532565270\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7468014240532565270\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             4 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             120 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             120 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             50 g de sucre glace"
+            }
+        ],
+        "steps": [
+            "Séparez les jaunes des blancs d&rsquo;œufs.",
+            "Montez les blancs en neige bien fermes.",
+            "Ajoutez le sucre en trois fois en battant bien entre chaque ajout pour obtenir une belle meringue française.",
+            "Incorporez les jaunes d&rsquo;œufs en plusieurs fois en mélangeant délicatement à la maryse pour ne pas casser la meringue.",
+            "Ajoutez la farine tamisée tout aussi délicatement.",
+            "Dressez la pâte en pochant ou en coulant sur une plaque bien beurrée ou recouverte de papier sulfurisé, puis saupoudrez généreusement de sucre glace.",
+            "Faites cuire 8 à 10 minutes à 180°C."
+        ],
+        "tags": [
+            "France",
+            "Pas cher",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8569",
+        "title": "Meringue italienne parfaite",
+        "description": "Apprenez à réaliser une meringue italienne parfaite avec un sirop de sucre cuit au bon moment, idéale pour garnir vos tartes au citron et autres desserts.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8569.webp&v=1798322798000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7251996026607914267\" data-video-id=\"7251996026607914267\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7251996026607914267\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍯\n             250 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             80 g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             100 g de blancs d&rsquo;œufs"
+            }
+        ],
+        "steps": [
+            "Versez 100 g de blancs d&rsquo;œufs dans la cuve d&rsquo;un batteur et laissez-les de côté.",
+            "Dans une casserole, versez 80 g d&rsquo;eau et 250 g de sucre, puis portez à ébullition en surveillant la température avec un thermomètre.",
+            "Lorsque le mélange atteint 114°C, commencez à monter vos blancs d&rsquo;œufs à vitesse maximum.",
+            "Dès que le sirop atteint 121°C, versez-le en filet le long de la paroi de la cuve, jamais directement sur le fouet.",
+            "Battez à vitesse maximum pendant environ 10 minutes jusqu&rsquo;au refroidissement complet de la meringue et l&rsquo;obtention d&rsquo;un bec d&rsquo;oiseau.",
+            "Mettez la meringue dans une poche à douille pour l&rsquo;utiliser sur vos tartes."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8571",
+        "title": "Pâte sablée artisanale",
+        "description": "Une délicieuse recette de pâte sablée traditionnelle réalisée avec de la farine, du sucre glace, de la poudre d&rsquo;amandes et du beurre bien froid, parfaite pour toutes vos tartes.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8571.webp&v=1798322788000",
+        "category": "glaces",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7639407006314417441\" data-video-id=\"7639407006314417441\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7639407006314417441\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             800 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             360 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             120 g de poudre d&rsquo;amandes blanches"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             400 g de beurre froid"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             3 œufs"
+            }
+        ],
+        "steps": [
+            "Mélangez la farine, le sucre glace et la poudre d&rsquo;amandes dans un récipient.",
+            "Ajoutez le beurre froid directement sorti du réfrigérateur et sablez le tout jusqu&rsquo;à obtenir une texture semblable à du sable.",
+            "Incorporez les œufs et mélangez juste ce qu&rsquo;il faut pour amalgamer la pâte.",
+            "Filmez la pâte et placez-la au réfrigérateur pour qu&rsquo;elle durcisse (vous pouvez aussi la couper en quatre portions et la congeler).",
+            "Étalez la pâte bien froide sur une épaisseur d&rsquo;environ 3 mm pour éviter qu&rsquo;elle ne casse.",
+            "Enfournez à 160 °C pendant 15 à 20 minutes."
+        ],
+        "tags": [
+            "France",
+            "Glaces",
+            "Pas cher",
+            "pâtisserie",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8573",
+        "title": "Dacquoise à la noisette",
+        "description": "Un biscuit dacquoise léger et aérien à la noisette, idéal pour la pâtisserie et la réalisation de bûches de Noël.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8573.webp&v=1798322776000",
+        "category": "glaces",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7308452625345744160\" data-video-id=\"7308452625345744160\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7308452625345744160\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             100g de blancs d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             30g de sucre semoule"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             70g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             70g de poudre de noisettes"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             30g de farine"
+            }
+        ],
+        "steps": [
+            "Monter les blancs d&rsquo;œufs en neige en les serrant progressivement avec le sucre semoule.",
+            "Tamiser ensemble le sucre glace, la poudre de noisettes et la farine.",
+            "Incorporer délicatement les poudres aux blancs en neige à l&rsquo;aide d&rsquo;une maryse.",
+            "Dresser la préparation et cuire selon les besoins de votre recette."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Glaces",
+            "Noël",
+            "Pas cher",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8575",
+        "title": "Crème mousseline pralinée",
+        "description": "Apprenez à réaliser la crème mousseline pralinée emblématique du Paris-Brest, une crème ultra gourmande, onctueuse et brillante.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8575.webp&v=1798322765000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7663897385927527712\" data-video-id=\"7663897385927527712\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7663897385927527712\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             400 g de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             70 g de crème liquide"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             95 g de jaunes d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             40 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             65 g de fécule de maïs"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             5 g de gélatine"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             170 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             250 g de praliné"
+            }
+        ],
+        "steps": [
+            "Faites chauffer le lait et la crème.",
+            "Pendant ce temps, blanchissez les jaunes d&rsquo;œufs avec le sucre et la fécule de maïs jusqu&rsquo;à obtenir une texture homogène.",
+            "Versez le mélange de crème et de lait chaud sur les œufs, puis reversez le tout dans la casserole.",
+            "Portez à ébullition pendant 1 à 2 minutes tout en mélangeant bien pour ne pas faire brûler le fond, afin d&rsquo;obtenir une crème pâtissière bien lissée et brillante.",
+            "Ajoutez le beurre coupé en petits dés et la gélatine, puis mélangez bien.",
+            "Incorporez une belle dose de praliné et mélangez à nouveau.",
+            "Placez la crème au réfrigérateur pendant toute une nuit.",
+            "Le lendemain, fouettez la préparation pour obtenir une crème mousseline légère et aérienne."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8577",
+        "title": "Crème d&rsquo;amande à la pistache",
+        "description": "Une délicieuse crème d&rsquo;amande à la pistache, idéale pour garnir le fond d&rsquo;une tarte aux cerises et à la pistache.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8577.webp&v=1798322754000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7387706371971599649\" data-video-id=\"7387706371971599649\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7387706371971599649\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧈\n             14 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             9 g de sucre cassonade"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             16 g de poudre d&rsquo;amande"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             15 g d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             4 g de pâte de pistache"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Poudre de pistache"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             Pistaches concassées"
+            }
+        ],
+        "steps": [
+            "Commencez par mélanger le beurre avec le sucre cassonade.",
+            "Une fois le mélange homogène, incorporez la moitié des poudres, puis tous les œufs.",
+            "Ajoutez ensuite le reste des poudres ainsi que la pâte de pistache et les pistaches concassées.",
+            "Transvasez la crème d&rsquo;amande à la pistache dans une poche à douille et conservez-la au réfrigérateur jusqu&rsquo;au montage de la tarte."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8579",
+        "title": "Pâte d&rsquo;amande maison",
+        "description": "Apprenez à réaliser facilement et rapidement votre propre pâte d&rsquo;amande maison en seulement 5 minutes avec trois ingrédients : de la poudre d&rsquo;amande, du sucre glace et du blanc d&rsquo;œuf.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8579.webp&v=1798322742000",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7457238248713325826\" data-video-id=\"7457238248713325826\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7457238248713325826\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             150 g de poudre d&rsquo;amande"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             120 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             30 g de blanc d&rsquo;œuf"
+            }
+        ],
+        "steps": [
+            "Préchauffez votre four à 150 °C et faites torréfier la poudre d&rsquo;amande pendant 10 minutes.",
+            "Laissez refroidir, puis tamisez la poudre d&rsquo;amande avec le sucre glace.",
+            "Ajoutez le blanc d&rsquo;œuf et mélangez à l&rsquo;aide d&rsquo;une maryse ou directement à la main.",
+            "Formez une boule, puis un cylindre, et emballez-le dans du film étirable au contact pour le conserver au frais."
+        ],
+        "tags": [
+            "France",
+            "Healthy",
+            "Pas cher",
+            "pâtisserie",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8581",
+        "title": "Chantilly maison au mascarpone et à la vanille",
+        "description": "Une chantilly maison ultra onctueuse et bien ferme, réalisée en quelques minutes avec de la crème entière, du mascarpone et de la vraie vanille.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8581.webp&v=1798322732000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7509164903500991766\" data-video-id=\"7509164903500991766\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7509164903500991766\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             1 L de crème entière liquide (au minimum 30 % de matière grasse)"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             500 g de mascarpone"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             100 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             2 gousses de vanille"
+            }
+        ],
+        "steps": [
+            "Fendez les gousses de vanille en deux et grattez les graines à l&rsquo;aide du dos d&rsquo;un couteau (conservez les gousses vides pour préparer du sucre vanillé maison).",
+            "Dans un grand saladier ou la cuve du robot, versez la crème liquide bien froide.",
+            "Ajoutez le mascarpone, les graines de vanille et le sucre.",
+            "Montez la crème au batteur électrique pendant 2 à 3 minutes, jusqu&rsquo;à obtenir une chantilly bien ferme et crémeuse."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie",
+            "Sans Gluten",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8583",
+        "title": "Crème au beurre à la meringue italienne",
+        "description": "Une recette traditionnelle et emblématique de la pâtisserie française, parfaite pour garnir des cupcakes ou monter des entremets.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8583.webp&v=1798322720000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7298748280568171809\" data-video-id=\"7298748280568171809\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7298748280568171809\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "💧\n             80 g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             250 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             100 g de blancs d&rsquo;œufs (soit 3 blancs)"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             300 g de beurre"
+            }
+        ],
+        "steps": [
+            "Dans une casserole, versez l&rsquo;eau et le sucre semoule, puis faites chauffer le tout pour préparer un sirop à meringue italienne.",
+            "Dans le bol d&rsquo;un batteur mélangeur équipé d&rsquo;un fouet, commencez à monter les blancs d&rsquo;œufs à première vitesse.",
+            "Pesez le beurre et coupez-le en petits cubes.",
+            "Surveillez la température du sirop avec un thermomètre : lorsqu&rsquo;il atteint 115 °C, augmentez la vitesse des blancs d&rsquo;œufs pour qu&rsquo;ils soient bien montés en parallèle.",
+            "Lorsque le sirop atteint 123 °C, versez-le délicatement sur les blancs d&rsquo;œufs en vitesse moyenne pour éviter les projections.",
+            "Une fois tout le sucre versé, mettez le batteur à pleine vitesse pour éviter de cuire les œufs en omelette.",
+            "Laissez redescendre la température du mélange autour de 35 °C (tiède), puis incorporez le beurre en morceaux tout en mélangeant à vitesse moyenne.",
+            "Si la texture est un peu granuleuse parce que le beurre est trop froid, passez un coup de chalumeau ou utilisez un bain-marie pour obtenir une crème bien lisse et onctueuse.",
+            "Assaisonnez la crème selon vos envies avec du café, du chocolat, du Grand Marnier ou de la vanille."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8585",
+        "title": "Crème Chiboust d&rsquo;Auguste Chiboust",
+        "description": "Découvrez la authentique crème Chiboust, inventée en 1840 par le pâtissier Auguste Julien Chiboust pour garnir le célèbre Saint-Honoré. Une crème pâtissière aérienne et vanillée, allégée avec des blancs en neige.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8585.webp&v=1798322708000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7623043859664342295\" data-video-id=\"7623043859664342295\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7623043859664342295\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             30 cl de lait entier"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             10 cl de crème fleurette"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             2 gousses de vanille"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             50 g de sucre blond de canne (pour la crème)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             75 g de sucre blond de canne (pour les blancs en neige)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             5 œufs (blancs d&rsquo;un côté)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 jaune d&rsquo;œuf (soit 6 jaunes au total)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             50 g de fécule de maïs"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             3 feuilles de gélatine"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍓\n             Fraises (pour servir)"
+            }
+        ],
+        "steps": [
+            "Trempez la gélatine dans de l&rsquo;eau glacée.",
+            "Chauffez le lait et la crème dans une casserole avec les gousses de vanille grattées.",
+            "Séparez les blancs des jaunes d&rsquo;œufs.",
+            "Montez les blancs en neige avec 75 g de sucre jusqu&rsquo;à obtenir un bec d&rsquo;oiseau.",
+            "Fouettez les jaunes d&rsquo;œufs avec 50 g de sucre pendant 5 minutes, puis ajoutez la fécule de maïs.",
+            "Versez le lait chaud à la vanille sur les jaunes d&rsquo;œufs après avoir retiré les gousses, mélangez bien, puis remettez le tout sur feu moyen jusqu&rsquo;à épaississement.",
+            "Essorez la gélatine, ajoutez-la à la crème chaude et mélangez.",
+            "Incorporez délicatement la moitié des blancs en neige à la crème chaude, puis ajoutez le reste à la spatule.",
+            "Versez l&rsquo;ensemble dans un saladier, filmez au contact et laissez refroidir au frais pendant deux heures.",
+            "Servez bien frais avec des fraises ou d&rsquo;autres fruits de saison."
+        ],
+        "tags": [
+            "France",
+            "Healthy",
+            "pâtisserie",
+            "Voilà l'été"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8587",
+        "title": "Gâteau de Savoie",
+        "description": "Un délicieux gâteau de Savoie traditionnel, aérien et léger, préparé avec des blancs en neige et un mélange de farine et de fécule.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8587.webp&v=1798322698000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7696555175355485472\" data-video-id=\"7696555175355485472\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7696555175355485472\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             16 jaunes d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             400 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             16 blancs d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             200 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             160 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             260 g de fécule"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             Beurre (pour le moule)"
+            }
+        ],
+        "steps": [
+            "Montez les jaunes d&rsquo;œufs avec le sucre, puis réservez-les dans un autre saladier.",
+            "Montez les blancs d&rsquo;œufs avec le sucre en neige ferme.",
+            "Incorporez la farine et la fécule dans les jaunes montés.",
+            "Ajoutez délicatement les blancs montés en neige au mélange précédent.",
+            "Beurrez un moule et versez-y la préparation.",
+            "Enfournez à 150 °C pendant environ 30 minutes."
+        ],
+        "tags": [
+            "France",
+            "Pas cher",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8589",
+        "title": "Savarin aux fruits rouges",
+        "description": "Un délicieux savarin aérien imbibé de sirop au rhum et garni de fruits rouges frais.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8589.webp&v=1798322687000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7438261351421627680\" data-video-id=\"7438261351421627680\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7438261351421627680\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             300 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             50 g de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             7 g de levure boulangère"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             5 g de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             25 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             120 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             115 g d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             750 g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             300 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             200 g de rhum"
+            }
+        ],
+        "steps": [
+            "Préparer la pâte à savarin en mélangeant la farine, le lait, la levure boulangère, le sel, le sucre, les œufs et le beurre.",
+            "Laisser reposer et lever la pâte, puis la verser dans un moule à savarin.",
+            "Cuire au four jusqu&rsquo;à obtention d&rsquo;une brioche dorée.",
+            "Préparer le sirop en faisant chauffer l&rsquo;eau et le sucre, puis ajouter le rhum hors du feu.",
+            "Imbiber le savarin cuit dans le sirop chaud.",
+            "Garnir de fruits rouges avant de servir."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8591",
+        "title": "Meringue française classique",
+        "description": "Apprenez à réaliser des meringues françaises légères et brillantes grâce à la règle des trois tiers et une cuisson maîtrisée.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8591.webp&v=1798322676000",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7597858861806079254\" data-video-id=\"7597858861806079254\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7597858861806079254\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             1 tiers de blanc d'œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 tiers de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 tiers de sucre glace"
+            }
+        ],
+        "steps": [
+            "Montez les blancs d'œufs avec le sucre jusqu&rsquo;à l&rsquo;obtention de blancs bien fermes et brillants.",
+            "Incorporez délicatement le sucre glace préalablement tamisé à l&rsquo;aide d&rsquo;une maryse pour ne pas faire retomber la meringue.",
+            "Enfournez à 100°C pendant une heure (ou une heure et demie pour un résultat croustillant à cœur).",
+            "Conservez les meringues dans une boîte hermétique pour les protéger de l&rsquo;humidité."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie",
+            "Sans Gluten"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8593",
+        "title": "Meringue suisse",
+        "description": "Une meringue suisse inratable et brillante, chauffée au bain-marie ou directement dans la cuve du robot pour un résultat parfait avec des pics en bec d&rsquo;oiseau.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8593.webp&v=1798322664000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711048624993537313\" data-video-id=\"7711048624993537313\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711048624993537313\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             200 g de blancs d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             400 g de sucre"
+            }
+        ],
+        "steps": [
+            "Versez les blancs d&rsquo;œufs dans la cuve du pétrin et commencez à battre à vitesse modérée.",
+            "Ajoutez le sucre par-dessus les blancs.",
+            "Faites chauffer la cuve (au bain-marie ou directement si adaptée) tout en mélangeant, jusqu&rsquo;à ce que le mélange atteigne environ 45°C et que le sucre soit totalement fondu.",
+            "Montez la meringue à pleine vitesse jusqu&rsquo;à l&rsquo;obtention d&rsquo;un bel aspect de bec d&rsquo;oiseau.",
+            "Garnissez une poche à douille avec la meringue et pochez selon vos envies.",
+            "Enfournez à 100°C pendant une à deux heures selon la texture souhaitée."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8535",
         "title": "Génoise super moelleuse pour gâteaux garnis",
@@ -1190,798 +2456,6 @@ export const mockRecipes: Recipe[] = [
         "tags": [
             "Healthy",
             "Poissons et crustacés"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8593",
-        "title": "Meringue suisse",
-        "description": "Une meringue suisse inratable et brillante, chauffée au bain-marie ou directement dans la cuve du robot pour un résultat parfait avec des pics en bec d&rsquo;oiseau.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711048624993537313\" data-video-id=\"7711048624993537313\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711048624993537313\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥚\n             200 g de blancs d&rsquo;œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             400 g de sucre"
-            }
-        ],
-        "steps": [
-            "Versez les blancs d&rsquo;œufs dans la cuve du pétrin et commencez à battre à vitesse modérée.",
-            "Ajoutez le sucre par-dessus les blancs.",
-            "Faites chauffer la cuve (au bain-marie ou directement si adaptée) tout en mélangeant, jusqu&rsquo;à ce que le mélange atteigne environ 45°C et que le sucre soit totalement fondu.",
-            "Montez la meringue à pleine vitesse jusqu&rsquo;à l&rsquo;obtention d&rsquo;un bel aspect de bec d&rsquo;oiseau.",
-            "Garnissez une poche à douille avec la meringue et pochez selon vos envies.",
-            "Enfournez à 100°C pendant une à deux heures selon la texture souhaitée."
-        ],
-        "tags": [
-            "France",
-            "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8591",
-        "title": "Meringue française classique",
-        "description": "Apprenez à réaliser des meringues françaises légères et brillantes grâce à la règle des trois tiers et une cuisson maîtrisée.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "patisserie",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7597858861806079254\" data-video-id=\"7597858861806079254\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7597858861806079254\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥚\n             1 tiers de blanc d'œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             1 tiers de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             1 tiers de sucre glace"
-            }
-        ],
-        "steps": [
-            "Montez les blancs d'œufs avec le sucre jusqu&rsquo;à l&rsquo;obtention de blancs bien fermes et brillants.",
-            "Incorporez délicatement le sucre glace préalablement tamisé à l&rsquo;aide d&rsquo;une maryse pour ne pas faire retomber la meringue.",
-            "Enfournez à 100°C pendant une heure (ou une heure et demie pour un résultat croustillant à cœur).",
-            "Conservez les meringues dans une boîte hermétique pour les protéger de l&rsquo;humidité."
-        ],
-        "tags": [
-            "France",
-            "pâtisserie",
-            "Sans Gluten"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8589",
-        "title": "Savarin aux fruits rouges",
-        "description": "Un délicieux savarin aérien imbibé de sirop au rhum et garni de fruits rouges frais.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7438261351421627680\" data-video-id=\"7438261351421627680\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7438261351421627680\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🌾\n             300 g de farine"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             50 g de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             7 g de levure boulangère"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             5 g de sel"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             25 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             120 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             115 g d&rsquo;œuf"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             750 g d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             300 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             200 g de rhum"
-            }
-        ],
-        "steps": [
-            "Préparer la pâte à savarin en mélangeant la farine, le lait, la levure boulangère, le sel, le sucre, les œufs et le beurre.",
-            "Laisser reposer et lever la pâte, puis la verser dans un moule à savarin.",
-            "Cuire au four jusqu&rsquo;à obtention d&rsquo;une brioche dorée.",
-            "Préparer le sirop en faisant chauffer l&rsquo;eau et le sucre, puis ajouter le rhum hors du feu.",
-            "Imbiber le savarin cuit dans le sirop chaud.",
-            "Garnir de fruits rouges avant de servir."
-        ],
-        "tags": [
-            "France",
-            "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8587",
-        "title": "Gâteau de Savoie",
-        "description": "Un délicieux gâteau de Savoie traditionnel, aérien et léger, préparé avec des blancs en neige et un mélange de farine et de fécule.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7696555175355485472\" data-video-id=\"7696555175355485472\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7696555175355485472\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥚\n             16 jaunes d&rsquo;œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             400 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             16 blancs d&rsquo;œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             200 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🌾\n             160 g de farine"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             260 g de fécule"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             Beurre (pour le moule)"
-            }
-        ],
-        "steps": [
-            "Montez les jaunes d&rsquo;œufs avec le sucre, puis réservez-les dans un autre saladier.",
-            "Montez les blancs d&rsquo;œufs avec le sucre en neige ferme.",
-            "Incorporez la farine et la fécule dans les jaunes montés.",
-            "Ajoutez délicatement les blancs montés en neige au mélange précédent.",
-            "Beurrez un moule et versez-y la préparation.",
-            "Enfournez à 150 °C pendant environ 30 minutes."
-        ],
-        "tags": [
-            "France",
-            "Pas cher",
-            "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8585",
-        "title": "Crème Chiboust d&rsquo;Auguste Chiboust",
-        "description": "Découvrez la authentique crème Chiboust, inventée en 1840 par le pâtissier Auguste Julien Chiboust pour garnir le célèbre Saint-Honoré. Une crème pâtissière aérienne et vanillée, allégée avec des blancs en neige.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7623043859664342295\" data-video-id=\"7623043859664342295\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7623043859664342295\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥛\n             30 cl de lait entier"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             10 cl de crème fleurette"
-            },
-            {
-                "quantity": "",
-                "name": "🍦\n             2 gousses de vanille"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             50 g de sucre blond de canne (pour la crème)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             75 g de sucre blond de canne (pour les blancs en neige)"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             5 œufs (blancs d&rsquo;un côté)"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             1 jaune d&rsquo;œuf (soit 6 jaunes au total)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             50 g de fécule de maïs"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             3 feuilles de gélatine"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 pincée de sel"
-            },
-            {
-                "quantity": "",
-                "name": "🍓\n             Fraises (pour servir)"
-            }
-        ],
-        "steps": [
-            "Trempez la gélatine dans de l&rsquo;eau glacée.",
-            "Chauffez le lait et la crème dans une casserole avec les gousses de vanille grattées.",
-            "Séparez les blancs des jaunes d&rsquo;œufs.",
-            "Montez les blancs en neige avec 75 g de sucre jusqu&rsquo;à obtenir un bec d&rsquo;oiseau.",
-            "Fouettez les jaunes d&rsquo;œufs avec 50 g de sucre pendant 5 minutes, puis ajoutez la fécule de maïs.",
-            "Versez le lait chaud à la vanille sur les jaunes d&rsquo;œufs après avoir retiré les gousses, mélangez bien, puis remettez le tout sur feu moyen jusqu&rsquo;à épaississement.",
-            "Essorez la gélatine, ajoutez-la à la crème chaude et mélangez.",
-            "Incorporez délicatement la moitié des blancs en neige à la crème chaude, puis ajoutez le reste à la spatule.",
-            "Versez l&rsquo;ensemble dans un saladier, filmez au contact et laissez refroidir au frais pendant deux heures.",
-            "Servez bien frais avec des fraises ou d&rsquo;autres fruits de saison."
-        ],
-        "tags": [
-            "France",
-            "Healthy",
-            "pâtisserie",
-            "Voilà l'été"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8583",
-        "title": "Crème au beurre à la meringue italienne",
-        "description": "Une recette traditionnelle et emblématique de la pâtisserie française, parfaite pour garnir des cupcakes ou monter des entremets.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7298748280568171809\" data-video-id=\"7298748280568171809\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7298748280568171809\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "💧\n             80 g d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             250 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             100 g de blancs d&rsquo;œufs (soit 3 blancs)"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             300 g de beurre"
-            }
-        ],
-        "steps": [
-            "Dans une casserole, versez l&rsquo;eau et le sucre semoule, puis faites chauffer le tout pour préparer un sirop à meringue italienne.",
-            "Dans le bol d&rsquo;un batteur mélangeur équipé d&rsquo;un fouet, commencez à monter les blancs d&rsquo;œufs à première vitesse.",
-            "Pesez le beurre et coupez-le en petits cubes.",
-            "Surveillez la température du sirop avec un thermomètre : lorsqu&rsquo;il atteint 115 °C, augmentez la vitesse des blancs d&rsquo;œufs pour qu&rsquo;ils soient bien montés en parallèle.",
-            "Lorsque le sirop atteint 123 °C, versez-le délicatement sur les blancs d&rsquo;œufs en vitesse moyenne pour éviter les projections.",
-            "Une fois tout le sucre versé, mettez le batteur à pleine vitesse pour éviter de cuire les œufs en omelette.",
-            "Laissez redescendre la température du mélange autour de 35 °C (tiède), puis incorporez le beurre en morceaux tout en mélangeant à vitesse moyenne.",
-            "Si la texture est un peu granuleuse parce que le beurre est trop froid, passez un coup de chalumeau ou utilisez un bain-marie pour obtenir une crème bien lisse et onctueuse.",
-            "Assaisonnez la crème selon vos envies avec du café, du chocolat, du Grand Marnier ou de la vanille."
-        ],
-        "tags": [
-            "France",
-            "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8581",
-        "title": "Chantilly maison au mascarpone et à la vanille",
-        "description": "Une chantilly maison ultra onctueuse et bien ferme, réalisée en quelques minutes avec de la crème entière, du mascarpone et de la vraie vanille.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7509164903500991766\" data-video-id=\"7509164903500991766\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7509164903500991766\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥛\n             1 L de crème entière liquide (au minimum 30 % de matière grasse)"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             500 g de mascarpone"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             100 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🍦\n             2 gousses de vanille"
-            }
-        ],
-        "steps": [
-            "Fendez les gousses de vanille en deux et grattez les graines à l&rsquo;aide du dos d&rsquo;un couteau (conservez les gousses vides pour préparer du sucre vanillé maison).",
-            "Dans un grand saladier ou la cuve du robot, versez la crème liquide bien froide.",
-            "Ajoutez le mascarpone, les graines de vanille et le sucre.",
-            "Montez la crème au batteur électrique pendant 2 à 3 minutes, jusqu&rsquo;à obtenir une chantilly bien ferme et crémeuse."
-        ],
-        "tags": [
-            "France",
-            "pâtisserie",
-            "Sans Gluten",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8579",
-        "title": "Pâte d&rsquo;amande maison",
-        "description": "Apprenez à réaliser facilement et rapidement votre propre pâte d&rsquo;amande maison en seulement 5 minutes avec trois ingrédients : de la poudre d&rsquo;amande, du sucre glace et du blanc d&rsquo;œuf.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "patisserie",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7457238248713325826\" data-video-id=\"7457238248713325826\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7457238248713325826\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             150 g de poudre d&rsquo;amande"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             120 g de sucre glace"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             30 g de blanc d&rsquo;œuf"
-            }
-        ],
-        "steps": [
-            "Préchauffez votre four à 150 °C et faites torréfier la poudre d&rsquo;amande pendant 10 minutes.",
-            "Laissez refroidir, puis tamisez la poudre d&rsquo;amande avec le sucre glace.",
-            "Ajoutez le blanc d&rsquo;œuf et mélangez à l&rsquo;aide d&rsquo;une maryse ou directement à la main.",
-            "Formez une boule, puis un cylindre, et emballez-le dans du film étirable au contact pour le conserver au frais."
-        ],
-        "tags": [
-            "France",
-            "Healthy",
-            "Pas cher",
-            "pâtisserie",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8577",
-        "title": "Crème d&rsquo;amande à la pistache",
-        "description": "Une délicieuse crème d&rsquo;amande à la pistache, idéale pour garnir le fond d&rsquo;une tarte aux cerises et à la pistache.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7387706371971599649\" data-video-id=\"7387706371971599649\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7387706371971599649\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🧈\n             14 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             9 g de sucre cassonade"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             16 g de poudre d&rsquo;amande"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             15 g d&rsquo;œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 pincée de sel"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             4 g de pâte de pistache"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Poudre de pistache"
-            },
-            {
-                "quantity": "",
-                "name": "🥜\n             Pistaches concassées"
-            }
-        ],
-        "steps": [
-            "Commencez par mélanger le beurre avec le sucre cassonade.",
-            "Une fois le mélange homogène, incorporez la moitié des poudres, puis tous les œufs.",
-            "Ajoutez ensuite le reste des poudres ainsi que la pâte de pistache et les pistaches concassées.",
-            "Transvasez la crème d&rsquo;amande à la pistache dans une poche à douille et conservez-la au réfrigérateur jusqu&rsquo;au montage de la tarte."
-        ],
-        "tags": [
-            "France",
-            "pâtisserie",
-            "tarte"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8575",
-        "title": "Crème mousseline pralinée",
-        "description": "Apprenez à réaliser la crème mousseline pralinée emblématique du Paris-Brest, une crème ultra gourmande, onctueuse et brillante.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7663897385927527712\" data-video-id=\"7663897385927527712\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7663897385927527712\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥛\n             400 g de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             70 g de crème liquide"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             95 g de jaunes d&rsquo;œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             40 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             65 g de fécule de maïs"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             5 g de gélatine"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             170 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             250 g de praliné"
-            }
-        ],
-        "steps": [
-            "Faites chauffer le lait et la crème.",
-            "Pendant ce temps, blanchissez les jaunes d&rsquo;œufs avec le sucre et la fécule de maïs jusqu&rsquo;à obtenir une texture homogène.",
-            "Versez le mélange de crème et de lait chaud sur les œufs, puis reversez le tout dans la casserole.",
-            "Portez à ébullition pendant 1 à 2 minutes tout en mélangeant bien pour ne pas faire brûler le fond, afin d&rsquo;obtenir une crème pâtissière bien lissée et brillante.",
-            "Ajoutez le beurre coupé en petits dés et la gélatine, puis mélangez bien.",
-            "Incorporez une belle dose de praliné et mélangez à nouveau.",
-            "Placez la crème au réfrigérateur pendant toute une nuit.",
-            "Le lendemain, fouettez la préparation pour obtenir une crème mousseline légère et aérienne."
-        ],
-        "tags": [
-            "France",
-            "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8573",
-        "title": "Dacquoise à la noisette",
-        "description": "Un biscuit dacquoise léger et aérien à la noisette, idéal pour la pâtisserie et la réalisation de bûches de Noël.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "glaces",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7308452625345744160\" data-video-id=\"7308452625345744160\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7308452625345744160\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥚\n             100g de blancs d&rsquo;œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             30g de sucre semoule"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             70g de sucre glace"
-            },
-            {
-                "quantity": "",
-                "name": "🥜\n             70g de poudre de noisettes"
-            },
-            {
-                "quantity": "",
-                "name": "🌾\n             30g de farine"
-            }
-        ],
-        "steps": [
-            "Monter les blancs d&rsquo;œufs en neige en les serrant progressivement avec le sucre semoule.",
-            "Tamiser ensemble le sucre glace, la poudre de noisettes et la farine.",
-            "Incorporer délicatement les poudres aux blancs en neige à l&rsquo;aide d&rsquo;une maryse.",
-            "Dresser la préparation et cuire selon les besoins de votre recette."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "France",
-            "Glaces",
-            "Noël",
-            "Pas cher",
-            "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8571",
-        "title": "Pâte sablée artisanale",
-        "description": "Une délicieuse recette de pâte sablée traditionnelle réalisée avec de la farine, du sucre glace, de la poudre d&rsquo;amandes et du beurre bien froid, parfaite pour toutes vos tartes.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "glaces",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7639407006314417441\" data-video-id=\"7639407006314417441\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7639407006314417441\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🌾\n             800 g de farine"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             360 g de sucre glace"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             120 g de poudre d&rsquo;amandes blanches"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             400 g de beurre froid"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             3 œufs"
-            }
-        ],
-        "steps": [
-            "Mélangez la farine, le sucre glace et la poudre d&rsquo;amandes dans un récipient.",
-            "Ajoutez le beurre froid directement sorti du réfrigérateur et sablez le tout jusqu&rsquo;à obtenir une texture semblable à du sable.",
-            "Incorporez les œufs et mélangez juste ce qu&rsquo;il faut pour amalgamer la pâte.",
-            "Filmez la pâte et placez-la au réfrigérateur pour qu&rsquo;elle durcisse (vous pouvez aussi la couper en quatre portions et la congeler).",
-            "Étalez la pâte bien froide sur une épaisseur d&rsquo;environ 3 mm pour éviter qu&rsquo;elle ne casse.",
-            "Enfournez à 160 °C pendant 15 à 20 minutes."
-        ],
-        "tags": [
-            "France",
-            "Glaces",
-            "Pas cher",
-            "pâtisserie",
-            "tarte"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8569",
-        "title": "Meringue italienne parfaite",
-        "description": "Apprenez à réaliser une meringue italienne parfaite avec un sirop de sucre cuit au bon moment, idéale pour garnir vos tartes au citron et autres desserts.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7251996026607914267\" data-video-id=\"7251996026607914267\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7251996026607914267\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍯\n             250 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             80 g d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             100 g de blancs d&rsquo;œufs"
-            }
-        ],
-        "steps": [
-            "Versez 100 g de blancs d&rsquo;œufs dans la cuve d&rsquo;un batteur et laissez-les de côté.",
-            "Dans une casserole, versez 80 g d&rsquo;eau et 250 g de sucre, puis portez à ébullition en surveillant la température avec un thermomètre.",
-            "Lorsque le mélange atteint 114°C, commencez à monter vos blancs d&rsquo;œufs à vitesse maximum.",
-            "Dès que le sirop atteint 121°C, versez-le en filet le long de la paroi de la cuve, jamais directement sur le fouet.",
-            "Battez à vitesse maximum pendant environ 10 minutes jusqu&rsquo;au refroidissement complet de la meringue et l&rsquo;obtention d&rsquo;un bec d&rsquo;oiseau.",
-            "Mettez la meringue dans une poche à douille pour l&rsquo;utiliser sur vos tartes."
-        ],
-        "tags": [
-            "France",
-            "pâtisserie",
-            "tarte"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8567",
-        "title": "Biscuit à la cuillère",
-        "description": "Apprenez à réaliser le biscuit à la cuillère parfait, léger et moelleux, grâce aux secrets de fabrication d&rsquo;un ancien candidat du Meilleur Pâtissier.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "patisserie",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7468014240532565270\" data-video-id=\"7468014240532565270\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7468014240532565270\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥚\n             4 œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             120 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🌾\n             120 g de farine"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             50 g de sucre glace"
-            }
-        ],
-        "steps": [
-            "Séparez les jaunes des blancs d&rsquo;œufs.",
-            "Montez les blancs en neige bien fermes.",
-            "Ajoutez le sucre en trois fois en battant bien entre chaque ajout pour obtenir une belle meringue française.",
-            "Incorporez les jaunes d&rsquo;œufs en plusieurs fois en mélangeant délicatement à la maryse pour ne pas casser la meringue.",
-            "Ajoutez la farine tamisée tout aussi délicatement.",
-            "Dressez la pâte en pochant ou en coulant sur une plaque bien beurrée ou recouverte de papier sulfurisé, puis saupoudrez généreusement de sucre glace.",
-            "Faites cuire 8 à 10 minutes à 180°C."
-        ],
-        "tags": [
-            "France",
-            "Pas cher",
-            "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8565",
-        "title": "Pâte feuilletée facile",
-        "description": "Apprenez à réaliser facilement une pâte feuilletée maison digne d&rsquo;une boulangerie grâce à cette méthode détaillée en plusieurs tours simples.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7228991282184555803\" data-video-id=\"7228991282184555803\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7228991282184555803\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🌾\n             450 g de farine"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             150 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             225 g d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             9 g de sel"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             5 g de vinaigre blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             270 g de beurre pour le tourage"
-            }
-        ],
-        "steps": [
-            "Dans le bol d&rsquo;un robot muni de la feuille, mélangez la farine et les 150 g de beurre jusqu&rsquo;à obtenir une texture sablée semblable à de la poudre d&rsquo;amande.",
-            "Pesez l&rsquo;eau, le sel et le vinaigre blanc, puis mélangez bien pour dissoudre le sel.",
-            "Versez le mélange liquide dans le bol sur le sablage et mélangez brièvement pour obtenir une pâte homogène sans trop insérer d&rsquo;élasticité.",
-            "Formez une boule de pâte, tracez une croix sur le dessus pour faciliter le refroidissement et l&rsquo;étalage, filmez au contact et placez au réfrigérateur pendant environ une heure.",
-            "Tapotez le beurre de tourage (270 g) pour lui donner une forme carrée.",
-            "Étalez la détrempe en forme de croix en laissant le centre un peu plus épais pour éviter que le beurre ne perce, déposez le beurre au centre et rabattez les bords.",
-            "Tapotez et étalez la pâte sur une épaisseur d&rsquo;environ un centimètre en fleurant légèrement si nécessaire.",
-            "Pliez la pâte en trois comme un portefeuille pour réaliser un tour simple.",
-            "Répétez l&rsquo;opération pour obtenir deux tours simples, puis placez la pâte au réfrigérateur pendant une demi-heure.",
-            "Réitérez les tours simples par séries de deux, intercalés par des temps de repos de trente minutes au frais, jusqu&rsquo;à obtenir un total de six tours.",
-            "Laissez reposer la pâte feuilletée une nuit au réfrigérateur avant de l&rsquo;utiliser pour vos préparations."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "France",
-            "pâtisserie"
         ],
         "isFeatured": false,
         "isFavorite": false,
