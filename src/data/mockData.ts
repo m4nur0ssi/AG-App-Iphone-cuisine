@@ -2,66 +2,1023 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 26/12/2026 11:58:52
- * Total: 972 recettes
+ * Dernière mise à jour: 26/12/2026 18:47:54
+ * Total: 987 recettes
  */
-export const exportSyncId = "1798286332995";
+export const exportSyncId = "1798310875012";
 export const mockRecipes: Recipe[] = [
     {
-        "id": "8563",
-        "title": "Gravelax de Saint-Jacques",
-        "description": "Découvrez une version originale et raffinée du gravelax en remplaçant le saumon par des noix de Saint-Jacques, relevées à la grenade, à l&rsquo;aneth et aux baies roses.",
-        "image": "/images/recipe-placeholder.jpg",
+        "id": "8535",
+        "title": "Génoise super moelleuse pour gâteaux garnis",
+        "description": "Apprenez à réaliser une génoise ultra-moelleuse et légère, parfaite pour la base de vos gâteaux fourrés !",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8535.webp&v=1798313148000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722251775184555284\" data-video-id=\"7722251775184555284\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722251775184555284\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             4 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             125 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             125 g de farine de blé"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             50 g de fécule de maïs"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             50 ml d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             15 g d&rsquo;émulsifiant"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             6 g de levure chimique"
+            }
+        ],
+        "steps": [
+            "Mettez tous les ingrédients dans le bol du batteur.",
+            "Battez jusqu&rsquo;à obtenir une pâte claire, volumineuse et homogène.",
+            "Versez la pâte dans un moule de 20 cm de diamètre.",
+            "Enfournez dans un four préchauffé à 180 °C pendant environ 35 à 45 minutes.",
+            "Laissez refroidir avant de démouler et de garnir."
+        ],
+        "tags": [
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8537",
+        "title": "Millefeuilles de pommes de terre à la harissa et au parmesan",
+        "description": "De délicieux petits millefeuilles de pommes de terre fondants à l&rsquo;intérieur et ultra croustillants sur les bords, relevés d&rsquo;une marinade à la harissa et au parmesan.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8537.webp&v=1798313135000",
         "category": "plats",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7721454921739980071\" data-video-id=\"7721454921739980071\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7721454921739980071\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722761995648290054\" data-video-id=\"7722761995648290054\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722761995648290054\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥜\n             10 noix de Saint-Jacques"
+                "name": "🍎\n             600 g de pommes de terre (Bintje)"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             1 grenade"
+                "name": "🍾\n             3 c. à soupe d&rsquo;huile d&rsquo;olive"
             },
             {
                 "quantity": "",
-                "name": "🌿\n             1/2 bouquet d&rsquo;aneth"
+                "name": "🥣\n             1 c. à café de harissa"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             7 à 8 baies roses"
+                "name": "🍅\n             1 c. à soupe de concentré de tomate"
             },
             {
                 "quantity": "",
-                "name": "🧂\n             170 g de gros sel"
+                "name": "🧀\n             100 g de parmesan râpé"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             120 g de sucre"
+                "name": "🧄\n             3 gousses d&rsquo;ail hachées"
             },
             {
                 "quantity": "",
-                "name": "🍾\n             Huile d&rsquo;olive"
+                "name": "🥣\n             1 c. à soupe d&rsquo;origan"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Fleur de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Thym"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             Crème épaisse d&rsquo;Isigny pour servir"
             }
         ],
         "steps": [
-            "Coupez la grenade en deux et tapez dessus pour récupérer les grains.",
-            "Mélangez les grains de grenade avec l&rsquo;aneth et les baies roses, puis écrasez le tout pour libérer les arômes.",
-            "Préparez un mélange avec le gros sel et le sucre.",
-            "Disposez les noix de Saint-Jacques dans un petit plat.",
-            "Recouvrez les Saint-Jacques avec le mélange de grenade, d&rsquo;aneth et de baies roses.",
-            "Versez le mélange de gros sel et de sucre par-dessus.",
-            "Placez au réfrigérateur pendant minimum 3 heures.",
-            "Rincez les noix de Saint-Jacques à l&rsquo;eau claire pour retirer l&rsquo;excédent de sel et épongez-les délicatement avec du papier absorbant.",
-            "Taillez les Saint-Jacques en fines lamelles et servez-les en rosace ou sur du pain grillé avec un filet d&rsquo;huile d&rsquo;olive."
+            "Préchauffez le four à 190 °C.",
+            "Mélangez l&rsquo;huile d&rsquo;olive, la harissa et le concentré de tomate dans un saladier.",
+            "Taillez finement les pommes de terre à la mandoline, puis ajoutez-les dans le saladier.",
+            "Ajoutez le mélange à la harissa, l&rsquo;origan, l&rsquo;ail haché, le parmesan, le sel et le poivre.",
+            "Mélangez bien avec les mains pour enrober toutes les lamelles de pommes de terre.",
+            "Empilez les lamelles dans des moules à muffins préalablement huilés jusqu&rsquo;à hauteur des empreintes.",
+            "Terminez par un peu de fleur de sel et de thym.",
+            "Enfournez pour environ 45 minutes, jusqu&rsquo;à ce que les pommes de terre soient fondantes à cœur, bien dorées et croustillantes sur les bords.",
+            "Servez avec une belle cuillerée de crème épaisse d&rsquo;Isigny."
+        ],
+        "tags": [
+            "Accompagnements",
+            "C'est l'hiver",
+            "épicé",
+            "Gratins",
+            "Noël",
+            "Pas cher",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8539",
+        "title": "Crème au beurre russe pour layer cakes",
+        "description": "Une crème au beurre russe onctueuse et parfaite pour lisser tous vos layer cakes et gâteaux d&rsquo;anniversaire.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8539.webp&v=1798313126000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722924263065308455\" data-video-id=\"7722924263065308455\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722924263065308455\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧈\n             500 g de beurre mou (82% de matière grasse)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             305 g de lait concentré sucré (1 pot)"
+            }
+        ],
+        "steps": [
+            "Mettez le beurre bien ramolli dans la cuve du batteur et battez pendant 5 minutes.",
+            "Raclez les bords de la cuve, puis remettez à battre pendant 10 minutes.",
+            "Raclez à nouveau les bords et battez encore pendant 10 minutes pour bien faire blanchir l&rsquo;appareil.",
+            "Ajoutez le lait concentré sucré et incorporez-le délicatement à l&rsquo;aide d&rsquo;une maryse.",
+            "Remettez le tout au batteur pendant 10 grosses minutes.",
+            "Raclez les bords une dernière fois et battez à vitesse moyenne pendant 5 minutes afin d&rsquo;éliminer toutes les bulles d&rsquo;air."
+        ],
+        "tags": [
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8541",
+        "title": "Magret de canard sauce au miel",
+        "description": "Un délicieux magret de canard cuit à la perfection avec une peau bien croustillante, nappé d&rsquo;une sauce sucrée-salée au miel, au vinaigre balsamique et à la sauce soja.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8541.webp&v=1798313115000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7720210144021204257\" data-video-id=\"7720210144021204257\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7720210144021204257\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             1 magret de canard"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 gousse d'ail"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 cuillère à soupe de vinaigre balsamique"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             2 cuillères à soupe de sauce soja"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 cuillère à soupe de miel"
+            }
+        ],
+        "steps": [
+            "Parez le magret de canard en retirant l&rsquo;excédent de gras.",
+            "Quadrillez le gras du magret à l&rsquo;aide d&rsquo;un couteau en faisant attention de ne pas toucher la chair.",
+            "Salez les deux faces du magret.",
+            "Déposez le magret côté peau dans une poêle avec un départ à froid afin de faire fondre progressivement le gras et d&rsquo;obtenir une peau bien croustillante.",
+            "Préparez la sauce en mélangeant dans un petit récipient la gousse d&rsquo;ail écrasée, le vinaigre balsamique, la sauce soja et le miel.",
+            "Au bout de 6 minutes, retournez le magret et faites-le colorer 1 à 2 minutes côté chair tout en l&rsquo;arrosant avec le gras de cuisson.",
+            "Faites rapidement griller les côtés du magret avant de le réserver quelques instants.",
+            "Retirez l&rsquo;excédent de gras de la poêle, versez la sauce pour récupérer les sucs de cuisson et laissez légèrement réduire.",
+            "Coupez le feu puis arrosez le magret avec la sauce pour obtenir un beau glaçage."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Noël"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8543",
+        "title": "Souris d'agneau confites à la chermoula et gratin dauphinois",
+        "description": "Des souris d'agneau ultra fondantes marinées à la chermoula et cuites lentement en papillote, accompagnées d&rsquo;un gratin dauphinois crémeux et d&rsquo;un jus corsé.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8543.webp&v=1798313105000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7719573355648568615\" data-video-id=\"7719573355648568615\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7719573355648568615\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             4 souris d'agneau"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             4 gousses d'ail (pour la marinade)"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             2 gousses d'ail (pour le gratin)"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             ½ bouquet de coriandre"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             ½ bouquet de persil"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Jus d'un citron"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 c. à soupe de paprika"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 c. à soupe de cumin"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 c. à café de piment"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             5 c. à soupe d'huile d'olive"
+            },
+            {
+                "quantity": "",
+                "name": "🍎\n             1 kg de pommes de terre"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             40 cl de lait entier"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             40 cl de crème liquide entière"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             30 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Noix de muscade"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            }
+        ],
+        "steps": [
+            "Épongez les souris d'agneau avec du papier absorbant, salez-les, puis saisissez-les à feu vif sur toutes les faces dans une sauteuse ou une poêle.",
+            "Préparez la chermoula : mixez les 4 gousses d'ail avec la coriandre, le persil, le jus de citron, le paprika, le cumin, le piment, l'huile d'olive, du sel et du poivre.",
+            "Massez généreusement chaque souris d'agneau avec cette marinade.",
+            "Enveloppez chaque souris individuellement dans une feuille de papier cuisson, puis fermez hermétiquement avec du papier aluminium pour former des papillotes bien étanches.",
+            "Enfournez les papillotes à 150 °C pendant 3 heures.",
+            "Pendant ce temps, épluchez et taillez les pommes de terre en fines rondelles.",
+            "Dans une casserole, faites précuire les rondelles de pommes de terre avec le lait entier, la crème liquide, une pincée de noix de muscade, du sel et du poivre.",
+            "Frottez un plat à gratin avec une gousse d'ail coupée en deux, puis beurrez-le.",
+            "Versez la préparation aux pommes de terre dans le plat (le liquide doit arriver à hauteur) et enfournez à 160 °C pendant 1 heure.",
+            "À la sortie du four, ouvrez délicatement les papillotes et récupérez le jus de cuisson dans une casserole. Faites-le réduire à feu moyen pour obtenir une sauce bien concentrée.",
+            "Passez éventuellement les souris d'agneau quelques minutes sous le gril du four pour les faire dorer.",
+            "Dressez les souris d'agneau confites nappées de leur jus réduit, accompagnées d&rsquo;une portion de gratin dauphinois."
+        ],
+        "tags": [
+            "Afrique",
+            "C'est l'hiver",
+            "épicé",
+            "Gratins",
+            "Noël",
+            "Pâques",
+            "Sans Gluten"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8545",
+        "title": "Accras de crevettes",
+        "description": "De délicieux accras de crevettes croustillants et parfumés, parfaits pour l&rsquo;apéritif, accompagnés d&rsquo;une sauce créole.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8545.webp&v=1798313094000",
+        "category": "aperitifs",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722473654260485415\" data-video-id=\"7722473654260485415\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722473654260485415\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🦐\n             300 g de crevettes décortiquées"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             300 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 sachet de levure chimique"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             35 cl d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 cuillère à café de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1/2 cuillère à café de poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 cuillère à café d&rsquo;ail semoule"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 piment bondamanjack"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             1 cuillère à café de thym"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 à 2 branches de cive"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             4 branches de persil"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Le jus d&rsquo;1/2 citron vert"
+            }
+        ],
+        "steps": [
+            "Préparez les crevettes en retirant le boyau sur le dos avec la lame d&rsquo;un couteau, puis hachez-les grossièrement en petits morceaux.",
+            "Dans un récipient, versez la farine et ajoutez la levure chimique.",
+            "Incorporez l&rsquo;eau progressivement tout en mélangeant pour obtenir une texture un peu plus épaisse qu&rsquo;une pâte à pancake.",
+            "Ajoutez la garniture et les aromates : le sel, le poivre, le thym, la cive ciselée, le persil haché, le piment égrené et haché, l&rsquo;ail semoule, l&rsquo;oignon émincé et le jus d&rsquo;un demi-citron vert.",
+            "Mélangez bien le tout pour obtenir une belle pâte à accras homogène.",
+            "Faites chauffer un bain d&rsquo;huile entre 160°C et 170°C.",
+            "À l&rsquo;aide de deux petites cuillères, formez des portions de pâte et plongez-les dans l&rsquo;huile chaude.",
+            "Laissez cuire les accras pendant environ 5 à 6 minutes, en les retournant à mi-cuisson (après 2 à 3 minutes).",
+            "Égouttez-les sur du papier absorbant et servez bien chaud avec une sauce créole."
+        ],
+        "tags": [
+            "Afrique",
+            "Apéritifs",
+            "épicé",
+            "Poissons et crustacés"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8547",
+        "title": "Beignets de crevettes croustillants",
+        "description": "Des crevettes enrobées d&rsquo;une panure ultra fine et légère, frites à la perfection pour un croustillant irrésistible.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8547.webp&v=1798313084000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722530915217378599\" data-video-id=\"7722530915217378599\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722530915217378599\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🦐\n             12 crevettes crues"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Sauce aigre-douce"
+            },
+            {
+                "quantity": "",
+                "name": "🍎\n             70 g de fécule de pommes de terre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             20 g de maïzena"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1/2 sachet de levure chimique"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             50 ml d&rsquo;huile"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             2 blancs d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 cuillère à soupe de vinaigre blanc"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             1 cuillère à soupe d&rsquo;eau froide"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Paprika"
+            }
+        ],
+        "steps": [
+            "Décortiquez et déveinez les crevettes en gardant la queue, puis assaisonnez-les avec du sel, du poivre et du paprika.",
+            "Dans un bol, mélangez tous les ingrédients pour préparer la pâte à beignet.",
+            "Trempez chaque crevette dans la préparation pour bien les enrober.",
+            "Plongez les crevettes directement dans la friture pendant environ 30 secondes de chaque côté.",
+            "Dégustez bien chaud avec de la sauce aigre-douce."
+        ],
+        "tags": [
+            "Asie",
+            "Noël",
+            "Poissons et crustacés"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8549",
+        "title": "Pommes de terre braisées façon coréenne",
+        "description": "Découvrez ces délicieuses pommes de terre fondantes et caramélisées, cuites à la poêle avec une sauce soja et de l&rsquo;huile de sésame.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8549.webp&v=1798313073000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722544581518052641\" data-video-id=\"7722544581518052641\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722544581518052641\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             450 g de pommes de terre (idéalement grenailles)"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             3 càs de sauce soja claire"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 càs d&rsquo;huile de sésame"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             2 càs de sirop de maïs ou de riz (ou du miel)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 càs de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 càs d&rsquo;ail haché"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 càs de graines de sésame blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 branche de cébette"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             15 cl d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Option : 1 càs de piment en poudre coréen (gochugaru) ou de gochujang"
+            }
+        ],
+        "steps": [
+            "Découpez les pommes de terre en gros cubes de la taille d&rsquo;une bouchée.",
+            "Coupez la branche de cébette en fines rondelles.",
+            "Hachez l&rsquo;équivalent d&rsquo;une cuillère à soupe d&rsquo;ail.",
+            "Toastez une petite cuillère à soupe de graines de sésame blanc, puis réservez.",
+            "Dans une sauteuse à feu moyen, ajoutez une bonne cuillère à soupe d&rsquo;huile et faites dorer les pommes de terre pendant 4 à 5 minutes.",
+            "Ajoutez l&rsquo;eau, la sauce soja, le sucre et le sirop de maïs ou de riz (ou le miel).",
+            "Couvrez et laissez cuire une petite dizaine de minutes.",
+            "Après les 10 minutes, ajoutez l&rsquo;ail haché et éventuellement le piment coréen (gochugaru ou gochujang).",
+            "Mélangez l&rsquo;ensemble et laissez réduire le jus jusqu&rsquo;à ce qu&rsquo;il devienne sirupeux.",
+            "Incorporez la majeure partie des graines de sésame en gardant une grosse pincée.",
+            "Dressez en parsemant du reste de graines de sésame et de rondelles de cébette, puis terminez avec une cuillère à café d&rsquo;huile de sésame."
+        ],
+        "tags": [
+            "Asie",
+            "épicé",
+            "Pas cher",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8551",
+        "title": "Nems au poulet croustillants",
+        "description": "De délicieux nems au poulet croustillants et faits maison, accompagnés de leur sauce traditionnelle.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8551.webp&v=1798313064000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7300251788807032096\" data-video-id=\"7300251788807032096\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7300251788807032096\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍚\n             12 galettes de riz (diamètre 16 cm)"
+            },
+            {
+                "quantity": "",
+                "name": "🍗\n             180 g de blancs de poulet"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             4 g de champignons noirs (poids sec)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             15 g de vermicelles transparents (poids sec)"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1/2 oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🥕\n             50 g de carottes"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             40 g de germes de soja"
+            },
+            {
+                "quantity": "",
+                "name": "🫘\n             1 cuillère à soupe de sauce poisson"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel et poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 gousse d&rsquo;ail (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 cuillère à soupe de sucre (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             6 cuillères à soupe d&rsquo;eau (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🫘\n             2 cuillères à soupe de sauce poisson (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 cuillère à soupe de vinaigre blanc (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 petit piment rouge (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🥕\n             1 pincée de carottes finement râpées (pour la sauce)"
+            }
+        ],
+        "steps": [
+            "Découpez les blancs de poulet en gros cubes, hachez-les et transférez-les dans un saladier.",
+            "Ajoutez les carottes râpées (pensez à bien les essorer avant), l&rsquo;oignon ciselé, les champignons noirs réhydratés et coupés en julienne, les vermicelles transparents réhydratés et coupés d&rsquo;environ 2 cm de long, ainsi que les germes de soja.",
+            "Assaisonnez avec du sel, du poivre et une cuillère à soupe de sauce poisson. Mélangez bien l&rsquo;ensemble.",
+            "Disposez un torchon humidifié sur votre plan de travail.",
+            "Humidifiez une galette de riz dans de l&rsquo;eau tiède, puis déposez-la côté lisse contre le torchon. Passez votre main dessus pour retirer l&rsquo;excès d&rsquo;eau.",
+            "Placez une cuillère à soupe de farce à un centimètre et demi du bord et étalez-la sur une longueur d&rsquo;environ 7 cm.",
+            "Rabattez chaque côté de la galette perpendiculairement à la farce, puis enroulez en pressant légèrement vers l&rsquo;intérieur.",
+            "Pour la première cuisson, plongez les nems dans de l&rsquo;huile à 150 °C pendant 6 à 7 minutes. S&rsquo;ils se collent entre eux, n&rsquo;y touchez pas, vous pourrez les séparer facilement après 3 minutes de cuisson.",
+            "Retirez les nems et laissez-les refroidir une bonne dizaine de minutes.",
+            "Faites-les dorer une seconde fois dans de l&rsquo;huile à 180 °C pendant 3 à 4 minutes environ.",
+            "Préparez la sauce : mélangez l&rsquo;eau, la sauce poisson, le sucre, le vinaigre blanc, la gousse d&rsquo;ail écrasée, la pincée de carottes râpées et le piment. Dissolvez le sucre et servez avec les nems."
+        ],
+        "tags": [
+            "Asie",
+            "épicé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8553",
+        "title": "Soupe de mini raviolis réconfortante",
+        "description": "Une soupe ultra réconfortante aux mini raviolis, légumes et bouillon, prête en moins de 20 minutes.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8553.webp&v=1798313053000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7709929327286029600\" data-video-id=\"7709929327286029600\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7709929327286029600\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             250 à 300 g de mini raviolis frais"
+            },
+            {
+                "quantity": "",
+                "name": "🥕\n             1 grosse carotte"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1 branche de céleri"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 échalote"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             700 ml de bouillon de légumes"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             10 cl de crème liquide"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             20 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 filet d'huile d'olive"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Le jus d'un demi-citron"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Du persil frais"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Du parmesan râpé"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel et poivre"
+            }
+        ],
+        "steps": [
+            "Faites revenir l&rsquo;échalote émincée, les carottes et le céleri coupés en petits morceaux dans un filet d'huile d'olive et le beurre jusqu'à ce qu'ils soient légèrement dorés.",
+            "Ajoutez le bouillon de légumes, le persil ciselé et un filet de jus de citron, puis laissez mijoter pendant 5 minutes.",
+            "Ajoutez la crème liquide et mélangez bien.",
+            "Incorporez les mini raviolis frais et laissez cuire selon les indications du paquet.",
+            "Servez bien chaud avec un filet d'huile d'olive, un peu de jus de citron, du persil frais et une généreuse dose de parmesan."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Italie",
+            "Pas cher",
+            "Soupes",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8555",
+        "title": "Poulet miel et sriracha crémeux avec son pak choï",
+        "description": "Un délicieux plat de poulet ultra crémeux et légèrement pimenté au miel et à la sriracha, servi avec du pak choï et du riz jasmin, parfait pour un repas savoureux et équilibré.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8555.webp&v=1798313042000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7720649665447890178\" data-video-id=\"7720649665447890178\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7720649665447890178\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍗\n             400 g de hauts de cuisse de poulet désossés et sans peau"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Huile en spray"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             15 g de sauce soja"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             30 g de sauce sriracha"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             20 g de miel"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 cuillère à café d&rsquo;ail en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 cuillère à café d&rsquo;oignon en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🍗\n             150 ml de bouillon de poulet dégraissé"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             150 ml de lait de coco allégé"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             50 ml de crème à 7 %"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             10 g de Maïzena"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             400 g de pak choï"
+            },
+            {
+                "quantity": "",
+                "name": "🍚\n             80 g de riz jasmin cru par personne"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             Oignons verts (optionnel)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Graines de sésame (optionnel)"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Huile pimentée croustillante (crispy chili oil) (optionnel)"
+            }
+        ],
+        "steps": [
+            "Dans une poêle bien chaude avec de l&rsquo;huile en spray, faites dorer les hauts de cuisse de poulet assaisonnés de sel et de poivre des deux côtés, puis réservez-les.",
+            "Déglacez la poêle avec la sauce soja en grattant bien les sucs.",
+            "Ajoutez la sauce sriracha, le miel, l&rsquo;ail en poudre et l&rsquo;oignon en poudre, puis mélangez et laissez frémir un instant.",
+            "Versez le bouillon de poulet dégraissé, le lait de coco allégé et la crème à 7 %.",
+            "Remettez le poulet dans la sauce et laissez mijoter à couvert jusqu&rsquo;à ce qu&rsquo;il soit cuit à cœur.",
+            "Diluez la Maïzena dans un peu d&rsquo;eau froide et incorporez-la progressivement à la sauce pour l&rsquo;épaissir.",
+            "Coupez le pak choï dans la longueur, rincez-le et faites-le toaster côté coupé dans une poêle avec de l&rsquo;huile en spray, puis ajoutez un fond d&rsquo;eau et laissez cuire 4 minutes à couvert.",
+            "Dressez dans l&rsquo;assiette avec le riz jasmin, le pak choï, le poulet tranché et nappez généreusement de sauce."
+        ],
+        "tags": [
+            "Asie",
+            "épicé",
+            "Healthy",
+            "minceur"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8557",
+        "title": "Wontons au poulet et aux crevettes avec sauce pimentée",
+        "description": "Délicieux wontons farcis au poulet et aux crevettes, accompagnés d&rsquo;une sauce piquante savoureuse et parfaits à déguster seuls ou dans un bouillon.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8557.webp&v=1798313032000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7713993418208185633\" data-video-id=\"7713993418208185633\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7713993418208185633\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍗\n             150 g de poulet haché"
+            },
+            {
+                "quantity": "",
+                "name": "🦐\n             100 g de crevettes crues hachées"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 gousse d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 c. à café de gingembre frais"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 branche d&rsquo;oignon vert"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             2 c. à soupe de sauce soja"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 c. à soupe d&rsquo;huile de sésame"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1/2 c. à café de poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Feuilles pour raviolis (wonton)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Eau"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             2 c. à café d&rsquo;huile pimentée (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             2 c. à soupe de sauce soja (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             1 c. à café d&rsquo;huile de sésame (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🍚\n             1 c. à café de vinaigre de riz (pour la sauce)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             1 c. à café de sucre (pour la sauce)"
+            }
+        ],
+        "steps": [
+            "Hachez la viande de poulet et les crevettes crues. Pelez et hachez l&rsquo;ail, le gingembre frais et l&rsquo;oignon vert.",
+            "Mettez le tout dans un bol, ajoutez la sauce soja, l&rsquo;huile de sésame et le poivre, puis mélangez bien pour obtenir la farce.",
+            "Placez une portion de farce au centre de chaque feuille de wonton. Moulez les côtés avec un peu d&rsquo;eau, pliez en triangle et appuyez bien pour fermer.",
+            "Moulez deux extrémités de la forme obtenue et soudez-les ensemble.",
+            "Plongez les wontons dans de l&rsquo;eau bouillante et laissez-les cuire pendant 6 minutes.",
+            "Préparez la sauce en mélangeant l&rsquo;huile pimentée, la sauce soja, l&rsquo;huile de sésame, le vinaigre de riz et le sucre.",
+            "Servez les wontons chauds avec la sauce pimentée, ou dégustez-les dans un bouillon de poulet avec un peu de cibette sur le dessus."
+        ],
+        "tags": [
+            "Asie",
+            "épicé",
+            "Poissons et crustacés",
+            "Soupes"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8559",
+        "title": "Sauce César maison",
+        "description": "Une sauce César maison rapide et savoureuse, préparée avec des filets d&rsquo;anchois, du parmesan et une émulsion d&rsquo;œufs et d&rsquo;huile.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8559.webp&v=1798313022000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711058386044964128\" data-video-id=\"7711058386044964128\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711058386044964128\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             2 jaunes d'œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             4 filets d'anchois marinés à l'huile d'olive"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             3 gousses d'ail"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             1 c.à.s de moutarde"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Le jus d'un demi-citron"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             200ml d'huile neutre"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             60g de parmesan"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             Un peu d'eau froide si besoin"
+            }
+        ],
+        "steps": [
+            "Placez les jaunes d'œufs, les filets d'anchois marinés, les gousses d'ail, la cuillère à soupe de moutarde et le jus de citron dans un bocal.",
+            "Mixez l&rsquo;ensemble des ingrédients.",
+            "Versez l&rsquo;huile neutre en filet tout en continuant de mixer, comme pour une mayonnaise.",
+            "Dès que la sauce commence à prendre au fond du bocal, remontez doucement le mixeur en faisant des petits va-et-vient pour l&rsquo;épaissir.",
+            "Coupez le parmesan en morceaux, ajoutez-le directement dans la sauce et mixez à nouveau jusqu&rsquo;à obtention d&rsquo;une texture bien lisse.",
+            "Ajoutez un peu d'eau froide si la sauce devient trop épaisse."
         ],
         "tags": [
             "Healthy",
-            "Poissons et crustacés"
+            "Pas cher",
+            "Sauces",
+            "USA"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -71,7 +1028,7 @@ export const mockRecipes: Recipe[] = [
         "id": "8561",
         "title": "Petits tirs d&rsquo;aubergines farcies au bœuf gratinés",
         "description": "Un délicieux plat familial cuit au four composé de rondelles d&rsquo;aubergines précuites alternées avec une savoureuse farce de bœuf haché, le tout nappé d&rsquo;une sauce tomate et gratiné au fromage.",
-        "image": "/images/recipe-placeholder.jpg",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8561.webp&v=1798313012000",
         "category": "plats",
         "difficulty": "moyen",
         "prepTime": 15,
@@ -179,593 +1136,59 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8559",
-        "title": "Sauce César maison",
-        "description": "Une sauce César maison rapide et savoureuse, préparée avec des filets d&rsquo;anchois, du parmesan et une émulsion d&rsquo;œufs et d&rsquo;huile.",
-        "image": "/images/recipe-placeholder.jpg",
+        "id": "8563",
+        "title": "Gravelax de Saint-Jacques",
+        "description": "Découvrez une version originale et raffinée du gravelax en remplaçant le saumon par des noix de Saint-Jacques, relevées à la grenade, à l&rsquo;aneth et aux baies roses.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8563.webp&v=1798313000000",
         "category": "plats",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711058386044964128\" data-video-id=\"7711058386044964128\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711058386044964128\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7721454921739980071\" data-video-id=\"7721454921739980071\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7721454921739980071\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥚\n             2 jaunes d'œufs"
+                "name": "🥜\n             10 noix de Saint-Jacques"
             },
             {
                 "quantity": "",
-                "name": "🍾\n             4 filets d'anchois marinés à l'huile d'olive"
+                "name": "🥣\n             1 grenade"
             },
             {
                 "quantity": "",
-                "name": "🧄\n             3 gousses d'ail"
+                "name": "🌿\n             1/2 bouquet d&rsquo;aneth"
             },
             {
                 "quantity": "",
-                "name": "🥫\n             1 c.à.s de moutarde"
+                "name": "🥣\n             7 à 8 baies roses"
             },
             {
                 "quantity": "",
-                "name": "🍋\n             Le jus d'un demi-citron"
+                "name": "🧂\n             170 g de gros sel"
             },
             {
                 "quantity": "",
-                "name": "🍾\n             200ml d'huile neutre"
+                "name": "🍯\n             120 g de sucre"
             },
             {
                 "quantity": "",
-                "name": "🧀\n             60g de parmesan"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             Un peu d'eau froide si besoin"
+                "name": "🍾\n             Huile d&rsquo;olive"
             }
         ],
         "steps": [
-            "Placez les jaunes d'œufs, les filets d'anchois marinés, les gousses d'ail, la cuillère à soupe de moutarde et le jus de citron dans un bocal.",
-            "Mixez l&rsquo;ensemble des ingrédients.",
-            "Versez l&rsquo;huile neutre en filet tout en continuant de mixer, comme pour une mayonnaise.",
-            "Dès que la sauce commence à prendre au fond du bocal, remontez doucement le mixeur en faisant des petits va-et-vient pour l&rsquo;épaissir.",
-            "Coupez le parmesan en morceaux, ajoutez-le directement dans la sauce et mixez à nouveau jusqu&rsquo;à obtention d&rsquo;une texture bien lisse.",
-            "Ajoutez un peu d'eau froide si la sauce devient trop épaisse."
+            "Coupez la grenade en deux et tapez dessus pour récupérer les grains.",
+            "Mélangez les grains de grenade avec l&rsquo;aneth et les baies roses, puis écrasez le tout pour libérer les arômes.",
+            "Préparez un mélange avec le gros sel et le sucre.",
+            "Disposez les noix de Saint-Jacques dans un petit plat.",
+            "Recouvrez les Saint-Jacques avec le mélange de grenade, d&rsquo;aneth et de baies roses.",
+            "Versez le mélange de gros sel et de sucre par-dessus.",
+            "Placez au réfrigérateur pendant minimum 3 heures.",
+            "Rincez les noix de Saint-Jacques à l&rsquo;eau claire pour retirer l&rsquo;excédent de sel et épongez-les délicatement avec du papier absorbant.",
+            "Taillez les Saint-Jacques en fines lamelles et servez-les en rosace ou sur du pain grillé avec un filet d&rsquo;huile d&rsquo;olive."
         ],
         "tags": [
             "Healthy",
-            "Pas cher",
-            "Sauces",
-            "USA"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8557",
-        "title": "Wontons au poulet et aux crevettes avec sauce pimentée",
-        "description": "Délicieux wontons farcis au poulet et aux crevettes, accompagnés d&rsquo;une sauce piquante savoureuse et parfaits à déguster seuls ou dans un bouillon.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7713993418208185633\" data-video-id=\"7713993418208185633\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7713993418208185633\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍗\n             150 g de poulet haché"
-            },
-            {
-                "quantity": "",
-                "name": "🦐\n             100 g de crevettes crues hachées"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1 gousse d&rsquo;ail"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 c. à café de gingembre frais"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1 branche d&rsquo;oignon vert"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             2 c. à soupe de sauce soja"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 c. à soupe d&rsquo;huile de sésame"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1/2 c. à café de poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Feuilles pour raviolis (wonton)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Eau"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             2 c. à café d&rsquo;huile pimentée (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             2 c. à soupe de sauce soja (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 c. à café d&rsquo;huile de sésame (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🍚\n             1 c. à café de vinaigre de riz (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             1 c. à café de sucre (pour la sauce)"
-            }
-        ],
-        "steps": [
-            "Hachez la viande de poulet et les crevettes crues. Pelez et hachez l&rsquo;ail, le gingembre frais et l&rsquo;oignon vert.",
-            "Mettez le tout dans un bol, ajoutez la sauce soja, l&rsquo;huile de sésame et le poivre, puis mélangez bien pour obtenir la farce.",
-            "Placez une portion de farce au centre de chaque feuille de wonton. Moulez les côtés avec un peu d&rsquo;eau, pliez en triangle et appuyez bien pour fermer.",
-            "Moulez deux extrémités de la forme obtenue et soudez-les ensemble.",
-            "Plongez les wontons dans de l&rsquo;eau bouillante et laissez-les cuire pendant 6 minutes.",
-            "Préparez la sauce en mélangeant l&rsquo;huile pimentée, la sauce soja, l&rsquo;huile de sésame, le vinaigre de riz et le sucre.",
-            "Servez les wontons chauds avec la sauce pimentée, ou dégustez-les dans un bouillon de poulet avec un peu de cibette sur le dessus."
-        ],
-        "tags": [
-            "Asie",
-            "épicé",
-            "Poissons et crustacés",
-            "Soupes"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8555",
-        "title": "Poulet miel et sriracha crémeux avec son pak choï",
-        "description": "Un délicieux plat de poulet ultra crémeux et légèrement pimenté au miel et à la sriracha, servi avec du pak choï et du riz jasmin, parfait pour un repas savoureux et équilibré.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7720649665447890178\" data-video-id=\"7720649665447890178\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7720649665447890178\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍗\n             400 g de hauts de cuisse de poulet désossés et sans peau"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Huile en spray"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             15 g de sauce soja"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             30 g de sauce sriracha"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             20 g de miel"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1 cuillère à café d&rsquo;ail en poudre"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1 cuillère à café d&rsquo;oignon en poudre"
-            },
-            {
-                "quantity": "",
-                "name": "🍗\n             150 ml de bouillon de poulet dégraissé"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             150 ml de lait de coco allégé"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             50 ml de crème à 7 %"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             10 g de Maïzena"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             400 g de pak choï"
-            },
-            {
-                "quantity": "",
-                "name": "🍚\n             80 g de riz jasmin cru par personne"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             Oignons verts (optionnel)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Graines de sésame (optionnel)"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Huile pimentée croustillante (crispy chili oil) (optionnel)"
-            }
-        ],
-        "steps": [
-            "Dans une poêle bien chaude avec de l&rsquo;huile en spray, faites dorer les hauts de cuisse de poulet assaisonnés de sel et de poivre des deux côtés, puis réservez-les.",
-            "Déglacez la poêle avec la sauce soja en grattant bien les sucs.",
-            "Ajoutez la sauce sriracha, le miel, l&rsquo;ail en poudre et l&rsquo;oignon en poudre, puis mélangez et laissez frémir un instant.",
-            "Versez le bouillon de poulet dégraissé, le lait de coco allégé et la crème à 7 %.",
-            "Remettez le poulet dans la sauce et laissez mijoter à couvert jusqu&rsquo;à ce qu&rsquo;il soit cuit à cœur.",
-            "Diluez la Maïzena dans un peu d&rsquo;eau froide et incorporez-la progressivement à la sauce pour l&rsquo;épaissir.",
-            "Coupez le pak choï dans la longueur, rincez-le et faites-le toaster côté coupé dans une poêle avec de l&rsquo;huile en spray, puis ajoutez un fond d&rsquo;eau et laissez cuire 4 minutes à couvert.",
-            "Dressez dans l&rsquo;assiette avec le riz jasmin, le pak choï, le poulet tranché et nappez généreusement de sauce."
-        ],
-        "tags": [
-            "Asie",
-            "épicé",
-            "Healthy",
-            "minceur"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8553",
-        "title": "Soupe de mini raviolis réconfortante",
-        "description": "Une soupe ultra réconfortante aux mini raviolis, légumes et bouillon, prête en moins de 20 minutes.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7709929327286029600\" data-video-id=\"7709929327286029600\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7709929327286029600\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             250 à 300 g de mini raviolis frais"
-            },
-            {
-                "quantity": "",
-                "name": "🥕\n             1 grosse carotte"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 branche de céleri"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1 échalote"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             700 ml de bouillon de légumes"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             10 cl de crème liquide"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             20 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 filet d'huile d'olive"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Le jus d'un demi-citron"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Du persil frais"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             Du parmesan râpé"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel et poivre"
-            }
-        ],
-        "steps": [
-            "Faites revenir l&rsquo;échalote émincée, les carottes et le céleri coupés en petits morceaux dans un filet d'huile d'olive et le beurre jusqu'à ce qu'ils soient légèrement dorés.",
-            "Ajoutez le bouillon de légumes, le persil ciselé et un filet de jus de citron, puis laissez mijoter pendant 5 minutes.",
-            "Ajoutez la crème liquide et mélangez bien.",
-            "Incorporez les mini raviolis frais et laissez cuire selon les indications du paquet.",
-            "Servez bien chaud avec un filet d'huile d'olive, un peu de jus de citron, du persil frais et une généreuse dose de parmesan."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "Italie",
-            "Pas cher",
-            "Soupes",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8551",
-        "title": "Nems au poulet croustillants",
-        "description": "De délicieux nems au poulet croustillants et faits maison, accompagnés de leur sauce traditionnelle.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7300251788807032096\" data-video-id=\"7300251788807032096\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7300251788807032096\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍚\n             12 galettes de riz (diamètre 16 cm)"
-            },
-            {
-                "quantity": "",
-                "name": "🍗\n             180 g de blancs de poulet"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             4 g de champignons noirs (poids sec)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             15 g de vermicelles transparents (poids sec)"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1/2 oignon"
-            },
-            {
-                "quantity": "",
-                "name": "🥕\n             50 g de carottes"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             40 g de germes de soja"
-            },
-            {
-                "quantity": "",
-                "name": "🫘\n             1 cuillère à soupe de sauce poisson"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel et poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1 gousse d&rsquo;ail (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             1 cuillère à soupe de sucre (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             6 cuillères à soupe d&rsquo;eau (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🫘\n             2 cuillères à soupe de sauce poisson (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 cuillère à soupe de vinaigre blanc (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1 petit piment rouge (pour la sauce)"
-            },
-            {
-                "quantity": "",
-                "name": "🥕\n             1 pincée de carottes finement râpées (pour la sauce)"
-            }
-        ],
-        "steps": [
-            "Découpez les blancs de poulet en gros cubes, hachez-les et transférez-les dans un saladier.",
-            "Ajoutez les carottes râpées (pensez à bien les essorer avant), l&rsquo;oignon ciselé, les champignons noirs réhydratés et coupés en julienne, les vermicelles transparents réhydratés et coupés d&rsquo;environ 2 cm de long, ainsi que les germes de soja.",
-            "Assaisonnez avec du sel, du poivre et une cuillère à soupe de sauce poisson. Mélangez bien l&rsquo;ensemble.",
-            "Disposez un torchon humidifié sur votre plan de travail.",
-            "Humidifiez une galette de riz dans de l&rsquo;eau tiède, puis déposez-la côté lisse contre le torchon. Passez votre main dessus pour retirer l&rsquo;excès d&rsquo;eau.",
-            "Placez une cuillère à soupe de farce à un centimètre et demi du bord et étalez-la sur une longueur d&rsquo;environ 7 cm.",
-            "Rabattez chaque côté de la galette perpendiculairement à la farce, puis enroulez en pressant légèrement vers l&rsquo;intérieur.",
-            "Pour la première cuisson, plongez les nems dans de l&rsquo;huile à 150 °C pendant 6 à 7 minutes. S&rsquo;ils se collent entre eux, n&rsquo;y touchez pas, vous pourrez les séparer facilement après 3 minutes de cuisson.",
-            "Retirez les nems et laissez-les refroidir une bonne dizaine de minutes.",
-            "Faites-les dorer une seconde fois dans de l&rsquo;huile à 180 °C pendant 3 à 4 minutes environ.",
-            "Préparez la sauce : mélangez l&rsquo;eau, la sauce poisson, le sucre, le vinaigre blanc, la gousse d&rsquo;ail écrasée, la pincée de carottes râpées et le piment. Dissolvez le sucre et servez avec les nems."
-        ],
-        "tags": [
-            "Asie",
-            "épicé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8549",
-        "title": "Pommes de terre braisées façon coréenne",
-        "description": "Découvrez ces délicieuses pommes de terre fondantes et caramélisées, cuites à la poêle avec une sauce soja et de l&rsquo;huile de sésame.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722544581518052641\" data-video-id=\"7722544581518052641\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722544581518052641\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍎\n             450 g de pommes de terre (idéalement grenailles)"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             3 càs de sauce soja claire"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 càs d&rsquo;huile de sésame"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             2 càs de sirop de maïs ou de riz (ou du miel)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             1 càs de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1 càs d&rsquo;ail haché"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 càs de graines de sésame blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 branche de cébette"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             15 cl d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Option : 1 càs de piment en poudre coréen (gochugaru) ou de gochujang"
-            }
-        ],
-        "steps": [
-            "Découpez les pommes de terre en gros cubes de la taille d&rsquo;une bouchée.",
-            "Coupez la branche de cébette en fines rondelles.",
-            "Hachez l&rsquo;équivalent d&rsquo;une cuillère à soupe d&rsquo;ail.",
-            "Toastez une petite cuillère à soupe de graines de sésame blanc, puis réservez.",
-            "Dans une sauteuse à feu moyen, ajoutez une bonne cuillère à soupe d&rsquo;huile et faites dorer les pommes de terre pendant 4 à 5 minutes.",
-            "Ajoutez l&rsquo;eau, la sauce soja, le sucre et le sirop de maïs ou de riz (ou le miel).",
-            "Couvrez et laissez cuire une petite dizaine de minutes.",
-            "Après les 10 minutes, ajoutez l&rsquo;ail haché et éventuellement le piment coréen (gochugaru ou gochujang).",
-            "Mélangez l&rsquo;ensemble et laissez réduire le jus jusqu&rsquo;à ce qu&rsquo;il devienne sirupeux.",
-            "Incorporez la majeure partie des graines de sésame en gardant une grosse pincée.",
-            "Dressez en parsemant du reste de graines de sésame et de rondelles de cébette, puis terminez avec une cuillère à café d&rsquo;huile de sésame."
-        ],
-        "tags": [
-            "Asie",
-            "épicé",
-            "Pas cher",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8547",
-        "title": "Beignets de crevettes croustillants",
-        "description": "Des crevettes enrobées d&rsquo;une panure ultra fine et légère, frites à la perfection pour un croustillant irrésistible.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722530915217378599\" data-video-id=\"7722530915217378599\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722530915217378599\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🦐\n             12 crevettes crues"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Sauce aigre-douce"
-            },
-            {
-                "quantity": "",
-                "name": "🍎\n             70 g de fécule de pommes de terre"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             20 g de maïzena"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1/2 sachet de levure chimique"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 pincée de sel"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             50 ml d&rsquo;huile"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             2 blancs d&rsquo;œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 cuillère à soupe de vinaigre blanc"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             1 cuillère à soupe d&rsquo;eau froide"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Paprika"
-            }
-        ],
-        "steps": [
-            "Décortiquez et déveinez les crevettes en gardant la queue, puis assaisonnez-les avec du sel, du poivre et du paprika.",
-            "Dans un bol, mélangez tous les ingrédients pour préparer la pâte à beignet.",
-            "Trempez chaque crevette dans la préparation pour bien les enrober.",
-            "Plongez les crevettes directement dans la friture pendant environ 30 secondes de chaque côté.",
-            "Dégustez bien chaud avec de la sauce aigre-douce."
-        ],
-        "tags": [
-            "Asie",
-            "Noël",
             "Poissons et crustacés"
         ],
         "isFeatured": false,
@@ -773,282 +1196,36 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8545",
-        "title": "Accras de crevettes",
-        "description": "De délicieux accras de crevettes croustillants et parfumés, parfaits pour l&rsquo;apéritif, accompagnés d&rsquo;une sauce créole.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "aperitifs",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722473654260485415\" data-video-id=\"7722473654260485415\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722473654260485415\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🦐\n             300 g de crevettes décortiquées"
-            },
-            {
-                "quantity": "",
-                "name": "🌾\n             300 g de farine"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 sachet de levure chimique"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             35 cl d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 cuillère à café de sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1/2 cuillère à café de poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1 cuillère à café d&rsquo;ail semoule"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1 piment bondamanjack"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             1 cuillère à café de thym"
-            },
-            {
-                "quantity": "",
-                "name": "🧅\n             1 oignon"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 à 2 branches de cive"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             4 branches de persil"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Le jus d&rsquo;1/2 citron vert"
-            }
-        ],
-        "steps": [
-            "Préparez les crevettes en retirant le boyau sur le dos avec la lame d&rsquo;un couteau, puis hachez-les grossièrement en petits morceaux.",
-            "Dans un récipient, versez la farine et ajoutez la levure chimique.",
-            "Incorporez l&rsquo;eau progressivement tout en mélangeant pour obtenir une texture un peu plus épaisse qu&rsquo;une pâte à pancake.",
-            "Ajoutez la garniture et les aromates : le sel, le poivre, le thym, la cive ciselée, le persil haché, le piment égrené et haché, l&rsquo;ail semoule, l&rsquo;oignon émincé et le jus d&rsquo;un demi-citron vert.",
-            "Mélangez bien le tout pour obtenir une belle pâte à accras homogène.",
-            "Faites chauffer un bain d&rsquo;huile entre 160°C et 170°C.",
-            "À l&rsquo;aide de deux petites cuillères, formez des portions de pâte et plongez-les dans l&rsquo;huile chaude.",
-            "Laissez cuire les accras pendant environ 5 à 6 minutes, en les retournant à mi-cuisson (après 2 à 3 minutes).",
-            "Égouttez-les sur du papier absorbant et servez bien chaud avec une sauce créole."
-        ],
-        "tags": [
-            "Afrique",
-            "Apéritifs",
-            "épicé",
-            "Poissons et crustacés"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8543",
-        "title": "Souris d'agneau confites à la chermoula et gratin dauphinois",
-        "description": "Des souris d'agneau ultra fondantes marinées à la chermoula et cuites lentement en papillote, accompagnées d&rsquo;un gratin dauphinois crémeux et d&rsquo;un jus corsé.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7719573355648568615\" data-video-id=\"7719573355648568615\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7719573355648568615\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             4 souris d'agneau"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             4 gousses d'ail (pour la marinade)"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             2 gousses d'ail (pour le gratin)"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             ½ bouquet de coriandre"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             ½ bouquet de persil"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Jus d'un citron"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 c. à soupe de paprika"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 c. à soupe de cumin"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             1 c. à café de piment"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             5 c. à soupe d'huile d'olive"
-            },
-            {
-                "quantity": "",
-                "name": "🍎\n             1 kg de pommes de terre"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             40 cl de lait entier"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             40 cl de crème liquide entière"
-            },
-            {
-                "quantity": "",
-                "name": "🧈\n             30 g de beurre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Noix de muscade"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            }
-        ],
-        "steps": [
-            "Épongez les souris d'agneau avec du papier absorbant, salez-les, puis saisissez-les à feu vif sur toutes les faces dans une sauteuse ou une poêle.",
-            "Préparez la chermoula : mixez les 4 gousses d'ail avec la coriandre, le persil, le jus de citron, le paprika, le cumin, le piment, l'huile d'olive, du sel et du poivre.",
-            "Massez généreusement chaque souris d'agneau avec cette marinade.",
-            "Enveloppez chaque souris individuellement dans une feuille de papier cuisson, puis fermez hermétiquement avec du papier aluminium pour former des papillotes bien étanches.",
-            "Enfournez les papillotes à 150 °C pendant 3 heures.",
-            "Pendant ce temps, épluchez et taillez les pommes de terre en fines rondelles.",
-            "Dans une casserole, faites précuire les rondelles de pommes de terre avec le lait entier, la crème liquide, une pincée de noix de muscade, du sel et du poivre.",
-            "Frottez un plat à gratin avec une gousse d'ail coupée en deux, puis beurrez-le.",
-            "Versez la préparation aux pommes de terre dans le plat (le liquide doit arriver à hauteur) et enfournez à 160 °C pendant 1 heure.",
-            "À la sortie du four, ouvrez délicatement les papillotes et récupérez le jus de cuisson dans une casserole. Faites-le réduire à feu moyen pour obtenir une sauce bien concentrée.",
-            "Passez éventuellement les souris d'agneau quelques minutes sous le gril du four pour les faire dorer.",
-            "Dressez les souris d'agneau confites nappées de leur jus réduit, accompagnées d&rsquo;une portion de gratin dauphinois."
-        ],
-        "tags": [
-            "Afrique",
-            "C'est l'hiver",
-            "épicé",
-            "Gratins",
-            "Noël",
-            "Pâques",
-            "Sans Gluten"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8541",
-        "title": "Magret de canard sauce au miel",
-        "description": "Un délicieux magret de canard cuit à la perfection avec une peau bien croustillante, nappé d&rsquo;une sauce sucrée-salée au miel, au vinaigre balsamique et à la sauce soja.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7720210144021204257\" data-video-id=\"7720210144021204257\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7720210144021204257\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             1 magret de canard"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             1 gousse d'ail"
-            },
-            {
-                "quantity": "",
-                "name": "🍾\n             1 cuillère à soupe de vinaigre balsamique"
-            },
-            {
-                "quantity": "",
-                "name": "🥫\n             2 cuillères à soupe de sauce soja"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             1 cuillère à soupe de miel"
-            }
-        ],
-        "steps": [
-            "Parez le magret de canard en retirant l&rsquo;excédent de gras.",
-            "Quadrillez le gras du magret à l&rsquo;aide d&rsquo;un couteau en faisant attention de ne pas toucher la chair.",
-            "Salez les deux faces du magret.",
-            "Déposez le magret côté peau dans une poêle avec un départ à froid afin de faire fondre progressivement le gras et d&rsquo;obtenir une peau bien croustillante.",
-            "Préparez la sauce en mélangeant dans un petit récipient la gousse d&rsquo;ail écrasée, le vinaigre balsamique, la sauce soja et le miel.",
-            "Au bout de 6 minutes, retournez le magret et faites-le colorer 1 à 2 minutes côté chair tout en l&rsquo;arrosant avec le gras de cuisson.",
-            "Faites rapidement griller les côtés du magret avant de le réserver quelques instants.",
-            "Retirez l&rsquo;excédent de gras de la poêle, versez la sauce pour récupérer les sucs de cuisson et laissez légèrement réduire.",
-            "Coupez le feu puis arrosez le magret avec la sauce pour obtenir un beau glaçage."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "France",
-            "Noël"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8539",
-        "title": "Crème au beurre russe pour layer cakes",
-        "description": "Une crème au beurre russe onctueuse et parfaite pour lisser tous vos layer cakes et gâteaux d&rsquo;anniversaire.",
+        "id": "8593",
+        "title": "Meringue suisse",
+        "description": "Une meringue suisse inratable et brillante, chauffée au bain-marie ou directement dans la cuve du robot pour un résultat parfait avec des pics en bec d&rsquo;oiseau.",
         "image": "/images/recipe-placeholder.jpg",
         "category": "desserts",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722924263065308455\" data-video-id=\"7722924263065308455\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722924263065308455\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7711048624993537313\" data-video-id=\"7711048624993537313\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7711048624993537313\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🧈\n             500 g de beurre mou (82% de matière grasse)"
+                "name": "🥚\n             200 g de blancs d&rsquo;œufs"
             },
             {
                 "quantity": "",
-                "name": "🥛\n             305 g de lait concentré sucré (1 pot)"
+                "name": "🍯\n             400 g de sucre"
             }
         ],
         "steps": [
-            "Mettez le beurre bien ramolli dans la cuve du batteur et battez pendant 5 minutes.",
-            "Raclez les bords de la cuve, puis remettez à battre pendant 10 minutes.",
-            "Raclez à nouveau les bords et battez encore pendant 10 minutes pour bien faire blanchir l&rsquo;appareil.",
-            "Ajoutez le lait concentré sucré et incorporez-le délicatement à l&rsquo;aide d&rsquo;une maryse.",
-            "Remettez le tout au batteur pendant 10 grosses minutes.",
-            "Raclez les bords une dernière fois et battez à vitesse moyenne pendant 5 minutes afin d&rsquo;éliminer toutes les bulles d&rsquo;air."
+            "Versez les blancs d&rsquo;œufs dans la cuve du pétrin et commencez à battre à vitesse modérée.",
+            "Ajoutez le sucre par-dessus les blancs.",
+            "Faites chauffer la cuve (au bain-marie ou directement si adaptée) tout en mélangeant, jusqu&rsquo;à ce que le mélange atteigne environ 45°C et que le sucre soit totalement fondu.",
+            "Montez la meringue à pleine vitesse jusqu&rsquo;à l&rsquo;obtention d&rsquo;un bel aspect de bec d&rsquo;oiseau.",
+            "Garnissez une poche à douille avec la meringue et pochez selon vos envies.",
+            "Enfournez à 100°C pendant une à deux heures selon la texture souhaitée."
         ],
         "tags": [
+            "France",
             "pâtisserie"
         ],
         "isFeatured": false,
@@ -1056,113 +1233,211 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8537",
-        "title": "Millefeuilles de pommes de terre à la harissa et au parmesan",
-        "description": "De délicieux petits millefeuilles de pommes de terre fondants à l&rsquo;intérieur et ultra croustillants sur les bords, relevés d&rsquo;une marinade à la harissa et au parmesan.",
+        "id": "8591",
+        "title": "Meringue française classique",
+        "description": "Apprenez à réaliser des meringues françaises légères et brillantes grâce à la règle des trois tiers et une cuisson maîtrisée.",
         "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
+        "category": "patisserie",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722761995648290054\" data-video-id=\"7722761995648290054\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722761995648290054\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7597858861806079254\" data-video-id=\"7597858861806079254\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7597858861806079254\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🍎\n             600 g de pommes de terre (Bintje)"
+                "name": "🥚\n             1 tiers de blanc d'œuf"
             },
             {
                 "quantity": "",
-                "name": "🍾\n             3 c. à soupe d&rsquo;huile d&rsquo;olive"
+                "name": "🍯\n             1 tiers de sucre"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             1 c. à café de harissa"
-            },
-            {
-                "quantity": "",
-                "name": "🍅\n             1 c. à soupe de concentré de tomate"
-            },
-            {
-                "quantity": "",
-                "name": "🧀\n             100 g de parmesan râpé"
-            },
-            {
-                "quantity": "",
-                "name": "🧄\n             3 gousses d&rsquo;ail hachées"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1 c. à soupe d&rsquo;origan"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             Fleur de sel"
-            },
-            {
-                "quantity": "",
-                "name": "🌿\n             Thym"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             Crème épaisse d&rsquo;Isigny pour servir"
+                "name": "🍯\n             1 tiers de sucre glace"
             }
         ],
         "steps": [
-            "Préchauffez le four à 190 °C.",
-            "Mélangez l&rsquo;huile d&rsquo;olive, la harissa et le concentré de tomate dans un saladier.",
-            "Taillez finement les pommes de terre à la mandoline, puis ajoutez-les dans le saladier.",
-            "Ajoutez le mélange à la harissa, l&rsquo;origan, l&rsquo;ail haché, le parmesan, le sel et le poivre.",
-            "Mélangez bien avec les mains pour enrober toutes les lamelles de pommes de terre.",
-            "Empilez les lamelles dans des moules à muffins préalablement huilés jusqu&rsquo;à hauteur des empreintes.",
-            "Terminez par un peu de fleur de sel et de thym.",
-            "Enfournez pour environ 45 minutes, jusqu&rsquo;à ce que les pommes de terre soient fondantes à cœur, bien dorées et croustillantes sur les bords.",
-            "Servez avec une belle cuillerée de crème épaisse d&rsquo;Isigny."
+            "Montez les blancs d'œufs avec le sucre jusqu&rsquo;à l&rsquo;obtention de blancs bien fermes et brillants.",
+            "Incorporez délicatement le sucre glace préalablement tamisé à l&rsquo;aide d&rsquo;une maryse pour ne pas faire retomber la meringue.",
+            "Enfournez à 100°C pendant une heure (ou une heure et demie pour un résultat croustillant à cœur).",
+            "Conservez les meringues dans une boîte hermétique pour les protéger de l&rsquo;humidité."
         ],
         "tags": [
-            "Accompagnements",
-            "C'est l'hiver",
-            "épicé",
-            "Gratins",
-            "Noël",
-            "Pas cher",
-            "Végé"
+            "France",
+            "pâtisserie",
+            "Sans Gluten"
         ],
         "isFeatured": false,
         "isFavorite": false,
         "address": ""
     },
     {
-        "id": "8535",
-        "title": "Génoise super moelleuse pour gâteaux garnis",
-        "description": "Apprenez à réaliser une génoise ultra-moelleuse et légère, parfaite pour la base de vos gâteaux fourrés !",
+        "id": "8589",
+        "title": "Savarin aux fruits rouges",
+        "description": "Un délicieux savarin aérien imbibé de sirop au rhum et garni de fruits rouges frais.",
         "image": "/images/recipe-placeholder.jpg",
         "category": "desserts",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7722251775184555284\" data-video-id=\"7722251775184555284\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7722251775184555284\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7438261351421627680\" data-video-id=\"7438261351421627680\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7438261351421627680\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥚\n             4 œufs"
+                "name": "🌾\n             300 g de farine"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             125 g de sucre"
+                "name": "🥛\n             50 g de lait"
             },
             {
                 "quantity": "",
-                "name": "🌾\n             125 g de farine de blé"
+                "name": "🥣\n             7 g de levure boulangère"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             5 g de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             25 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             120 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             115 g d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             750 g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             300 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             200 g de rhum"
+            }
+        ],
+        "steps": [
+            "Préparer la pâte à savarin en mélangeant la farine, le lait, la levure boulangère, le sel, le sucre, les œufs et le beurre.",
+            "Laisser reposer et lever la pâte, puis la verser dans un moule à savarin.",
+            "Cuire au four jusqu&rsquo;à obtention d&rsquo;une brioche dorée.",
+            "Préparer le sirop en faisant chauffer l&rsquo;eau et le sucre, puis ajouter le rhum hors du feu.",
+            "Imbiber le savarin cuit dans le sirop chaud.",
+            "Garnir de fruits rouges avant de servir."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8587",
+        "title": "Gâteau de Savoie",
+        "description": "Un délicieux gâteau de Savoie traditionnel, aérien et léger, préparé avec des blancs en neige et un mélange de farine et de fécule.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7696555175355485472\" data-video-id=\"7696555175355485472\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7696555175355485472\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             16 jaunes d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             400 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             16 blancs d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             200 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             160 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             260 g de fécule"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             Beurre (pour le moule)"
+            }
+        ],
+        "steps": [
+            "Montez les jaunes d&rsquo;œufs avec le sucre, puis réservez-les dans un autre saladier.",
+            "Montez les blancs d&rsquo;œufs avec le sucre en neige ferme.",
+            "Incorporez la farine et la fécule dans les jaunes montés.",
+            "Ajoutez délicatement les blancs montés en neige au mélange précédent.",
+            "Beurrez un moule et versez-y la préparation.",
+            "Enfournez à 150 °C pendant environ 30 minutes."
+        ],
+        "tags": [
+            "France",
+            "Pas cher",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8585",
+        "title": "Crème Chiboust d&rsquo;Auguste Chiboust",
+        "description": "Découvrez la authentique crème Chiboust, inventée en 1840 par le pâtissier Auguste Julien Chiboust pour garnir le célèbre Saint-Honoré. Une crème pâtissière aérienne et vanillée, allégée avec des blancs en neige.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7623043859664342295\" data-video-id=\"7623043859664342295\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7623043859664342295\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             30 cl de lait entier"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             10 cl de crème fleurette"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             2 gousses de vanille"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             50 g de sucre blond de canne (pour la crème)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             75 g de sucre blond de canne (pour les blancs en neige)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             5 œufs (blancs d&rsquo;un côté)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             1 jaune d&rsquo;œuf (soit 6 jaunes au total)"
             },
             {
                 "quantity": "",
@@ -1170,25 +1445,542 @@ export const mockRecipes: Recipe[] = [
             },
             {
                 "quantity": "",
-                "name": "💧\n             50 ml d&rsquo;eau"
+                "name": "🥣\n             3 feuilles de gélatine"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             15 g d&rsquo;émulsifiant"
+                "name": "🧂\n             1 pincée de sel"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             6 g de levure chimique"
+                "name": "🍓\n             Fraises (pour servir)"
             }
         ],
         "steps": [
-            "Mettez tous les ingrédients dans le bol du batteur.",
-            "Battez jusqu&rsquo;à obtenir une pâte claire, volumineuse et homogène.",
-            "Versez la pâte dans un moule de 20 cm de diamètre.",
-            "Enfournez dans un four préchauffé à 180 °C pendant environ 35 à 45 minutes.",
-            "Laissez refroidir avant de démouler et de garnir."
+            "Trempez la gélatine dans de l&rsquo;eau glacée.",
+            "Chauffez le lait et la crème dans une casserole avec les gousses de vanille grattées.",
+            "Séparez les blancs des jaunes d&rsquo;œufs.",
+            "Montez les blancs en neige avec 75 g de sucre jusqu&rsquo;à obtenir un bec d&rsquo;oiseau.",
+            "Fouettez les jaunes d&rsquo;œufs avec 50 g de sucre pendant 5 minutes, puis ajoutez la fécule de maïs.",
+            "Versez le lait chaud à la vanille sur les jaunes d&rsquo;œufs après avoir retiré les gousses, mélangez bien, puis remettez le tout sur feu moyen jusqu&rsquo;à épaississement.",
+            "Essorez la gélatine, ajoutez-la à la crème chaude et mélangez.",
+            "Incorporez délicatement la moitié des blancs en neige à la crème chaude, puis ajoutez le reste à la spatule.",
+            "Versez l&rsquo;ensemble dans un saladier, filmez au contact et laissez refroidir au frais pendant deux heures.",
+            "Servez bien frais avec des fraises ou d&rsquo;autres fruits de saison."
         ],
         "tags": [
+            "France",
+            "Healthy",
+            "pâtisserie",
+            "Voilà l'été"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8583",
+        "title": "Crème au beurre à la meringue italienne",
+        "description": "Une recette traditionnelle et emblématique de la pâtisserie française, parfaite pour garnir des cupcakes ou monter des entremets.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7298748280568171809\" data-video-id=\"7298748280568171809\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7298748280568171809\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "💧\n             80 g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             250 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             100 g de blancs d&rsquo;œufs (soit 3 blancs)"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             300 g de beurre"
+            }
+        ],
+        "steps": [
+            "Dans une casserole, versez l&rsquo;eau et le sucre semoule, puis faites chauffer le tout pour préparer un sirop à meringue italienne.",
+            "Dans le bol d&rsquo;un batteur mélangeur équipé d&rsquo;un fouet, commencez à monter les blancs d&rsquo;œufs à première vitesse.",
+            "Pesez le beurre et coupez-le en petits cubes.",
+            "Surveillez la température du sirop avec un thermomètre : lorsqu&rsquo;il atteint 115 °C, augmentez la vitesse des blancs d&rsquo;œufs pour qu&rsquo;ils soient bien montés en parallèle.",
+            "Lorsque le sirop atteint 123 °C, versez-le délicatement sur les blancs d&rsquo;œufs en vitesse moyenne pour éviter les projections.",
+            "Une fois tout le sucre versé, mettez le batteur à pleine vitesse pour éviter de cuire les œufs en omelette.",
+            "Laissez redescendre la température du mélange autour de 35 °C (tiède), puis incorporez le beurre en morceaux tout en mélangeant à vitesse moyenne.",
+            "Si la texture est un peu granuleuse parce que le beurre est trop froid, passez un coup de chalumeau ou utilisez un bain-marie pour obtenir une crème bien lisse et onctueuse.",
+            "Assaisonnez la crème selon vos envies avec du café, du chocolat, du Grand Marnier ou de la vanille."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8581",
+        "title": "Chantilly maison au mascarpone et à la vanille",
+        "description": "Une chantilly maison ultra onctueuse et bien ferme, réalisée en quelques minutes avec de la crème entière, du mascarpone et de la vraie vanille.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7509164903500991766\" data-video-id=\"7509164903500991766\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7509164903500991766\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             1 L de crème entière liquide (au minimum 30 % de matière grasse)"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             500 g de mascarpone"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             100 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             2 gousses de vanille"
+            }
+        ],
+        "steps": [
+            "Fendez les gousses de vanille en deux et grattez les graines à l&rsquo;aide du dos d&rsquo;un couteau (conservez les gousses vides pour préparer du sucre vanillé maison).",
+            "Dans un grand saladier ou la cuve du robot, versez la crème liquide bien froide.",
+            "Ajoutez le mascarpone, les graines de vanille et le sucre.",
+            "Montez la crème au batteur électrique pendant 2 à 3 minutes, jusqu&rsquo;à obtenir une chantilly bien ferme et crémeuse."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie",
+            "Sans Gluten",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8579",
+        "title": "Pâte d&rsquo;amande maison",
+        "description": "Apprenez à réaliser facilement et rapidement votre propre pâte d&rsquo;amande maison en seulement 5 minutes avec trois ingrédients : de la poudre d&rsquo;amande, du sucre glace et du blanc d&rsquo;œuf.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7457238248713325826\" data-video-id=\"7457238248713325826\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7457238248713325826\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             150 g de poudre d&rsquo;amande"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             120 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             30 g de blanc d&rsquo;œuf"
+            }
+        ],
+        "steps": [
+            "Préchauffez votre four à 150 °C et faites torréfier la poudre d&rsquo;amande pendant 10 minutes.",
+            "Laissez refroidir, puis tamisez la poudre d&rsquo;amande avec le sucre glace.",
+            "Ajoutez le blanc d&rsquo;œuf et mélangez à l&rsquo;aide d&rsquo;une maryse ou directement à la main.",
+            "Formez une boule, puis un cylindre, et emballez-le dans du film étirable au contact pour le conserver au frais."
+        ],
+        "tags": [
+            "France",
+            "Healthy",
+            "Pas cher",
+            "pâtisserie",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8577",
+        "title": "Crème d&rsquo;amande à la pistache",
+        "description": "Une délicieuse crème d&rsquo;amande à la pistache, idéale pour garnir le fond d&rsquo;une tarte aux cerises et à la pistache.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7387706371971599649\" data-video-id=\"7387706371971599649\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7387706371971599649\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧈\n             14 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             9 g de sucre cassonade"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             16 g de poudre d&rsquo;amande"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             15 g d&rsquo;œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             4 g de pâte de pistache"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Poudre de pistache"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             Pistaches concassées"
+            }
+        ],
+        "steps": [
+            "Commencez par mélanger le beurre avec le sucre cassonade.",
+            "Une fois le mélange homogène, incorporez la moitié des poudres, puis tous les œufs.",
+            "Ajoutez ensuite le reste des poudres ainsi que la pâte de pistache et les pistaches concassées.",
+            "Transvasez la crème d&rsquo;amande à la pistache dans une poche à douille et conservez-la au réfrigérateur jusqu&rsquo;au montage de la tarte."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8575",
+        "title": "Crème mousseline pralinée",
+        "description": "Apprenez à réaliser la crème mousseline pralinée emblématique du Paris-Brest, une crème ultra gourmande, onctueuse et brillante.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7663897385927527712\" data-video-id=\"7663897385927527712\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7663897385927527712\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             400 g de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             70 g de crème liquide"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             95 g de jaunes d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             40 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             65 g de fécule de maïs"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             5 g de gélatine"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             170 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             250 g de praliné"
+            }
+        ],
+        "steps": [
+            "Faites chauffer le lait et la crème.",
+            "Pendant ce temps, blanchissez les jaunes d&rsquo;œufs avec le sucre et la fécule de maïs jusqu&rsquo;à obtenir une texture homogène.",
+            "Versez le mélange de crème et de lait chaud sur les œufs, puis reversez le tout dans la casserole.",
+            "Portez à ébullition pendant 1 à 2 minutes tout en mélangeant bien pour ne pas faire brûler le fond, afin d&rsquo;obtenir une crème pâtissière bien lissée et brillante.",
+            "Ajoutez le beurre coupé en petits dés et la gélatine, puis mélangez bien.",
+            "Incorporez une belle dose de praliné et mélangez à nouveau.",
+            "Placez la crème au réfrigérateur pendant toute une nuit.",
+            "Le lendemain, fouettez la préparation pour obtenir une crème mousseline légère et aérienne."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8573",
+        "title": "Dacquoise à la noisette",
+        "description": "Un biscuit dacquoise léger et aérien à la noisette, idéal pour la pâtisserie et la réalisation de bûches de Noël.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "glaces",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7308452625345744160\" data-video-id=\"7308452625345744160\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7308452625345744160\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             100g de blancs d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             30g de sucre semoule"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             70g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             70g de poudre de noisettes"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             30g de farine"
+            }
+        ],
+        "steps": [
+            "Monter les blancs d&rsquo;œufs en neige en les serrant progressivement avec le sucre semoule.",
+            "Tamiser ensemble le sucre glace, la poudre de noisettes et la farine.",
+            "Incorporer délicatement les poudres aux blancs en neige à l&rsquo;aide d&rsquo;une maryse.",
+            "Dresser la préparation et cuire selon les besoins de votre recette."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Glaces",
+            "Noël",
+            "Pas cher",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8571",
+        "title": "Pâte sablée artisanale",
+        "description": "Une délicieuse recette de pâte sablée traditionnelle réalisée avec de la farine, du sucre glace, de la poudre d&rsquo;amandes et du beurre bien froid, parfaite pour toutes vos tartes.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "glaces",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7639407006314417441\" data-video-id=\"7639407006314417441\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7639407006314417441\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             800 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             360 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             120 g de poudre d&rsquo;amandes blanches"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             400 g de beurre froid"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             3 œufs"
+            }
+        ],
+        "steps": [
+            "Mélangez la farine, le sucre glace et la poudre d&rsquo;amandes dans un récipient.",
+            "Ajoutez le beurre froid directement sorti du réfrigérateur et sablez le tout jusqu&rsquo;à obtenir une texture semblable à du sable.",
+            "Incorporez les œufs et mélangez juste ce qu&rsquo;il faut pour amalgamer la pâte.",
+            "Filmez la pâte et placez-la au réfrigérateur pour qu&rsquo;elle durcisse (vous pouvez aussi la couper en quatre portions et la congeler).",
+            "Étalez la pâte bien froide sur une épaisseur d&rsquo;environ 3 mm pour éviter qu&rsquo;elle ne casse.",
+            "Enfournez à 160 °C pendant 15 à 20 minutes."
+        ],
+        "tags": [
+            "France",
+            "Glaces",
+            "Pas cher",
+            "pâtisserie",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8569",
+        "title": "Meringue italienne parfaite",
+        "description": "Apprenez à réaliser une meringue italienne parfaite avec un sirop de sucre cuit au bon moment, idéale pour garnir vos tartes au citron et autres desserts.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7251996026607914267\" data-video-id=\"7251996026607914267\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7251996026607914267\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍯\n             250 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             80 g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             100 g de blancs d&rsquo;œufs"
+            }
+        ],
+        "steps": [
+            "Versez 100 g de blancs d&rsquo;œufs dans la cuve d&rsquo;un batteur et laissez-les de côté.",
+            "Dans une casserole, versez 80 g d&rsquo;eau et 250 g de sucre, puis portez à ébullition en surveillant la température avec un thermomètre.",
+            "Lorsque le mélange atteint 114°C, commencez à monter vos blancs d&rsquo;œufs à vitesse maximum.",
+            "Dès que le sirop atteint 121°C, versez-le en filet le long de la paroi de la cuve, jamais directement sur le fouet.",
+            "Battez à vitesse maximum pendant environ 10 minutes jusqu&rsquo;au refroidissement complet de la meringue et l&rsquo;obtention d&rsquo;un bec d&rsquo;oiseau.",
+            "Mettez la meringue dans une poche à douille pour l&rsquo;utiliser sur vos tartes."
+        ],
+        "tags": [
+            "France",
+            "pâtisserie",
+            "tarte"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8567",
+        "title": "Biscuit à la cuillère",
+        "description": "Apprenez à réaliser le biscuit à la cuillère parfait, léger et moelleux, grâce aux secrets de fabrication d&rsquo;un ancien candidat du Meilleur Pâtissier.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7468014240532565270\" data-video-id=\"7468014240532565270\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7468014240532565270\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             4 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             120 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             120 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             50 g de sucre glace"
+            }
+        ],
+        "steps": [
+            "Séparez les jaunes des blancs d&rsquo;œufs.",
+            "Montez les blancs en neige bien fermes.",
+            "Ajoutez le sucre en trois fois en battant bien entre chaque ajout pour obtenir une belle meringue française.",
+            "Incorporez les jaunes d&rsquo;œufs en plusieurs fois en mélangeant délicatement à la maryse pour ne pas casser la meringue.",
+            "Ajoutez la farine tamisée tout aussi délicatement.",
+            "Dressez la pâte en pochant ou en coulant sur une plaque bien beurrée ou recouverte de papier sulfurisé, puis saupoudrez généreusement de sucre glace.",
+            "Faites cuire 8 à 10 minutes à 180°C."
+        ],
+        "tags": [
+            "France",
+            "Pas cher",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8565",
+        "title": "Pâte feuilletée facile",
+        "description": "Apprenez à réaliser facilement une pâte feuilletée maison digne d&rsquo;une boulangerie grâce à cette méthode détaillée en plusieurs tours simples.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7228991282184555803\" data-video-id=\"7228991282184555803\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7228991282184555803\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🌾\n             450 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             150 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             225 g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             9 g de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             5 g de vinaigre blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             270 g de beurre pour le tourage"
+            }
+        ],
+        "steps": [
+            "Dans le bol d&rsquo;un robot muni de la feuille, mélangez la farine et les 150 g de beurre jusqu&rsquo;à obtenir une texture sablée semblable à de la poudre d&rsquo;amande.",
+            "Pesez l&rsquo;eau, le sel et le vinaigre blanc, puis mélangez bien pour dissoudre le sel.",
+            "Versez le mélange liquide dans le bol sur le sablage et mélangez brièvement pour obtenir une pâte homogène sans trop insérer d&rsquo;élasticité.",
+            "Formez une boule de pâte, tracez une croix sur le dessus pour faciliter le refroidissement et l&rsquo;étalage, filmez au contact et placez au réfrigérateur pendant environ une heure.",
+            "Tapotez le beurre de tourage (270 g) pour lui donner une forme carrée.",
+            "Étalez la détrempe en forme de croix en laissant le centre un peu plus épais pour éviter que le beurre ne perce, déposez le beurre au centre et rabattez les bords.",
+            "Tapotez et étalez la pâte sur une épaisseur d&rsquo;environ un centimètre en fleurant légèrement si nécessaire.",
+            "Pliez la pâte en trois comme un portefeuille pour réaliser un tour simple.",
+            "Répétez l&rsquo;opération pour obtenir deux tours simples, puis placez la pâte au réfrigérateur pendant une demi-heure.",
+            "Réitérez les tours simples par séries de deux, intercalés par des temps de repos de trente minutes au frais, jusqu&rsquo;à obtenir un total de six tours.",
+            "Laissez reposer la pâte feuilletée une nuit au réfrigérateur avant de l&rsquo;utiliser pour vos préparations."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
             "pâtisserie"
         ],
         "isFeatured": false,
