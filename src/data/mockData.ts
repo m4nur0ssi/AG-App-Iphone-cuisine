@@ -2,194 +2,274 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 27/12/2026 14:29:33
+ * Dernière mise à jour: 28/12/2026 10:59:44
  * Total: 1005 recettes
  */
-export const exportSyncId = "1798381773709";
+export const exportSyncId = "1798455584880";
 export const mockRecipes: Recipe[] = [
     {
-        "id": "8667",
-        "title": "Macarons à la meringue française",
-        "description": "Apprenez à réaliser de délicieux macarons maison avec la méthode de la meringue française, étape par étape, pour un résultat fin et gourmand.",
-        "image": "/images/recipe-placeholder.jpg",
+        "id": "8649",
+        "title": "Crème anglaise inratable",
+        "description": "Une délicieuse crème anglaise maison, facile à réaliser, parfumée à la vanille et parfaite pour accompagner tous vos desserts.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8649.webp&v=1798458023000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7497287423437671702\" data-video-id=\"7497287423437671702\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7497287423437671702\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍯\n             115 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             4 jaunes d&rsquo;œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             25 cl de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             Vanille en poudre"
+            }
+        ],
+        "steps": [
+            "Versez le lait dans une casserole en y ajoutant une petite pointe d&rsquo;eau pour éviter qu&rsquo;il n&rsquo;accroche au fond, puis faites-le chauffer.",
+            "Dans un récipient, mélangez les jaunes d&rsquo;œufs avec le sucre et la poudre de vanille, puis faites blanchir le mélange.",
+            "Versez une toute petite partie du lait chaud sur les jaunes pour les détendre et remonter leur température sans risquer de les cuire.",
+            "Ajoutez le reste du lait chaud et mélangez bien.",
+            "Reversez le tout dans la casserole et remettez en cuisson à feu doux en mélangeant constamment, notamment au fond de la casserole.",
+            "Utilisez de préférence une spatule souple (type Maryse) pour bien décoller les résidus de crème sur les bords et au fond.",
+            "Retirez du feu lorsque la crème est prête.",
+            "Refroidissez rapidement la crème en l&rsquo;éventant à l&rsquo;aide d&rsquo;une louche pour stopper la cuisson."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8651",
+        "title": "Coulis de fruits rouges",
+        "description": "Un délicieux coulis de fruits rouges maison, parfait pour garnir les panna cottas, cupcakes et buffets sucrés.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8651.webp&v=1798458012000",
         "category": "patisserie",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7400754738591026464\" data-video-id=\"7400754738591026464\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7400754738591026464\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7617404688714960150\" data-video-id=\"7617404688714960150\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7617404688714960150\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥜\n             120g de poudre d'amandes"
+                "name": "🥣\n             200 g de fruits rouges (frais ou surgelés)"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             120g de sucre glace"
+                "name": "🍯\n             60 g de sucre"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             120g de sucre blanc"
+                "name": "🍋\n             10 g de jus de citron"
             },
             {
                 "quantity": "",
-                "name": "🥚\n             100g de blanc d'œuf"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Du colorant alimentaire liquide rouge"
+                "name": "💧\n             30 g d&rsquo;eau"
             }
         ],
         "steps": [
-            "Commencer par tamiser la poudre d'amandes puis le sucre glace, et mélanger les deux ensemble.",
-            "Mixer ensuite les poudres quelques secondes dans un mixeur afin d'obtenir le résultat le plus fin possible.",
-            "Verser les blancs d'œufs dans un grand bol, ajouter la moitié du sucre puis commencer à battre au batteur électrique. Lorsque les blancs moussent, ajouter petit à petit le restant du sucre en 3 fois.",
-            "Il est important de bien fouetter (vitesse 1 du batteur électrique) entre chaque ajout de sucre. Le résultat d'une belle meringue demande de la patience.",
-            "Stopper le batteur lorsqu'il y a un bec d'oiseau dans la meringue.",
-            "Incorporer les poudres en une seule fois puis mélanger pour les intégrer entièrement à la meringue.",
-            "Ensuite, commencer à macaronner, c'est-à-dire ramener la pâte contre les parois du récipient en y mettant de l'énergie. Arrêter de macaronner lorsque la pâte forme une bande en soulevant la spatule.",
-            "Placer la pâte dans une poche à douille munie d'une douille lisse. Pocher les macarons sur une plaque recouverte de papier cuisson en les espaçant.",
-            "Préchauffer le four 10 minutes à 150°C, puis enfourner pendant 15 minutes à 150°C.",
-            "Laisser refroidir les macarons avant de les garnir de confiture de framboises ou de pâte à tartiner."
+            "Mettez tous les ingrédients dans une casserole.",
+            "Portez à ébullition et laissez cuire.",
+            "Mixez la préparation à l&rsquo;aide d&rsquo;un mixeur plongeant.",
+            "Passez le coulis au tamis pour éliminer les gros morceaux.",
+            "Laissez refroidir avant d&rsquo;utiliser."
+        ],
+        "tags": [
+            "Pas cher",
+            "pâtisserie",
+            "Sans Gluten",
+            "Sans lactose",
+            "Sauces",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8653",
+        "title": "Nappage neutre brillant pour gâteaux",
+        "description": "Un glaçage transparent ultra simple et rapide pour faire briller vos entremets et gâteaux.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8653.webp&v=1798458002000",
+        "category": "patisserie",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7599362861844122902\" data-video-id=\"7599362861844122902\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7599362861844122902\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "💧\n             300g d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             60g de sirop de glucose"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             110g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             12g de pectine NH nappage"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Quelques gouttes de jus de citron"
+            }
+        ],
+        "steps": [
+            "Faites chauffer l&rsquo;eau avec le sirop de glucose.",
+            "Mélangez le sucre avec la pectine.",
+            "Quand l&rsquo;eau et le glucose commencent à fumer, ajoutez le sucre et la pectine en pluie et en plusieurs fois tout en fouettant bien entre chaque ajout.",
+            "Portez le tout à bonne ébullition.",
+            "Hors du feu, ajoutez les gouttes de citron et fouettez une dernière fois.",
+            "Transvasez dans un récipient assez haut et étroit, puis mixez au mixeur plongeant jusqu&rsquo;à disparition des petites bulles.",
+            "Filmez au contact et laissez refroidir jusqu&rsquo;à une température de 35°C avant utilisation sur une préparation bien congelée."
         ],
         "tags": [
             "France",
+            "Pas cher",
             "pâtisserie",
-            "Sans Gluten"
+            "Sauces"
         ],
         "isFeatured": false,
         "isFavorite": false,
         "address": ""
     },
     {
-        "id": "8665",
-        "title": "Gâteau charlotte aux fraises sans cuisson",
-        "description": "Une délicieuse charlotte aux fraises fraîche et gourmande, préparée sans cuisson avec des biscuits à la cuillère, une crème mascarpone onctueuse et une ganache au chocolat blanc.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "glaces",
+        "id": "8655",
+        "title": "Sabayon classique",
+        "description": "Un délicieux sabayon crémeux et réconfortant, préparé traditionnellement au bain-marie avec des jaunes d&rsquo;œufs et du sucre, idéal pour accompagner vos desserts frais.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8655.webp&v=1798457992000",
+        "category": "desserts",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7352544075981114657\" data-video-id=\"7352544075981114657\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7352544075981114657\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7663528176848473377\" data-video-id=\"7663528176848473377\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7663528176848473377\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🧀\n             400 g de mascarpone"
+                "name": "🥚\n             4 jaunes d&rsquo;œufs frais"
             },
             {
                 "quantity": "",
-                "name": "🥛\n             16 g de stabilisant pour crème fouettée (2 sachets)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             8 g de sucre vanillé (1 sachet)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             40 g de sucre glace"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             250 ml de crème entière liquide (non montée)"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             100 ml de crème entière liquide"
-            },
-            {
-                "quantity": "",
-                "name": "🍫\n             175 g de chocolat blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🍓\n             150 g de fraises"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Biscuits à la cuillère"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             300 ml de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🥜\n             Pistaches non salées (pour la garniture)"
-            },
-            {
-                "quantity": "",
-                "name": "🍓\n             Fraises (pour la garniture)"
+                "name": "🍯\n             70 g de sucre"
             }
         ],
         "steps": [
-            "Placer le mascarpone, le stabilisant pour crème fouettée, le sucre vanillé et le sucre glace dans un grand bol. Mélanger pendant 1 minute.",
-            "Ajouter progressivement les 250 ml de crème entière et battre jusqu&rsquo;à obtention d&rsquo;une texture ferme.",
-            "Laver les fraises et les couper en morceaux.",
-            "Couper les biscuits à la cuillère à la hauteur souhaitée de votre moule à charnière. Tremper brièvement chaque biscuit dans le lait.",
-            "Disposer les biscuits le long des bords du moule à charnière, puis tapisser le fond.",
-            "Fauffer les 100 ml de crème entière presque jusqu&rsquo;à ébullition. Ajouter les morceaux de chocolat blanc (175 g), laisser reposer 1 minute, puis mélanger jusqu&rsquo;à l&rsquo;obtention d&rsquo;une texture lisse. Réserver 60 grammes.",
-            "Pocher une couche de crème et l&rsquo;étaler uniformément. Ajouter une partie des morceaux de fraises et verser une partie du chocolat blanc (60 grammes) par-dessus.",
-            "Pocher une nouvelle couche de crème et lisser la surface. Tremper brièvement les biscuits restants dans le lait et les disposer sur la crème. Ajouter les morceaux de fraises restants, puis recouvrir d&rsquo;une dernière couche de crème en lissant bien.",
-            "Faire chauffer la ganache au chocolat blanc restante, puis la verser uniformément sur la crème.",
-            "Couvrir le gâteau et le placer au réfrigérateur pour qu&rsquo;il prenne, de préférence pendant toute une nuit."
+            "Préparez un bain-marie en veillant à ce que l&rsquo;eau ne touche pas le fond du bol, seule la vapeur doit chauffer.",
+            "Séparez les jaunes des blancs d&rsquo;œufs.",
+            "Placez les jaunes d&rsquo;œufs et le sucre dans le bol au-dessus du bain-marie.",
+            "Fouettez vigoureusement la préparation jusqu&rsquo;à l&rsquo;obtention d&rsquo;une texture bien épaisse et onctueuse.",
+            "Retirez le bol du feu et continuez de fouetter jusqu&rsquo;à refroidissement complet ou jusqu&rsquo;à ce que le mélange soit tiède pour donner plus de corps au sabayon.",
+            "Dressez le sabayon et passez un coup de chalumeau sur le dessus pour ajouter une touche gourmande, puis servez-le de préférence sur un accompagnement très frais."
         ],
         "tags": [
-            "Glaces",
-            "pâtisserie",
-            "Voilà l'été"
+            "C'est l'hiver",
+            "France",
+            "pâtisserie"
         ],
         "isFeatured": false,
         "isFavorite": false,
         "address": ""
     },
     {
-        "id": "8663",
-        "title": "Chocolat Royal (Trianon)",
-        "description": "Un entremets classique de la pâtisserie française composé d&rsquo;une dacquoise aux amandes, d&rsquo;un croustillant praliné aux crêpes dentelles et d&rsquo;une mousse au chocolat onctueuse sans gélatine.",
-        "image": "/images/recipe-placeholder.jpg",
+        "id": "8657",
+        "title": "Glace royale pour décor de biscuits de Noël",
+        "description": "Apprenez à préparer une glace royale parfaite avec deux textures différentes pour réaliser des décors et des motifs infinis sur vos biscuits de Noël.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8657.webp&v=1798457985000",
         "category": "patisserie",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7666130654597238049\" data-video-id=\"7666130654597238049\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7666130654597238049\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7584400726294678806\" data-video-id=\"7584400726294678806\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7584400726294678806\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥚\n             90 g de blancs d&rsquo;œufs"
+                "name": "🥚\n             1 blanc d'œuf"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             30 g de sucre"
+                "name": "🍋\n             1 cuillère à soupe de jus de citron"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             80 g de poudre d&rsquo;amandes"
+                "name": "🍯\n             5 cuillères à soupe de sucre glace"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             80 g de sucre glace"
+                "name": "🥣\n             Colorant en gel (optionnel)"
+            }
+        ],
+        "steps": [
+            "Mélanger tous les ingrédients ensemble et ajuster la quantité de sucre glace pour obtenir une texture épaisse mais encore fluide.",
+            "Si besoin, colorer le glaçage avec du colorant en gel puis placer dans une poche à douille en coupant finement l'extrémité.",
+            "Utiliser cette première texture pour réaliser des motifs, des contours et des remplissages (pour ces derniers, secouer avec un cure-dent pour chasser les bulles d'air).",
+            "Pour réaliser des motifs épais et de beaux effets de pochage, remettre le glaçage dans un saladier puis le fouetter jusqu'à ce qu'il soit bien épais.",
+            "Placer dans une poche à douille avec la douille de votre choix et réaliser les motifs."
+        ],
+        "tags": [
+            "Noël",
+            "Pas cher",
+            "pâtisserie",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8659",
+        "title": "Gâteau opéra au café",
+        "description": "Apprenez à réaliser l&rsquo;un des entremets les plus emblématiques de la pâtisserie française : le célèbre gâteau opéra, associant des biscuits Joconde imbibés de café, une crème au beurre au café et une ganache au chocolat.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8659.webp&v=1798457978000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7514697158126243094\" data-video-id=\"7514697158126243094\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7514697158126243094\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍫\n             240 g de chocolat noir"
             },
             {
                 "quantity": "",
-                "name": "🌾\n             20 g de farine"
+                "name": "🥛\n             160 g de crème fraîche 35 %"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             200 g de praliné"
+                "name": "🧈\n             70 g de beurre"
             },
             {
                 "quantity": "",
-                "name": "🥛\n             80 g de chocolat au lait fondu"
+                "name": "🍯\n             220 g de sucre"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             100 g de crêpes dentelles émiettées"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             250 g de lait"
+                "name": "💧\n             80 g d&rsquo;eau"
             },
             {
                 "quantity": "",
@@ -197,32 +277,33 @@ export const mockRecipes: Recipe[] = [
             },
             {
                 "quantity": "",
-                "name": "🍯\n             40 g de sucre"
+                "name": "🧈\n             400 g de beurre (pour la crème au beurre)"
             },
             {
                 "quantity": "",
-                "name": "🍫\n             250 g de chocolat noir (64-70 %)"
+                "name": "🥣\n             Extrait de café ou arôme café"
             },
             {
                 "quantity": "",
-                "name": "🥛\n             450 g de crème liquide entière 35 % MG"
+                "name": "🥣\n             1 biscuit Joconde"
             },
             {
                 "quantity": "",
-                "name": "🍫\n             Cacao en poudre"
+                "name": "🥣\n             300 g de café très fort"
             }
         ],
         "steps": [
-            "Monter les blancs d&rsquo;œufs avec le sucre, puis incorporer délicatement les poudres tamisées (poudre d&rsquo;amandes, sucre glace, farine).",
-            "Étaler l&rsquo;appareil à dacquoise dans un cercle de 20 cm et cuire à 170 °C pendant 15 à 18 minutes.",
-            "Mélanger le praliné, le chocolat au lait fondu et les crêpes dentelles émiettées pour former le croustillant praliné, puis l&rsquo;étaler sur la dacquoise refroidie et réserver au frais.",
-            "Réaliser une crème anglaise avec le lait, les jaunes d&rsquo;œufs et le sucre en cuisant à 82-84 °C.",
-            "Verser la crème anglaise sur le chocolat noir haché et mélanger.",
-            "Laisser refroidir à 35-38 °C puis incorporer délicatement la crème montée souple pour obtenir la mousse au chocolat.",
-            "Monter l&rsquo;entremets en ajoutant la mousse au chocolat par-dessus le croustillant, lisser et laisser prendre une nuit au réfrigérateur ou 4 à 6 heures au congélateur.",
-            "Saupoudrer de cacao en poudre avant de servir."
+            "Faites chauffer la crème fraîche dans une casserole jusqu&rsquo;à ébullition, puis versez-la en plusieurs fois sur le chocolat noir. Mélangez pour obtenir une ganache parfaitement lisse, puis ajoutez le beurre et mélangez de nouveau. Mettez de côté à température ambiante.",
+            "Préparez la crème au beurre en portant le sucre et l&rsquo;eau à ébullition pour obtenir un sirop à 121 °C. En parallèle, commencez à monter les jaunes d&rsquo;œufs au batteur.",
+            "Versez le sirop délicatement sur les jaunes d&rsquo;œufs tout en fouettant, et laissez tourner jusqu&rsquo;à complet refroidissement.",
+            "Ajoutez le beurre pommade et fouettez à nouveau pendant dix bonnes minutes, puis terminez en incorporant l&rsquo;arôme de café et laissez tourner environ cinq minutes.",
+            "Pour le montage, placez un biscuit Joconde dans un cadre et imbibez-le très généreusement de café bien fort.",
+            "Étalez une fine couche de crème au beurre (environ un centimètre) sur le biscuit, puis placez au frais quelques instants.",
+            "Étalez ensuite une fine couche de ganache par-dessus et remettez au frais environ dix minutes.",
+            "Répétez l&rsquo;opération avec un second biscuit Joconde, de la crème au beurre et de la ganache, puis placez l&rsquo;entremet au frais pendant au moins trois heures avant de le déguster."
         ],
         "tags": [
+            "C'est l'hiver",
             "France",
             "pâtisserie"
         ],
@@ -234,7 +315,7 @@ export const mockRecipes: Recipe[] = [
         "id": "8661",
         "title": "Gâteau Forêt-Noire",
         "description": "Un gâteau Forêt-Noire traditionnel et gourmand, composé de génoise au cacao, de cerises acidulées, de chantilly légère et de copeaux de chocolat.",
-        "image": "/images/recipe-placeholder.jpg",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8661.webp&v=1798457972000",
         "category": "glaces",
         "difficulty": "moyen",
         "prepTime": 15,
@@ -351,36 +432,52 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8659",
-        "title": "Gâteau opéra au café",
-        "description": "Apprenez à réaliser l&rsquo;un des entremets les plus emblématiques de la pâtisserie française : le célèbre gâteau opéra, associant des biscuits Joconde imbibés de café, une crème au beurre au café et une ganache au chocolat.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
+        "id": "8663",
+        "title": "Chocolat Royal (Trianon)",
+        "description": "Un entremets classique de la pâtisserie française composé d&rsquo;une dacquoise aux amandes, d&rsquo;un croustillant praliné aux crêpes dentelles et d&rsquo;une mousse au chocolat onctueuse sans gélatine.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8663.webp&v=1798457964000",
+        "category": "patisserie",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7514697158126243094\" data-video-id=\"7514697158126243094\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7514697158126243094\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7666130654597238049\" data-video-id=\"7666130654597238049\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7666130654597238049\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🍫\n             240 g de chocolat noir"
+                "name": "🥚\n             90 g de blancs d&rsquo;œufs"
             },
             {
                 "quantity": "",
-                "name": "🥛\n             160 g de crème fraîche 35 %"
+                "name": "🍯\n             30 g de sucre"
             },
             {
                 "quantity": "",
-                "name": "🧈\n             70 g de beurre"
+                "name": "🥣\n             80 g de poudre d&rsquo;amandes"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             220 g de sucre"
+                "name": "🍯\n             80 g de sucre glace"
             },
             {
                 "quantity": "",
-                "name": "💧\n             80 g d&rsquo;eau"
+                "name": "🌾\n             20 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             200 g de praliné"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             80 g de chocolat au lait fondu"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             100 g de crêpes dentelles émiettées"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             250 g de lait"
             },
             {
                 "quantity": "",
@@ -388,33 +485,32 @@ export const mockRecipes: Recipe[] = [
             },
             {
                 "quantity": "",
-                "name": "🧈\n             400 g de beurre (pour la crème au beurre)"
+                "name": "🍯\n             40 g de sucre"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             Extrait de café ou arôme café"
+                "name": "🍫\n             250 g de chocolat noir (64-70 %)"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             1 biscuit Joconde"
+                "name": "🥛\n             450 g de crème liquide entière 35 % MG"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             300 g de café très fort"
+                "name": "🍫\n             Cacao en poudre"
             }
         ],
         "steps": [
-            "Faites chauffer la crème fraîche dans une casserole jusqu&rsquo;à ébullition, puis versez-la en plusieurs fois sur le chocolat noir. Mélangez pour obtenir une ganache parfaitement lisse, puis ajoutez le beurre et mélangez de nouveau. Mettez de côté à température ambiante.",
-            "Préparez la crème au beurre en portant le sucre et l&rsquo;eau à ébullition pour obtenir un sirop à 121 °C. En parallèle, commencez à monter les jaunes d&rsquo;œufs au batteur.",
-            "Versez le sirop délicatement sur les jaunes d&rsquo;œufs tout en fouettant, et laissez tourner jusqu&rsquo;à complet refroidissement.",
-            "Ajoutez le beurre pommade et fouettez à nouveau pendant dix bonnes minutes, puis terminez en incorporant l&rsquo;arôme de café et laissez tourner environ cinq minutes.",
-            "Pour le montage, placez un biscuit Joconde dans un cadre et imbibez-le très généreusement de café bien fort.",
-            "Étalez une fine couche de crème au beurre (environ un centimètre) sur le biscuit, puis placez au frais quelques instants.",
-            "Étalez ensuite une fine couche de ganache par-dessus et remettez au frais environ dix minutes.",
-            "Répétez l&rsquo;opération avec un second biscuit Joconde, de la crème au beurre et de la ganache, puis placez l&rsquo;entremet au frais pendant au moins trois heures avant de le déguster."
+            "Monter les blancs d&rsquo;œufs avec le sucre, puis incorporer délicatement les poudres tamisées (poudre d&rsquo;amandes, sucre glace, farine).",
+            "Étaler l&rsquo;appareil à dacquoise dans un cercle de 20 cm et cuire à 170 °C pendant 15 à 18 minutes.",
+            "Mélanger le praliné, le chocolat au lait fondu et les crêpes dentelles émiettées pour former le croustillant praliné, puis l&rsquo;étaler sur la dacquoise refroidie et réserver au frais.",
+            "Réaliser une crème anglaise avec le lait, les jaunes d&rsquo;œufs et le sucre en cuisant à 82-84 °C.",
+            "Verser la crème anglaise sur le chocolat noir haché et mélanger.",
+            "Laisser refroidir à 35-38 °C puis incorporer délicatement la crème montée souple pour obtenir la mousse au chocolat.",
+            "Monter l&rsquo;entremets en ajoutant la mousse au chocolat par-dessus le croustillant, lisser et laisser prendre une nuit au réfrigérateur ou 4 à 6 heures au congélateur.",
+            "Saupoudrer de cacao en poudre avant de servir."
         ],
         "tags": [
-            "C'est l'hiver",
             "France",
             "pâtisserie"
         ],
@@ -423,232 +519,136 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8657",
-        "title": "Glace royale pour décor de biscuits de Noël",
-        "description": "Apprenez à préparer une glace royale parfaite avec deux textures différentes pour réaliser des décors et des motifs infinis sur vos biscuits de Noël.",
-        "image": "/images/recipe-placeholder.jpg",
+        "id": "8665",
+        "title": "Gâteau charlotte aux fraises sans cuisson",
+        "description": "Une délicieuse charlotte aux fraises fraîche et gourmande, préparée sans cuisson avec des biscuits à la cuillère, une crème mascarpone onctueuse et une ganache au chocolat blanc.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8665.webp&v=1798457958000",
+        "category": "glaces",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7352544075981114657\" data-video-id=\"7352544075981114657\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7352544075981114657\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🧀\n             400 g de mascarpone"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             16 g de stabilisant pour crème fouettée (2 sachets)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             8 g de sucre vanillé (1 sachet)"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             40 g de sucre glace"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             250 ml de crème entière liquide (non montée)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             100 ml de crème entière liquide"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             175 g de chocolat blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🍓\n             150 g de fraises"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Biscuits à la cuillère"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             300 ml de lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             Pistaches non salées (pour la garniture)"
+            },
+            {
+                "quantity": "",
+                "name": "🍓\n             Fraises (pour la garniture)"
+            }
+        ],
+        "steps": [
+            "Placer le mascarpone, le stabilisant pour crème fouettée, le sucre vanillé et le sucre glace dans un grand bol. Mélanger pendant 1 minute.",
+            "Ajouter progressivement les 250 ml de crème entière et battre jusqu&rsquo;à obtention d&rsquo;une texture ferme.",
+            "Laver les fraises et les couper en morceaux.",
+            "Couper les biscuits à la cuillère à la hauteur souhaitée de votre moule à charnière. Tremper brièvement chaque biscuit dans le lait.",
+            "Disposer les biscuits le long des bords du moule à charnière, puis tapisser le fond.",
+            "Fauffer les 100 ml de crème entière presque jusqu&rsquo;à ébullition. Ajouter les morceaux de chocolat blanc (175 g), laisser reposer 1 minute, puis mélanger jusqu&rsquo;à l&rsquo;obtention d&rsquo;une texture lisse. Réserver 60 grammes.",
+            "Pocher une couche de crème et l&rsquo;étaler uniformément. Ajouter une partie des morceaux de fraises et verser une partie du chocolat blanc (60 grammes) par-dessus.",
+            "Pocher une nouvelle couche de crème et lisser la surface. Tremper brièvement les biscuits restants dans le lait et les disposer sur la crème. Ajouter les morceaux de fraises restants, puis recouvrir d&rsquo;une dernière couche de crème en lissant bien.",
+            "Faire chauffer la ganache au chocolat blanc restante, puis la verser uniformément sur la crème.",
+            "Couvrir le gâteau et le placer au réfrigérateur pour qu&rsquo;il prenne, de préférence pendant toute une nuit."
+        ],
+        "tags": [
+            "Glaces",
+            "pâtisserie",
+            "Voilà l'été"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8667",
+        "title": "Macarons à la meringue française",
+        "description": "Apprenez à réaliser de délicieux macarons maison avec la méthode de la meringue française, étape par étape, pour un résultat fin et gourmand.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8667.webp&v=1798457950000",
         "category": "patisserie",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7584400726294678806\" data-video-id=\"7584400726294678806\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7584400726294678806\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7400754738591026464\" data-video-id=\"7400754738591026464\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7400754738591026464\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥚\n             1 blanc d'œuf"
+                "name": "🥜\n             120g de poudre d'amandes"
             },
             {
                 "quantity": "",
-                "name": "🍋\n             1 cuillère à soupe de jus de citron"
+                "name": "🍯\n             120g de sucre glace"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             5 cuillères à soupe de sucre glace"
+                "name": "🍯\n             120g de sucre blanc"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             Colorant en gel (optionnel)"
+                "name": "🥚\n             100g de blanc d'œuf"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Du colorant alimentaire liquide rouge"
             }
         ],
         "steps": [
-            "Mélanger tous les ingrédients ensemble et ajuster la quantité de sucre glace pour obtenir une texture épaisse mais encore fluide.",
-            "Si besoin, colorer le glaçage avec du colorant en gel puis placer dans une poche à douille en coupant finement l'extrémité.",
-            "Utiliser cette première texture pour réaliser des motifs, des contours et des remplissages (pour ces derniers, secouer avec un cure-dent pour chasser les bulles d'air).",
-            "Pour réaliser des motifs épais et de beaux effets de pochage, remettre le glaçage dans un saladier puis le fouetter jusqu'à ce qu'il soit bien épais.",
-            "Placer dans une poche à douille avec la douille de votre choix et réaliser les motifs."
-        ],
-        "tags": [
-            "Noël",
-            "Pas cher",
-            "pâtisserie",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8655",
-        "title": "Sabayon classique",
-        "description": "Un délicieux sabayon crémeux et réconfortant, préparé traditionnellement au bain-marie avec des jaunes d&rsquo;œufs et du sucre, idéal pour accompagner vos desserts frais.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7663528176848473377\" data-video-id=\"7663528176848473377\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7663528176848473377\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥚\n             4 jaunes d&rsquo;œufs frais"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             70 g de sucre"
-            }
-        ],
-        "steps": [
-            "Préparez un bain-marie en veillant à ce que l&rsquo;eau ne touche pas le fond du bol, seule la vapeur doit chauffer.",
-            "Séparez les jaunes des blancs d&rsquo;œufs.",
-            "Placez les jaunes d&rsquo;œufs et le sucre dans le bol au-dessus du bain-marie.",
-            "Fouettez vigoureusement la préparation jusqu&rsquo;à l&rsquo;obtention d&rsquo;une texture bien épaisse et onctueuse.",
-            "Retirez le bol du feu et continuez de fouetter jusqu&rsquo;à refroidissement complet ou jusqu&rsquo;à ce que le mélange soit tiède pour donner plus de corps au sabayon.",
-            "Dressez le sabayon et passez un coup de chalumeau sur le dessus pour ajouter une touche gourmande, puis servez-le de préférence sur un accompagnement très frais."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "France",
-            "pâtisserie"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8653",
-        "title": "Nappage neutre brillant pour gâteaux",
-        "description": "Un glaçage transparent ultra simple et rapide pour faire briller vos entremets et gâteaux.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "patisserie",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7599362861844122902\" data-video-id=\"7599362861844122902\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7599362861844122902\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "💧\n             300g d&rsquo;eau"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             60g de sirop de glucose"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             110g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             12g de pectine NH nappage"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             Quelques gouttes de jus de citron"
-            }
-        ],
-        "steps": [
-            "Faites chauffer l&rsquo;eau avec le sirop de glucose.",
-            "Mélangez le sucre avec la pectine.",
-            "Quand l&rsquo;eau et le glucose commencent à fumer, ajoutez le sucre et la pectine en pluie et en plusieurs fois tout en fouettant bien entre chaque ajout.",
-            "Portez le tout à bonne ébullition.",
-            "Hors du feu, ajoutez les gouttes de citron et fouettez une dernière fois.",
-            "Transvasez dans un récipient assez haut et étroit, puis mixez au mixeur plongeant jusqu&rsquo;à disparition des petites bulles.",
-            "Filmez au contact et laissez refroidir jusqu&rsquo;à une température de 35°C avant utilisation sur une préparation bien congelée."
+            "Commencer par tamiser la poudre d'amandes puis le sucre glace, et mélanger les deux ensemble.",
+            "Mixer ensuite les poudres quelques secondes dans un mixeur afin d'obtenir le résultat le plus fin possible.",
+            "Verser les blancs d'œufs dans un grand bol, ajouter la moitié du sucre puis commencer à battre au batteur électrique. Lorsque les blancs moussent, ajouter petit à petit le restant du sucre en 3 fois.",
+            "Il est important de bien fouetter (vitesse 1 du batteur électrique) entre chaque ajout de sucre. Le résultat d'une belle meringue demande de la patience.",
+            "Stopper le batteur lorsqu'il y a un bec d'oiseau dans la meringue.",
+            "Incorporer les poudres en une seule fois puis mélanger pour les intégrer entièrement à la meringue.",
+            "Ensuite, commencer à macaronner, c'est-à-dire ramener la pâte contre les parois du récipient en y mettant de l'énergie. Arrêter de macaronner lorsque la pâte forme une bande en soulevant la spatule.",
+            "Placer la pâte dans une poche à douille munie d'une douille lisse. Pocher les macarons sur une plaque recouverte de papier cuisson en les espaçant.",
+            "Préchauffer le four 10 minutes à 150°C, puis enfourner pendant 15 minutes à 150°C.",
+            "Laisser refroidir les macarons avant de les garnir de confiture de framboises ou de pâte à tartiner."
         ],
         "tags": [
             "France",
-            "Pas cher",
             "pâtisserie",
-            "Sauces"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8651",
-        "title": "Coulis de fruits rouges",
-        "description": "Un délicieux coulis de fruits rouges maison, parfait pour garnir les panna cottas, cupcakes et buffets sucrés.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "patisserie",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7617404688714960150\" data-video-id=\"7617404688714960150\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7617404688714960150\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥣\n             200 g de fruits rouges (frais ou surgelés)"
-            },
-            {
-                "quantity": "",
-                "name": "🍯\n             60 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🍋\n             10 g de jus de citron"
-            },
-            {
-                "quantity": "",
-                "name": "💧\n             30 g d&rsquo;eau"
-            }
-        ],
-        "steps": [
-            "Mettez tous les ingrédients dans une casserole.",
-            "Portez à ébullition et laissez cuire.",
-            "Mixez la préparation à l&rsquo;aide d&rsquo;un mixeur plongeant.",
-            "Passez le coulis au tamis pour éliminer les gros morceaux.",
-            "Laissez refroidir avant d&rsquo;utiliser."
-        ],
-        "tags": [
-            "Pas cher",
-            "pâtisserie",
-            "Sans Gluten",
-            "Sans lactose",
-            "Sauces",
-            "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8649",
-        "title": "Crème anglaise inratable",
-        "description": "Une délicieuse crème anglaise maison, facile à réaliser, parfumée à la vanille et parfaite pour accompagner tous vos desserts.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7497287423437671702\" data-video-id=\"7497287423437671702\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7497287423437671702\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍯\n             115 g de sucre"
-            },
-            {
-                "quantity": "",
-                "name": "🥚\n             4 jaunes d&rsquo;œufs"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             25 cl de lait"
-            },
-            {
-                "quantity": "",
-                "name": "🍦\n             Vanille en poudre"
-            }
-        ],
-        "steps": [
-            "Versez le lait dans une casserole en y ajoutant une petite pointe d&rsquo;eau pour éviter qu&rsquo;il n&rsquo;accroche au fond, puis faites-le chauffer.",
-            "Dans un récipient, mélangez les jaunes d&rsquo;œufs avec le sucre et la poudre de vanille, puis faites blanchir le mélange.",
-            "Versez une toute petite partie du lait chaud sur les jaunes pour les détendre et remonter leur température sans risquer de les cuire.",
-            "Ajoutez le reste du lait chaud et mélangez bien.",
-            "Reversez le tout dans la casserole et remettez en cuisson à feu doux en mélangeant constamment, notamment au fond de la casserole.",
-            "Utilisez de préférence une spatule souple (type Maryse) pour bien décoller les résidus de crème sur les bords et au fond.",
-            "Retirez du feu lorsque la crème est prête.",
-            "Refroidissez rapidement la crème en l&rsquo;éventant à l&rsquo;aide d&rsquo;une louche pour stopper la cuisson."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "France",
-            "pâtisserie"
+            "Sans Gluten"
         ],
         "isFeatured": false,
         "isFavorite": false,
