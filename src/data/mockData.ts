@@ -2,11 +2,311 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 28/12/2026 10:59:44
- * Total: 1005 recettes
+ * Dernière mise à jour: 29/12/2026 00:44:39
+ * Total: 1009 recettes
  */
-export const exportSyncId = "1798455584880";
+export const exportSyncId = "1798505079528";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8685",
+        "title": "Brownies de Noël",
+        "description": "Des brownies ultra-fondants et chocolatés aux allures de Noël, sublimés par une coque en chocolat croquant réalisée dans des moules en silicone.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7723650301026192679\" data-video-id=\"7723650301026192679\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7723650301026192679\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍫\n             200 g de chocolat noir"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             110 g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             50 g d&rsquo;eau chaude"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             50 g de cassonade"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             110 g de sucre"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             2 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🍦\n             1 c. à c. d&rsquo;extrait de vanille"
+            },
+            {
+                "quantity": "",
+                "name": "🌾\n             65 g de farine"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             20 g de cacao en poudre non sucré"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 pincée de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             Environ 150 g de chocolat au lait ou de chocolat noir (pour les coques)"
+            }
+        ],
+        "steps": [
+            "Préparez la pâte à brownie en mélangeant le chocolat noir fondu avec le beurre, l&rsquo;eau chaude, la cassonade et le sucre.",
+            "Ajoutez les œufs et l&rsquo;extrait de vanille, puis incorporez la farine, le cacao en poudre et la pincée de sel.",
+            "Réalisez les coques en chocolat en nappant l&rsquo;intérieur de vos empreintes en silicone avec du chocolat fondu.",
+            "Versez la pâte à brownie par-dessus dans les empreintes.",
+            "Faites cuire, laissez refroidir et patientez avant le démoulage."
+        ],
+        "tags": [
+            "chocolat",
+            "Noël",
+            "pâtisserie"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8683",
+        "title": "Œufs gratinés",
+        "description": "Des œufs durs nappés d&rsquo;une sauce crémeuse à la tomate et à l&rsquo;échalote, recouverts de mozzarella et passés au four pour un résultat bien gratiné.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "entrees",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7714353355975298343\" data-video-id=\"7714353355975298343\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7714353355975298343\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             3 œufs"
+            },
+            {
+                "quantity": "",
+                "name": "🧈\n             20g de beurre"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 échalote"
+            },
+            {
+                "quantity": "",
+                "name": "🍅\n             1 c. à café de concentré de tomate"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             20 cl de crème fleurette"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             100 ml d&rsquo;eau"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             Ail"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Mozzarella râpée"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            }
+        ],
+        "steps": [
+            "Commencez par faire cuire les œufs dans une casserole d&rsquo;eau bouillante avec un peu de sel.",
+            "Dans une poêle, faites fondre le beurre puis faites revenir l&rsquo;échalote finement émincée.",
+            "Ajoutez le concentré de tomate et laissez cuire quelques secondes sans le faire brûler.",
+            "Versez un peu d&rsquo;eau, salez, poivrez et ajoutez un peu d&rsquo;ail. Incorporez ensuite la crème fleurette et laissez mijoter jusqu&rsquo;à obtenir une sauce veloutée et légèrement épaissie.",
+            "Une fois les œufs cuits, coupez-les en deux et disposez-les dans un plat allant au four.",
+            "Versez généreusement la sauce à la crème sur les œufs, puis saupoudrez de mozzarella râpée.",
+            "Enfournez à 200 °C jusqu&rsquo;à ce que le dessus soit bien gratiné et doré. Servez bien chaud !"
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Entrées",
+            "Gratins"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8681",
+        "title": "Soupe de gyoza et nouilles udon au curry rouge",
+        "description": "Une soupe réconfortante et rapide pour l&rsquo;hiver, composée de nouilles udon, de gyozas dorés, de lait de coco et de pâte de curry rouge.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7710292369417014561\" data-video-id=\"7710292369417014561\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7710292369417014561\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             200 g de nouilles udon"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             4 gyozas"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 cuillère à soupe de pâte de curry rouge"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             200 ml de lait de coco"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             200 ml de bouillon de volaille"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 gousse d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             1 cuillère à café de sauce soja"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             Toppings au choix : œuf mollet, edamames, cébette, graines de sésame, huile piquante"
+            }
+        ],
+        "steps": [
+            "Faites dorer les gyozas dans une poêle pendant quelques minutes, puis versez un filet d&rsquo;eau pour finaliser la cuisson à couvert pendant environ 5 minutes. Réservez-les.",
+            "Dans la même poêle, faites revenir la gousse d&rsquo;ail avec la pâte de curry rouge.",
+            "Versez le bouillon de volaille et le lait de coco, puis mélangez bien pour obtenir un mélange homogène.",
+            "Ajoutez les nouilles udon et laissez-les cuire quelques minutes le temps qu&rsquo;elles se détachent avec la chaleur.",
+            "Ajoutez un peu de sauce soja.",
+            "Servez la soupe bien chaude en y ajoutant les gyozas réservés ainsi que les toppings de votre choix (œuf mollet, edamames, cébette, sésame et huile piquante)."
+        ],
+        "tags": [
+            "Asie",
+            "C'est l'hiver",
+            "épicé",
+            "Soupes"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8679",
+        "title": "Poulet sauce miel et moutarde",
+        "description": "Découvrez une recette ultra gourmande de hauts de cuisse de poulet marinés, saisis à la poêle puis mijotés dans une sauce crémeuse et onctueuse au miel, à la moutarde et au vin blanc.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7723616630189722913\" data-video-id=\"7723616630189722913\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7723616630189722913\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍗\n             6 hauts de cuisse de poulet désossés"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             ½ oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             2 gousses d&rsquo;ail"
+            },
+            {
+                "quantity": "",
+                "name": "🥫\n             2 cuillères à soupe de moutarde de Dijon"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             2 cuillères à soupe de miel"
+            },
+            {
+                "quantity": "",
+                "name": "💧\n             100 ml de vin blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🍗\n             200 ml de bouillon de poulet"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             100 ml de crème liquide entière"
+            },
+            {
+                "quantity": "",
+                "name": "🌿\n             Persil frais"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel et poivre noir"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 c. à café de paprika doux"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 c. à café d&rsquo;ail en poudre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 c. à café de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             ½ c. à café de poivre noir"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d&rsquo;olive vierge extra"
+            }
+        ],
+        "steps": [
+            "Assaisonnez les hauts de cuisse de poulet avec le paprika, l&rsquo;ail en poudre, le sel, le poivre et un filet d&rsquo;huile d&rsquo;olive. Mélangez bien et laissez mariner deux heures au frais.",
+            "Faites dorer le poulet dans une poêle à feu vif des deux côtés, puis réservez-le.",
+            "Dans la même poêle, faites revenir l&rsquo;oignon et l&rsquo;ail finement hachés.",
+            "Déglacez avec le vin blanc et laissez réduire à feu vif.",
+            "Ajoutez la moutarde et le miel, mélangez bien, puis remettez le poulet dans la poêle.",
+            "Versez le bouillon de poulet, couvrez et laissez mijoter à feu doux pendant environ 20 minutes.",
+            "Ajoutez la crème liquide et laissez épaissir à feu moyen jusqu&rsquo;à l&rsquo;obtention d&rsquo;une sauce bien onctueuse.",
+            "Parsemez de persil frais avant de servir."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "France",
+            "Pas cher",
+            "Plats"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8649",
         "title": "Crème anglaise inratable",
