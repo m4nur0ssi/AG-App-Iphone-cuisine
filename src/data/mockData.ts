@@ -2,16 +2,55 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 30/12/2026 17:02:00
- * Total: 1012 recettes
+ * Dernière mise à jour: 30/12/2026 18:22:14
+ * Total: 1016 recettes
  */
-export const exportSyncId = "1798650120571";
+export const exportSyncId = "1798654934931";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8691",
+        "title": "Riz blanc cuit à la vapeur",
+        "description": "Apprenez à cuire le riz blanc parfaitement grâce à une méthode simple par absorption et cuisson vapeur.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8691.webp&v=1798657180000",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7588229040767536406\" data-video-id=\"7588229040767536406\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7588229040767536406\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍚\n             Riz"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Eau"
+            }
+        ],
+        "steps": [
+            "Lavez le riz à l&rsquo;eau claire en répétant l&rsquo;opération entre 3 et 5 fois jusqu&rsquo;à ce que l&rsquo;eau soit limpide.",
+            "Versez la dose de riz dans une casserole, puis ajoutez 1 dose et demie d&rsquo;eau pour 1 dose de riz.",
+            "Portez l&rsquo;eau à ébullition.",
+            "Dès que l&rsquo;eau bout, coupez le feu, couvrez la casserole et laissez cuire à l&rsquo;étouffée pendant 10 à 15 minutes pour une cuisson vapeur.",
+            "Retirez le couvercle et servez."
+        ],
+        "tags": [
+            "Accompagnements",
+            "Asie",
+            "Healthy",
+            "Pas cher",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8695",
         "title": "Frites maison à la double cuisson",
         "description": "Des frites maison croustillantes à l&rsquo;extérieur et fondantes à l&rsquo;intérieur grâce à une double cuisson dans un mélange de végétaline et de graisse de canard.",
-        "image": "/images/recipe-placeholder.jpg",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2026%2F12%2Frecette-8695.webp&v=1798657169000",
         "category": "plats",
         "difficulty": "moyen",
         "prepTime": 15,
@@ -60,6 +99,259 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
+        "id": "8703",
+        "title": "Salade de laitue iceberg croustillante",
+        "description": "Une salade de laitue iceberg ultra-fraîche, simple et économique, inspirée de Baked by Melissa, assaisonnée d&rsquo;un filet de citron, d&rsquo;huile d&rsquo;olive, d&rsquo;ail frais et d&rsquo;un soupçon de vinaigre.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7515157045578861855\" data-video-id=\"7515157045578861855\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7515157045578861855\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             1 laitue iceberg"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Le jus d&rsquo;un citron"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1/2 cuillère à café de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre noir"
+            },
+            {
+                "quantity": "",
+                "name": "🧄\n             1 gousse d&rsquo;ail râpée"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Un filet de vinaigre blanc"
+            }
+        ],
+        "steps": [
+            "Commencez par émincer ou râper la laitue iceberg.",
+            "Ajoutez le jus d&rsquo;un citron, un filet d&rsquo;huile d&rsquo;olive, le sel, le poivre noir et la gousse d&rsquo;ail fraîchement râpée.",
+            "Ajoutez un filet de vinaigre blanc.",
+            "Mélangez le tout soigneusement pour vous assurer que l&rsquo;ail frais est bien incorporé à la salade.",
+            "Servez tel quel ou agrémentez selon vos envies (zestes de citron, parmesan râpé ou poulet grillé)."
+        ],
+        "tags": [
+            "Accompagnements",
+            "Healthy",
+            "Pas cher",
+            "Salades",
+            "Végé",
+            "Voilà l'été"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8701",
+        "title": "Bricks au chèvre, miel et noix",
+        "description": "Des croustillantes bricks garnies de chèvre et de miel, cuites à l&rsquo;air fryer et parsemées de noix concassées.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7648573965182455073\" data-video-id=\"7648573965182455073\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7648573965182455073\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥣\n             Feuilles de brick"
+            },
+            {
+                "quantity": "",
+                "name": "🧀\n             Bûche de chèvre"
+            },
+            {
+                "quantity": "",
+                "name": "🍯\n             Miel"
+            },
+            {
+                "quantity": "",
+                "name": "🥜\n             Noix concassées"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d&rsquo;olive"
+            }
+        ],
+        "steps": [
+            "Découpez la bûche de chèvre en tranches.",
+            "Coupez les feuilles de brick en deux, puis pliez chaque morceau sur la longueur.",
+            "Déposez un morceau de chèvre et un filet de miel sur chaque bande.",
+            "Pliez les feuilles de brick en forme de triangle pour former les briques.",
+            "Badigeonnez les briques d&rsquo;huile d&rsquo;olive.",
+            "Faites cuire à l&rsquo;air fryer à 190 °C pendant 10 minutes.",
+            "Garnissez avec un peu de miel et des noix concassées sur le dessus avant de servir."
+        ],
+        "tags": [
+            "France",
+            "Pas cher",
+            "Plats",
+            "Végé"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8699",
+        "title": "Samoussas à la viande hachée et au Kiri",
+        "description": "Une recette croustillante et économique de samoussas garnis d&rsquo;une farce savoureuse à la viande hachée et de fromage Kiri fondant.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7211178018541161733\" data-video-id=\"7211178018541161733\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7211178018541161733\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥚\n             250 g de viande hachée de bœuf"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🍅\n             1 c. à café de concentré de tomate"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 c. à soupe de paprika"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Portions de fromage type Kiri"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             6 feuilles de brick"
+            },
+            {
+                "quantity": "",
+                "name": "🍾\n             Huile d&rsquo;olive"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Huile pour la cuisson"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre"
+            }
+        ],
+        "steps": [
+            "Émincez l&rsquo;oignon et faites-le revenir dans une poêle avec un filet d&rsquo;huile d&rsquo;olive.",
+            "Ajoutez la viande hachée, le paprika, le concentré de tomate, du sel et du poivre, puis laissez cuire et revenir le tout pendant environ 5 minutes.",
+            "Coupez les feuilles de brick en deux.",
+            "Déposez un peu de farce à la viande et une portion de Kiri sur une bande de brick, puis pliez en triangle pour former les samoussas.",
+            "Faites dorer les samoussas dans une poêle avec un fond d&rsquo;huile bien chaude jusqu&rsquo;à ce qu&rsquo;ils soient bien dorés et croustillants de chaque côté."
+        ],
+        "tags": [
+            "Orient",
+            "Pas cher",
+            "Plats"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8697",
+        "title": "Briks croustillantes à la viande hachée et pomme de terre",
+        "description": "De délicieuses briks croustillantes farcies de pommes de terre fondantes, de viande hachée épicée et de Vache qui rit, parfaites à tremper dans de la harissa.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7577076090196266262\" data-video-id=\"7577076090196266262\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7577076090196266262\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             4 pommes de terre"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             300 g de viande hachée"
+            },
+            {
+                "quantity": "",
+                "name": "🧅\n             1 oignon"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 cuillère à café de sel"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             1 cuillère à café de poivre"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             2 cuillères à café de paprika"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             5 portions de Vache qui rit"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Feuilles de brik"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Huile pour la cuisson"
+            },
+            {
+                "quantity": "",
+                "name": "🍋\n             Harissa et citron pour servir"
+            }
+        ],
+        "steps": [
+            "Épluchez les pommes de terre et découpez-les en morceaux. Faites-les cuire dans de l&rsquo;eau bouillante pendant environ 20 minutes jusqu&rsquo;à ce qu&rsquo;elles soient bien fondantes.",
+            "Pendant ce temps, émincez l&rsquo;oignon et faites-le suer dans un filet d&rsquo;huile d&rsquo;olive jusqu&rsquo;à ce qu&rsquo;il devienne transparent.",
+            "Ajoutez la viande hachée, puis assaisonnez avec le sel, le poivre et le paprika. Veillez à ne pas trop cuire la viande pour garder une farce moelleuse.",
+            "Écrasez les pommes de terre cuites en purée, ajoutez la viande hachée préparée ainsi que les portions de Vache qui rit, puis rectifiez l&rsquo;assaisonnement en sel et poivre.",
+            "Découpez les feuilles de brik en deux et pliez-les en bandes dans la longueur. Déposez un peu de farce à l&rsquo;extrémité et pliez en triangles (ou en forme de cigares).",
+            "Faites frire les briks dans un bain d&rsquo;huile chaude jusqu&rsquo;à ce qu&rsquo;elles soient bien dorées des deux côtés.",
+            "Servez chaud avec un peu de jus de citron et de la harissa."
+        ],
+        "tags": [
+            "épicé",
+            "Orient",
+            "Pas cher",
+            "Plats"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
         "id": "8693",
         "title": "Les meilleures frites du monde croustillantes et fondantes",
         "description": "Découvrez la méthode en trois cuissons dans de la graisse de bœuf pour obtenir des frites parfaitement dorées, croustillantes à l&rsquo;extérieur et fondantes à l&rsquo;intérieur.",
@@ -92,45 +384,6 @@ export const mockRecipes: Recipe[] = [
             "Accompagnements",
             "France",
             "Pas cher"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8691",
-        "title": "Riz blanc cuit à la vapeur",
-        "description": "Apprenez à cuire le riz blanc parfaitement grâce à une méthode simple par absorption et cuisson vapeur.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "plats",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7588229040767536406\" data-video-id=\"7588229040767536406\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7588229040767536406\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🍚\n             Riz"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Eau"
-            }
-        ],
-        "steps": [
-            "Lavez le riz à l&rsquo;eau claire en répétant l&rsquo;opération entre 3 et 5 fois jusqu&rsquo;à ce que l&rsquo;eau soit limpide.",
-            "Versez la dose de riz dans une casserole, puis ajoutez 1 dose et demie d&rsquo;eau pour 1 dose de riz.",
-            "Portez l&rsquo;eau à ébullition.",
-            "Dès que l&rsquo;eau bout, coupez le feu, couvrez la casserole et laissez cuire à l&rsquo;étouffée pendant 10 à 15 minutes pour une cuisson vapeur.",
-            "Retirez le couvercle et servez."
-        ],
-        "tags": [
-            "Accompagnements",
-            "Asie",
-            "Healthy",
-            "Pas cher",
-            "Végé"
         ],
         "isFeatured": false,
         "isFavorite": false,
