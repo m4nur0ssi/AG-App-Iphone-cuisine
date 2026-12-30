@@ -2,11 +2,101 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 30/12/2026 14:49:09
- * Total: 1010 recettes
+ * Dernière mise à jour: 30/12/2026 17:02:00
+ * Total: 1012 recettes
  */
-export const exportSyncId = "1798642149972";
+export const exportSyncId = "1798650120571";
 export const mockRecipes: Recipe[] = [
+    {
+        "id": "8695",
+        "title": "Frites maison à la double cuisson",
+        "description": "Des frites maison croustillantes à l&rsquo;extérieur et fondantes à l&rsquo;intérieur grâce à une double cuisson dans un mélange de végétaline et de graisse de canard.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7399985413454155040\" data-video-id=\"7399985413454155040\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7399985413454155040\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             Pommes de terre primeur"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Végétaline"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Graisse de canard"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             Fleur de sel"
+            }
+        ],
+        "steps": [
+            "Nettoyez soigneusement les pommes de terre primeur pour retirer la terre sur la peau.",
+            "Coupez-les en lamelles puis détaillez-les en frites suffisamment épaisses.",
+            "Rincez abondamment les frites à l&rsquo;eau claire pour éliminer l&rsquo;amidon et éviter qu&rsquo;elles ne collent entre elles.",
+            "Séchez-les soigneusement à l&rsquo;aide d&rsquo;un papier absorbant.",
+            "Faites chauffer un mélange de végétaline et de graisse de canard à une température comprise entre 160 et 170 °C.",
+            "Plongez les frites pour un premier bain de cuisson pendant 5 à 6 minutes en remuant de temps en temps.",
+            "Sortez les frites du bain, égouttez-les et laissez-les refroidir complètement.",
+            "Augmentez la température de l&rsquo;huile entre 180 et 190 °C.",
+            "Replongez les frites pour le second bain pendant 2 à 3 minutes jusqu&rsquo;à ce qu&rsquo;elles soient bien dorées et croustillantes.",
+            "Sortez les frites, égouttez-les sur du papier absorbant, assaisonnez avec de la fleur de sel et mélangez bien avant de servir."
+        ],
+        "tags": [
+            "Accompagnements",
+            "France",
+            "Pas cher",
+            "Sans Gluten",
+            "Sans lactose"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8693",
+        "title": "Les meilleures frites du monde croustillantes et fondantes",
+        "description": "Découvrez la méthode en trois cuissons dans de la graisse de bœuf pour obtenir des frites parfaitement dorées, croustillantes à l&rsquo;extérieur et fondantes à l&rsquo;intérieur.",
+        "image": "/images/recipe-placeholder.jpg",
+        "category": "plats",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7567443397934337302\" data-video-id=\"7567443397934337302\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7567443397934337302\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🍎\n             Pommes de terre de Bretagne (variété Agatha)"
+            },
+            {
+                "quantity": "",
+                "name": "🥚\n             Graisse de bœuf"
+            }
+        ],
+        "steps": [
+            "Taillez les pommes de terre en bâtonnets de 12 mm sur 12 mm pour obtenir une épaisseur généreuse.",
+            "Plongez les frites une première fois à 140 °C dans de la graisse de bœuf pendant 6 minutes pour assurer le fondant.",
+            "Laissez reposer les frites pendant 30 minutes minimum.",
+            "Procédez à une deuxième cuisson à 190 °C, toujours dans la graisse de bœuf, pour former la croûte croustillante.",
+            "Laissez redescendez légèrement la température des frites.",
+            "Effectuez une troisième et dernière cuisson à 190 °C pour une croustillance ultime."
+        ],
+        "tags": [
+            "Accompagnements",
+            "France",
+            "Pas cher"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
     {
         "id": "8691",
         "title": "Riz blanc cuit à la vapeur",
