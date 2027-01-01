@@ -2,184 +2,83 @@ import { Recipe } from '../types';
 
 /**
  * Recettes synchronisées depuis WordPress — App iPhone
- * Dernière mise à jour: 31/12/2026 18:17:47
+ * Dernière mise à jour: 01/01/2027 10:52:27
  * Total: 1020 recettes
  */
-export const exportSyncId = "1798741067560";
+export const exportSyncId = "1798800747072";
 export const mockRecipes: Recipe[] = [
     {
-        "id": "8717",
-        "title": "Gnudi à la courge butternut, beurre noisette et sauge",
-        "description": "Découvrez ces délicieux gnudi italiens à la courge butternut rôtie, servis avec une sauce au beurre noisette et des feuilles de sauge croustillantes. Des petits coussinets moelleux sans pâte à ravioli !",
-        "image": "/images/recipe-placeholder.jpg",
+        "id": "8711",
+        "title": "Focaccia à l&rsquo;huile pimentée, cheddar et oignons verts",
+        "description": "Une délicieuse focaccia moelleuse et alvéolée garnie d&rsquo;huile pimentée à l&rsquo;ail, de dés de cheddar fondant et d&rsquo;oignons verts.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2027%2F01%2Frecette-8711.webp&v=1798803169000",
         "category": "plats",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7702914708835142943\" data-video-id=\"7702914708835142943\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7702914708835142943\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7724843024475295007\" data-video-id=\"7724843024475295007\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7724843024475295007\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "🥣\n             1 courge butternut moyenne (environ 1,2 à 1,3 kg), coupée en deux dans le sens de la longueur"
+                "name": "💧\n             540 g d&rsquo;eau tiède"
             },
             {
                 "quantity": "",
-                "name": "🍾\n             2 cuillères à café d&rsquo;huile d&rsquo;olive"
+                "name": "🍯\n             12 g de sucre"
             },
             {
                 "quantity": "",
-                "name": "🧂\n             Une pincée de sel pour la torréfaction"
+                "name": "🧂\n             Une pincée de sel"
             },
             {
                 "quantity": "",
-                "name": "🥛\n             1 tasse (245 g) de ricotta au lait entier, égouttée"
+                "name": "🌾\n             740 g de farine tout usage"
             },
             {
                 "quantity": "",
-                "name": "🥚\n             1 grand œuf"
+                "name": "🥣\n             2 sachets de levure de boulanger instantanée"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             1/2 tasse (45 g) de Parmigiano-Reggiano finement râpé"
+                "name": "🧄\n             ⅔ tasse d&rsquo;huile pimentée à l&rsquo;ail (divisée)"
             },
             {
                 "quantity": "",
-                "name": "🌾\n             3/4 tasse (95 g) de farine tout usage, plus un supplément pour façonner et fariner"
+                "name": "🧀\n             3 tasses de cheddar fort en dés"
             },
             {
                 "quantity": "",
-                "name": "🧂\n             1/2 cuillère à café (3 g) de sel marin fin"
+                "name": "🧅\n             5 à 6 oignons verts émincés (divisés)"
             },
             {
                 "quantity": "",
-                "name": "🧂\n             Une pincée de noix de muscade fraîchement râpée"
+                "name": "🥣\n             1 à 2 cuillères à soupe de graines de sésame noir"
             },
             {
                 "quantity": "",
-                "name": "🧈\n             6 cuillères à soupe (85 g) de beurre non salé, divisé"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             10 à 12 feuilles de sauge fraîche"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             1/3 tasse (30 g) de Parmigiano-Reggiano finement râpé"
-            },
-            {
-                "quantity": "",
-                "name": "🧂\n             1 tasse (240 ml) d&rsquo;eau de cuisson des gnudi réservée, selon les besoins"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             2 à 3 cuillères à soupe de crème entière (facultatif)"
-            },
-            {
-                "quantity": "",
-                "name": "🌶️\n             Poivre noir fraîchement moulu, pour le service"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             Copeaux de Parmigiano-Reggiano, pour le service"
+                "name": "🧂\n             Fleur de sel"
             }
         ],
         "steps": [
-            "Façonnez les gnudi en les roulant comme des boulettes de viande.",
-            "Enrobez-les ensuite délicatement de farine.",
-            "Préparez la sauce en faisant fondre le beurre pour obtenir un beurre noisette et ajoutez les feuilles de sauge."
+            "Pétrir les ingrédients de la pâte dans un robot pâtissier pendant environ 6 minutes, jusqu&rsquo;à l&rsquo;obtention d&rsquo;une pâte lisse et extensible. Elle sera humide et collante, mais doit se tenir.",
+            "Verser environ 4 cuillères à soupe d&rsquo;huile pimentée dans une plaque de cuisson à rebords. Y déposer la pâte et la retourner pour l&rsquo;enrober des deux côtés.",
+            "L&rsquo;étirer délicatement, puis saupoudrer la moitié du cheddar et environ les deux tiers des oignons verts.",
+            "Effectuer un pliage en portefeuille et placer la pâte soudure vers le bas.",
+            "Couvrir et laisser lever jusqu&rsquo;à ce que la pâte ait doublé de volume et soit bien gonflée.",
+            "Préchauffer le four à 190°C (375°F).",
+            "Badigeonner le reste de l&rsquo;huile pimentée sur la pâte. Ajouter la fleur de sel, les graines de sésame noir et le reste des oignons verts.",
+            "Former des fossettes avec les doigts huilés, puis répartir le reste du cheddar sur le dessus.",
+            "Faire cuire au four pendant 30 à 35 minutes, jusqu&rsquo;à ce qu&rsquo;elle soit bien dorée avec des bords de fromage croustillants et bouillonnants.",
+            "Laisser tiédir légèrement, puis couper en morceaux et déguster !"
         ],
         "tags": [
-            "Accompagnements",
             "C'est l'hiver",
-            "Italie",
+            "épicé",
+            "Gratins",
+            "pâtisserie",
+            "USA",
             "Végé"
-        ],
-        "isFeatured": false,
-        "isFavorite": false,
-        "address": ""
-    },
-    {
-        "id": "8715",
-        "title": "Verrines aux trois chocolats",
-        "description": "De délicieuses verrines gourmandes composées de trois mousses au chocolat (noir, au lait et blanc) et surmontées d&rsquo;une ganache au chocolat.",
-        "image": "/images/recipe-placeholder.jpg",
-        "category": "desserts",
-        "difficulty": "moyen",
-        "prepTime": 15,
-        "cookTime": 30,
-        "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7725401203537890593\" data-video-id=\"7725401203537890593\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7725401203537890593\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
-        "ingredients": [
-            {
-                "quantity": "",
-                "name": "🥛\n             65 ml de lait (pour la mousse au chocolat noir)"
-            },
-            {
-                "quantity": "",
-                "name": "🍫\n             75 g de chocolat noir"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             200 ml de crème liquide entière montée en chantilly ferme"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             55 ml de lait (pour la mousse au chocolat au lait)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             2 g de gélatine"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             100 g de chocolat au lait"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             200 ml de crème liquide entière montée en chantilly ferme"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             55 ml de lait (pour la mousse au chocolat blanc)"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             2 g de gélatine"
-            },
-            {
-                "quantity": "",
-                "name": "🍫\n             125 g de chocolat blanc"
-            },
-            {
-                "quantity": "",
-                "name": "🥣\n             200 ml de crème liquide entière montée en chantilly ferme"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             150 g de chocolat au lait (pour la ganache)"
-            },
-            {
-                "quantity": "",
-                "name": "🥛\n             100 ml de crème liquide entière (pour la ganache)"
-            }
-        ],
-        "steps": [
-            "Faites chauffer le lait pour la mousse au chocolat noir et versez-le sur le chocolat noir.",
-            "Mélangez jusqu&rsquo;à obtenir une préparation lisse, laissez refroidir, puis incorporez délicatement à la crème chantilly ferme.",
-            "Répartissez cette mousse dans les verrines et placez au frais pendant deux heures.",
-            "Faites ramollir la gélatine dans l&rsquo;eau froide.",
-            "Faites chauffer le lait pour la mousse au chocolat au lait, ajoutez la gélatine essorée hors du feu, puis versez le tout sur le chocolat au lait.",
-            "Mélangez, laissez refroidir, incorporez à la crème chantilly ferme, puis répartissez dans les verrines et placez au frais pendant deux heures.",
-            "Répétez le même procédé pour la mousse au chocolat blanc avec le lait, la gélatine, le chocolat blanc et la crème chantilly.",
-            "Préparez la ganache en faisant fondre le chocolat au lait avec la crème liquide entière. Mélangez bien, laissez tiédir.",
-            "Versez la ganache sur le dessus des verrines avant de servir."
-        ],
-        "tags": [
-            "C'est l'hiver",
-            "Desserts",
-            "France",
-            "Noël"
         ],
         "isFeatured": false,
         "isFavorite": false,
@@ -189,7 +88,7 @@ export const mockRecipes: Recipe[] = [
         "id": "8713",
         "title": "Galette des rois pistache et framboise",
         "description": "Une version originale et ultra gourmande de la galette des rois, associant une pâte feuilletée croustillante, une crème d'amande à la pistache et un cœur de framboise acidulé.",
-        "image": "/images/recipe-placeholder.jpg",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2027%2F01%2Frecette-8713.webp&v=1798803162000",
         "category": "patisserie",
         "difficulty": "moyen",
         "prepTime": 15,
@@ -275,76 +174,177 @@ export const mockRecipes: Recipe[] = [
         "address": ""
     },
     {
-        "id": "8711",
-        "title": "Focaccia à l&rsquo;huile pimentée, cheddar et oignons verts",
-        "description": "Une délicieuse focaccia moelleuse et alvéolée garnie d&rsquo;huile pimentée à l&rsquo;ail, de dés de cheddar fondant et d&rsquo;oignons verts.",
-        "image": "/images/recipe-placeholder.jpg",
+        "id": "8715",
+        "title": "Verrines aux trois chocolats",
+        "description": "De délicieuses verrines gourmandes composées de trois mousses au chocolat (noir, au lait et blanc) et surmontées d&rsquo;une ganache au chocolat.",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2027%2F01%2Frecette-8715.webp&v=1798803156000",
+        "category": "desserts",
+        "difficulty": "moyen",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 4,
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7725401203537890593\" data-video-id=\"7725401203537890593\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7725401203537890593\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "ingredients": [
+            {
+                "quantity": "",
+                "name": "🥛\n             65 ml de lait (pour la mousse au chocolat noir)"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             75 g de chocolat noir"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             200 ml de crème liquide entière montée en chantilly ferme"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             55 ml de lait (pour la mousse au chocolat au lait)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 g de gélatine"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             100 g de chocolat au lait"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             200 ml de crème liquide entière montée en chantilly ferme"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             55 ml de lait (pour la mousse au chocolat blanc)"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             2 g de gélatine"
+            },
+            {
+                "quantity": "",
+                "name": "🍫\n             125 g de chocolat blanc"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             200 ml de crème liquide entière montée en chantilly ferme"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             150 g de chocolat au lait (pour la ganache)"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             100 ml de crème liquide entière (pour la ganache)"
+            }
+        ],
+        "steps": [
+            "Faites chauffer le lait pour la mousse au chocolat noir et versez-le sur le chocolat noir.",
+            "Mélangez jusqu&rsquo;à obtenir une préparation lisse, laissez refroidir, puis incorporez délicatement à la crème chantilly ferme.",
+            "Répartissez cette mousse dans les verrines et placez au frais pendant deux heures.",
+            "Faites ramollir la gélatine dans l&rsquo;eau froide.",
+            "Faites chauffer le lait pour la mousse au chocolat au lait, ajoutez la gélatine essorée hors du feu, puis versez le tout sur le chocolat au lait.",
+            "Mélangez, laissez refroidir, incorporez à la crème chantilly ferme, puis répartissez dans les verrines et placez au frais pendant deux heures.",
+            "Répétez le même procédé pour la mousse au chocolat blanc avec le lait, la gélatine, le chocolat blanc et la crème chantilly.",
+            "Préparez la ganache en faisant fondre le chocolat au lait avec la crème liquide entière. Mélangez bien, laissez tiédir.",
+            "Versez la ganache sur le dessus des verrines avant de servir."
+        ],
+        "tags": [
+            "C'est l'hiver",
+            "Desserts",
+            "France",
+            "Noël"
+        ],
+        "isFeatured": false,
+        "isFavorite": false,
+        "address": ""
+    },
+    {
+        "id": "8717",
+        "title": "Gnudi à la courge butternut, beurre noisette et sauge",
+        "description": "Découvrez ces délicieux gnudi italiens à la courge butternut rôtie, servis avec une sauce au beurre noisette et des feuilles de sauge croustillantes. Des petits coussinets moelleux sans pâte à ravioli !",
+        "image": "/api/image-proxy?url=http%3A%2F%2F109.221.250.122%2Fwordpress%2Fwp-content%2Fuploads%2F2027%2F01%2Frecette-8717.webp&v=1798803148000",
         "category": "plats",
         "difficulty": "moyen",
         "prepTime": 15,
         "cookTime": 30,
         "servings": 4,
-        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7724843024475295007\" data-video-id=\"7724843024475295007\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7724843024475295007\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
+        "videoHtml": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/v/7702914708835142943\" data-video-id=\"7702914708835142943\" style=\"max-width: 605px;min-width: 325px;\">\n<section>\n            <a target=\"_blank\" title=\"@tiktok\" href=\"https://www.tiktok.com/v/7702914708835142943\">Regarder la vidéo sur TikTok</a><br />\n        </section>\n</blockquote><script async src=\"https://www.tiktok.com/embed.js\"></script>",
         "ingredients": [
             {
                 "quantity": "",
-                "name": "💧\n             540 g d&rsquo;eau tiède"
+                "name": "🥣\n             1 courge butternut moyenne (environ 1,2 à 1,3 kg), coupée en deux dans le sens de la longueur"
             },
             {
                 "quantity": "",
-                "name": "🍯\n             12 g de sucre"
+                "name": "🍾\n             2 cuillères à café d&rsquo;huile d&rsquo;olive"
             },
             {
                 "quantity": "",
-                "name": "🧂\n             Une pincée de sel"
+                "name": "🧂\n             Une pincée de sel pour la torréfaction"
             },
             {
                 "quantity": "",
-                "name": "🌾\n             740 g de farine tout usage"
+                "name": "🥛\n             1 tasse (245 g) de ricotta au lait entier, égouttée"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             2 sachets de levure de boulanger instantanée"
+                "name": "🥚\n             1 grand œuf"
             },
             {
                 "quantity": "",
-                "name": "🧄\n             ⅔ tasse d&rsquo;huile pimentée à l&rsquo;ail (divisée)"
+                "name": "🥣\n             1/2 tasse (45 g) de Parmigiano-Reggiano finement râpé"
             },
             {
                 "quantity": "",
-                "name": "🧀\n             3 tasses de cheddar fort en dés"
+                "name": "🌾\n             3/4 tasse (95 g) de farine tout usage, plus un supplément pour façonner et fariner"
             },
             {
                 "quantity": "",
-                "name": "🧅\n             5 à 6 oignons verts émincés (divisés)"
+                "name": "🧂\n             1/2 cuillère à café (3 g) de sel marin fin"
             },
             {
                 "quantity": "",
-                "name": "🥣\n             1 à 2 cuillères à soupe de graines de sésame noir"
+                "name": "🧂\n             Une pincée de noix de muscade fraîchement râpée"
             },
             {
                 "quantity": "",
-                "name": "🧂\n             Fleur de sel"
+                "name": "🧈\n             6 cuillères à soupe (85 g) de beurre non salé, divisé"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             10 à 12 feuilles de sauge fraîche"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             1/3 tasse (30 g) de Parmigiano-Reggiano finement râpé"
+            },
+            {
+                "quantity": "",
+                "name": "🧂\n             1 tasse (240 ml) d&rsquo;eau de cuisson des gnudi réservée, selon les besoins"
+            },
+            {
+                "quantity": "",
+                "name": "🥛\n             2 à 3 cuillères à soupe de crème entière (facultatif)"
+            },
+            {
+                "quantity": "",
+                "name": "🌶️\n             Poivre noir fraîchement moulu, pour le service"
+            },
+            {
+                "quantity": "",
+                "name": "🥣\n             Copeaux de Parmigiano-Reggiano, pour le service"
             }
         ],
         "steps": [
-            "Pétrir les ingrédients de la pâte dans un robot pâtissier pendant environ 6 minutes, jusqu&rsquo;à l&rsquo;obtention d&rsquo;une pâte lisse et extensible. Elle sera humide et collante, mais doit se tenir.",
-            "Verser environ 4 cuillères à soupe d&rsquo;huile pimentée dans une plaque de cuisson à rebords. Y déposer la pâte et la retourner pour l&rsquo;enrober des deux côtés.",
-            "L&rsquo;étirer délicatement, puis saupoudrer la moitié du cheddar et environ les deux tiers des oignons verts.",
-            "Effectuer un pliage en portefeuille et placer la pâte soudure vers le bas.",
-            "Couvrir et laisser lever jusqu&rsquo;à ce que la pâte ait doublé de volume et soit bien gonflée.",
-            "Préchauffer le four à 190°C (375°F).",
-            "Badigeonner le reste de l&rsquo;huile pimentée sur la pâte. Ajouter la fleur de sel, les graines de sésame noir et le reste des oignons verts.",
-            "Former des fossettes avec les doigts huilés, puis répartir le reste du cheddar sur le dessus.",
-            "Faire cuire au four pendant 30 à 35 minutes, jusqu&rsquo;à ce qu&rsquo;elle soit bien dorée avec des bords de fromage croustillants et bouillonnants.",
-            "Laisser tiédir légèrement, puis couper en morceaux et déguster !"
+            "Façonnez les gnudi en les roulant comme des boulettes de viande.",
+            "Enrobez-les ensuite délicatement de farine.",
+            "Préparez la sauce en faisant fondre le beurre pour obtenir un beurre noisette et ajoutez les feuilles de sauge."
         ],
         "tags": [
+            "Accompagnements",
             "C'est l'hiver",
-            "épicé",
-            "Gratins",
-            "pâtisserie",
-            "USA",
+            "Italie",
             "Végé"
         ],
         "isFeatured": false,
